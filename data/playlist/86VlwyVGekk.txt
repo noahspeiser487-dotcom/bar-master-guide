@@ -1,0 +1,876 @@
+Hello everyone and welcome back to the
+Bright Works. Today we've got a
+spectacular video for you, a
+collaboration with Barcast TV. If you'd
+like to introduce yourself, go ahead.
+Hey everyone, this is Barcast TV. Um,
+kind enough, uh, Brightworks was kind
+enough to invite me on the channel. So,
+we have a great video for you today and
+looking forward to recording.
+Well, happy to have you here. And uh for
+for everyone who's interested, you'll
+probably gather this from the title of
+this video, but this is going to be a
+two-part series, a collaboration effort
+between me and Barcast TV to help you
+newbans in upgrading your game, getting
+a little bit better at the early game
+here. There'll be a wider overarching
+series that this is part of, but there's
+going to be two two videos that cover
+the 10 tips that we were able to come up
+with for early game improvement. Uh so,
+let's get right into it. We've got a
+we've got a game here with Pro Randy and
+Mitbit. two very high skilled players
+and they're going to be going at each
+other's heads in the background here
+while we discuss these things.
+Uh so do you want to inter introduce our
+first uh topic of the day?
+Yeah, of course. So number one is going
+to be early harassment.
+I love it.
+And as a new player, you you want to
+become familiar with the units at your
+disposal and the units that your
+opponent is going to be using to try and
+harass you in the very early game. So,
+I'm sure you've all seen the ticks, the
+rascals, and the rovers.
+Yep.
+And how important it is to defend your
+early game structures and economy
+against these units.
+I'm sure everyone's well aware of how
+annoying they are, right? You get two or
+three of these in your backline and
+suddenly you get that nice little alert
+from the friendly lady telling you that
+you're taking damage and uh sure enough,
+all your metal extractors are gone
+because two or three little scout
+crafter are in your backline. It's so
+infuriating, but it's so rewarding if
+you manage to get them through. I think
+one of the the things is efficiency,
+right? These these vehicles are so
+cheap. In fact, now some of them are out
+and we can take a look at them here. You
+can see the rovers are 31 metal,
+extremely cheap. And so denying a metal
+extractor for maybe a minute already
+pays for itself. I mean, it depends on
+the metal extractor speed, of course,
+but they're going to they're going to
+pay for themselves really quickly,
+but I think it's I think it's absolutely
+necessary.
+I think I encourage it in basically
+every every video I can that if you're
+playing Armada especially and you're go
+you're going that for that bot lab, you
+need to get two or three ticks out on
+the map before you do anything else. I
+think they're just that important.
+Yeah, especially in the Armano versus
+Cortex matchup, you can kind of abuse
+the facts that abuse the fact the Cortex
+player doesn't have access to the bot
+scout, which is the Armada tick, right?
+So, if you're not abusing um if you're
+not abusing it against your opponent,
+your Cortex opponent, then you're kind
+of doing yourself a disservice.
+Yeah, absolutely. Got to take every
+advantage you can against those filthy
+Cortex players. [laughter]
+I know you play Cortex quite a bit more
+than me, so uh I guess we're mortal
+enemies on this, but uh it also gives us
+a good a good
+co uh what would you call it? A good uh
+different points of view,
+cross-examination, maybe.
+Uh there's also the APM cost. This was
+something you brought to my attention
+that I think is a a good point is that a
+lot of new players struggle with
+controlling their their early game
+units. You can see midfit is having a a
+hard time controlling all these early
+scouts. There was like two left
+untouched over here. There's three over
+here. It's a lot of APM to control all
+that and I think uh it can be to your
+detriment. So you you had notes about
+that. Do you want to share those?
+Yeah, absolutely. So most new RTS
+players, you know, have this idea, you
+know, I I need to be harassing my
+opponent. But if the opportunity cost is
+you're if the opportunity cost of
+harassing and microing these early game
+units is detracting you from acroing
+properly, I would encourage most new
+players to really just focus on the
+macro side of things. You know,
+expanding, balancing your eco, having
+production out of your factory factories
+over trying to get this harassing damage
+done. if you know. So,
+yeah. Yeah. No, I agree.
+That would be my suggestion to
+So, there you go. That's that's that's
+that's some good notes on uh early game
+harassment and and all that kind of kind
+of jazz. very important to to make sure
+that you try and do it to your very best
+and it's a good skill to get used to.
+But don't worry about it if you're not a
+micro god and you can't get perfect
+perfect uh coverage because at the very
+least it'll be giving a good look around
+the map and that'll be helping your
+teammates. So uh the next thing that
+we're going to go into is the economy
+markers. And this was this is sort of an
+expansive topic. This will be covered in
+in other videos, I'm sure. And uh as we
+as we get into it here, you may find
+that these are sort of general as you
+move up in the in the stages of the
+game. At least I tend to think so, just
+because the game is is fluid and you're
+never going to have a a exact perfect
+scenario every time.
+Um but the first one is the the very
+first thing that you're going to need to
+do, which we've already passed this in
+this game here, but it's building your
+first lab. And so I feel that uh when
+you're when you're building your first
+lab, you want to go for about 65 energy.
+I think that's a pretty good marker. Uh
+what do you think?
+Yeah, absolutely. Um we look at the
+starting the starting energy you're
+dealt and how much energy it takes to
+construct one of these land factories or
+bot labs is you need about 65 energy per
+second to construct the construct it
+without stalling your economy.
+Yeah. So whether that's three solar
+collectors or on wind speed maps, you
+know, three wind turbines, whatever it
+takes to get to that about 65 energy per
+second is what you need to construct
+these structures without stalling your
+economy.
+Yep. And I think it's I think it's uh
+easy to to
+find that number either way. Just just
+make sure that you uh take a look at
+your wind speed. Take a look at your
+your solar um or rather your uh your
+title. And u just just make sure you aim
+for that 65 before you get that bot lab
+up cuz the worst thing you can do is
+stall in the early game. And that's
+that's that's going to slow you down by
+a couple seconds. But a couple seconds
+could be the difference between having
+your metal extractors taken out and
+having, you know, having units on the
+field, right?
+Um, the next the next note we have is
+500 energy per second for teching up to
+T2, which I think is is usually where I
+where I tell people to start looking at
+going up to T2 or ra or rather that you
+have enough energy to go up to T2. T2
+also depends on your metal of course. So
+that's going to that's going to be how
+well you
+you uh manage your your front line and
+all that sort of stuff.
+But uh I I think 500 is pretty
+What would you say would be a good metal
+marker? What would you say is a good
+metal marker too to hit T2 income?
+You know, I I think it's pretty fluid
+based on how much you're able to reclaim
+off the front lines. But I would say
+maybe 50 maybe maybe 40. That's probably
+when you're when you're self-sufficient
+enough that you can just start building
+it. Like I think if I saw that I had a
+40 metal income, I would probably be
+comfortable just starting up a a lab.
+But I think if I was also reclaiming a
+lot from the front lines, I would
+definitely be be willing to start the
+lab way before I had that much economy.
+What about you? How do you feel about
+that?
+Um, I would say one one separate thing I
+would add to that would just be like
+having a little extra mass in the bank
+because it is a very metal tent. I think
+it's about 1,500 for the T2 T2 land
+factory.
+It's uh 29 2900. Yeah, you you
+definitely need
+So, yeah, it takes a lot.
+Yeah. So, that is a lot of metal, of
+course.
+Mhm.
+Actually, I think we can take a look
+here.
+Yeah, 2,900 for the the vehicle. And I
+think the bot lab is the same. So, yeah,
+that's that's going to be a ton of
+metal, almost 3,000 metal that you got
+to save up.
+So, yeah, really important really
+important that you uh you have the right
+economy to support that. Now, there was
+there was the next note under here,
+which is the construction turrets to
+metal ratio. Do you want to talk about
+that a little bit?
+Yeah, this is a mistake I see a lot of
+newer players making is kind of stalling
+their economy with these early game
+construction turrets or I would say just
+making them too early in general. And on
+on Bar's website, they have a great tool
+tip about the um how many construction
+turrets you need per mass income and
+energy income. And they recommend two
+construction bots or one construction
+turret per five metal per second and 100
+energy per second. So definitely a sign
+of these benchmarks you need to have in
+the back of your mind.
+Yeah, I you know it's it's it's
+validating that we're talking about this
+and both of these players are more or
+less following that exact that exact
+rule of thumb here. Like we see we we
+still only see one construction turret
+for Midvet here and he's only got about
+300 energy per second. his commander is
+still here, of course, and the commander
+is basically a construction turret in
+these 1B ones. Um, and then starting up
+a second one. So, we're we're kind of
+roughly in the same ballpark, which is
+really cool to see. So, if you don't
+trust us, take it from them. They're the
+pros, [laughter] right? They're they
+they know best and and here they are uh
+giving us giving us a live example of
+this this rule of thumb. I think that's
+really important. Uh not not stalling
+out your economy because you end up in a
+economy production, right? Like building
+a building some expensive economy
+structure while you're still trying to
+build units, you know, while you're
+still trying to build defenses.
+It all adds up to nothing because you
+can't finish any any one thing
+which, you know, becomes a problem.
+Yeah, that could be a huge issue. Yeah,
+of course.
+Yeah, I I think it's uh I think it's I
+think it's important to get a sense of
+that and I I really think experience
+comes down to the comes down to the the
+core of that. You're you're going to
+you're going to get a feel for it more
+than anything else with the more you
+play. But just knowing that rule of
+thumb is definitely going to help you
+not queue up 30 or 40 construction
+turrets all at once and then wonder why
+can't I build any units?
+Mhm.
+Um, and then
+and furthermore,
+construction turret won't use its build
+power. If if you're stalling on energy
+or mass, a con a construction turret
+won't be using the extent of its build
+power. It'll only use what you have
+available to it.
+That's right.
+So,
+yeah, that's that's definitely true. And
+in fact, that's that's actually
+something I hadn't thought about, but
+yeah, you're you're essentially forcing
+yourself to stall on build power if you
+uh if you don't have the the metal or
+the energy income.
+Yeah, look at that trade right there.
+Very, very impressive. I I do love these
+1v one games.
+Very, very cool. Um,
+so some of the other the other notes we
+have on here are uh
+basically balancing the economy between
+vehicles and bots. And so you can see
+that's pretty relevant right now when
+there's a bunch of bots facing off
+against the tanks. Typically, vehicles
+are more more heavy. They're they're uh
+they have more health than the their bot
+counterparts. So, you're going to need a
+lot more bots. Now, there's a there's a
+balance there because the bots don't
+cost as much metal, so you can produce
+as much bots. But, you really have to
+make sure that you're reclaiming and
+you're managing that front line well
+because you can see even with even with
+this many bots, Randy is still getting a
+little bit overrun by these medium tanks
+here.
+Do you have any notes about that as far
+as the
+Yes, in the Yeah,
+in this um bot lab, like you said, bot
+lab versus vehicle match like we're kind
+of witnessing here, it can be extra
+important as the bot lab player to kind
+of deny this metal to your vehicle
+opponent or for that matter reclaiming
+the metal on the battlefield. We see
+Midfit has control of this reclaim
+field. I would say a little more
+control. putting up this beamer turret.
+And as we can see, like that's 2,700
+metal. So I mean, these medium tanks are
+250 metal a piece. So that's about 12 12
+medium tanks, Mitvbit can absorb onto
+the battlefield, absorb from the
+battlefield and produce from his build,
+you know, build power. So
+right,
+kind of doubly doubling his advantage as
+the vehicle player having control of
+this reclaim field.
+Yeah. Yeah. So getting these getting the
+reclaim is is super important and and it
+it it really does make the difference
+because every every bit of metal that
+you pick up off the battlefield, not
+only is it another unit that you can
+fold back into your war machine, it's
+also denying your enemy one more unit,
+right? So you're you're helping your
+economy and denying them theirs at the
+same time, which who who wouldn't want
+that? [laughter]
+Uh yeah. Did you have any other notes
+about the about economy markers?
+These are these are the early game.
+I think that's a good
+I think that's a good segue though of
+talking about reclaim into the next
+point and that would be the the res
+reclaim repair bot.
+Yep. And here they are the grave
+robbers.
+And they're going to work. And uh this
+is this is kind of an interesting point
+about the the res reclaim repair is when
+you're when you're low on metal and you
+need to build an army. You can see that
+Randy is is uh stalling energy. He's
+actually wasting energy. He's got too
+much of it and resurrecting costs
+energy. So I think it's a really good
+decision for him to send a grave robpper
+over here and start resurrecting some of
+these some of these wrecks because he
+has the energy to spend and he doesn't
+have the metal. So, he might as well
+pick up this army and fold it back into
+itself.
+Um, now these pro players, they can
+build quite a bit more, but I would say
+generally just make sure that in the
+early game you get at least one of these
+guys out. You don't need 10, you don't
+need five even, but I think one will do
+you well, but you have to make sure you
+keep it alive. I feel like personally I
+see a lot of people build a resbot and
+they send it to the front lines and it
+dies I mean relatively quickly. It it it
+definitely doesn't get its metal's worth
+in value, right? They're they're 110
+metal so you at least want to reclaim
+that much so you can build a new one if
+it dies.
+So, uh my my tip would be build one and
+make sure you micro it properly. Spare
+it some APM so that it doesn't die and
+you should be in good shape.
+On the topic of building one of these
+resots in the early game, it can be a
+little map dependent on how important
+that can actually be. I'm sure some of
+you have seen the maps where there's
+reclaim and energy already present on
+the map that you can immediately start
+putting into your early game economy
+with these resots. So, even on maps like
+um crystallized um well, there's a few
+of them, right? And it it become it's
+really important to to kind of
+supplement your early game income with
+these resots. I mean, like you said,
+they're 110 metal. They can easily pay
+for themselves and start supplementing
+your economy without having to expand
+onto the map without having to, you
+know, trade and and be over top be over
+a reclaim field. So, they're really
+important in the early game, especially
+on these like map specific, you know,
+map dependent situations.
+Flats and Forest comes to mind. That's a
+really popular big open map with tons of
+trees, tons and tons of energy to
+reclaim off that map.
+And yeah, again, every every bit that
+you reclaim off the map is a bit that
+the enemy cannot reclaim. So, you might
+as well cuz you're you're essentially
+denying economy and providing economy at
+the same time.
+I think it's also uh like like we were
+talking about with the the matchup
+versus bots um bots versus vehicles
+rather. It's important to to remember
+that taking away metal from a vehicle
+player is more damaging than taking away
+metal from a bot player because those
+those bots are a little bit cheaper.
+They're going to get they're going to
+get a little bit more
+bang for their buck.
+Um,
+not to mention that a bot player has
+access to these res bots, unlike the
+vehicle player, he would have to create
+his own bot lab factory just to produce
+these units at all. So, kind of a little
+bit of an advantage in in a sense
+playing as a bot lab versus vehicles is
+once you start getting into these
+engagements, you you have like like we
+make the early game bot, we have one on
+the battlefield. As soon as we get into
+an engagement, we can start reclaiming
+this metal from the from the uh from the
+vehicle player.
+Yeah, that's true.
+Kind of an advantage. I know.
+Yeah, you you you're you're absolutely
+right about that. You cannot have the
+you cannot build the the reclaim bots
+until you have a vehicle lab out. So, I
+guess it sort of staggers it in your
+favor, right, if you're the the bot
+player, because you once you take one of
+those tanks down, you're going to get
+this huge metal boost, which is
+phenomenal.
+See, this this is where the the res
+reclaim bots become super important.
+This base has been overflown by all
+these medium tanks and all this all
+these other uh units that Midfit has
+thrown at Randy here. But with just a
+few resots, anything important here is
+going to be resurrected. And then any
+all the rest of this is going to be
+reclaimed. Take a look at how much metal
+this is. Yeah. Nearly nearly 5,000 metal
+in wreckages left here on the front
+line. And so it's going to be super
+important that whoever can whoever can
+reclaim this is going to have a
+tremendous bo to their economy.
+I would argue just a game-winning move
+in a sense. Like that is a huge reclaim
+field and whoever controls this in the
+next couple minutes will end up winning
+the game. We'll see if that kind of
+comes to fruition.
+Yeah. Yeah. We'll have to keep our eyes
+on it. See the counterattack down here.
+Sort of a dual cast tips commentary.
+[laughter]
+But I do love I do love watching these
+pros go at it. There's a lot to learn
+here every stage of the game. Now the
+the next step up was unit matchups. what
+what sort of units you want to use
+against other units. And I think this is
+a tricky one because sometimes it's
+unintuitive, sometimes it doesn't quite
+make sense. And uh why don't why don't
+you introduce the the first uh list of
+units there that we were talking about?
+Yeah. So in the bots versus vehicle
+matchup, there are specific units that
+counter the opposite, right? So in the
+case of as a vehicle player, you have
+access to the pounders as Cortex and its
+counterpart, the Janis playing as
+Armada. And these units do AOE splash
+damage versus unit spam. So really, it
+can be very important. It can be a great
+counter to to your bot opponent rather,
+or even a vehicle player if they're
+clumping up their units. They're not
+migrating properly. You can get
+excellent trades, very costefficient
+trades using these counters actually.
+Yeah.
+Opposed to to the unit spam, T1 unit
+spam we see in a lot of matches.
+Yeah, they the those uh those Januses
+can be quite a pain. You know, you think
+you have a you you think you have an
+impressive force of of pawns or grunts
+or or some other T1 unit and suddenly
+two of those Janice appear and wipe it
+right off the face of the earth. It is
+it is a it is a bad feeling.
+But so so rewarding when you
+can be frustrating to micro again.
+Frustrating to micro. Yeah. Yeah. It's
+very difficult to micro that those
+missiles track and everything.
+Definitely definitely the right the
+right counter if your enemy is making a
+lot of uh a lot of expensive bots or
+even just clumping up a lot of units
+here. We've got a few of these Janises
+rolling out here.
+Yeah, very impressive unit. The pounder
+is also devastating, but you have to be
+a little smarter with it because of
+course it does have that lower range and
+uh a little bit slower of a fire rate.
+Although not that slow of a fire rate.
+It actually fires pretty quickly
+compared to compared to some of the the
+bots and such.
+Definitely much quicker than the Janice.
+We'll see if we find the Janis shooting
+here. I want to I want to give a live
+demonstration for anybody who might not
+have seen it yet. There they are.
+And you can see they tear apart. I mean,
+even these medium tanks, they do a
+tremendous amount of damage to. Of
+course, they have that huge cool down,
+so you have to be careful with them. But
+yeah, definitely a great counter. Now, I
+want to talk a little bit about Navy
+because that's uh that's sort of my
+bread and butter, and I I really love
+playing Navy, which is uh I I feel like
+that's rare. Like I feel like a lot of
+people hate Navy just because of how how
+weird the matchup is. Um but I sort of
+think of it like rock paper scissors.
+So, the the way that I describe it is
+that submarines will beat your assault
+frigots. Unfortunately, there's no navy
+here to show you in this map. dry as a
+bone here on this Martian lunar map sort
+of thing. Um, but anyway, your
+submarines will beat your assault frig.
+So, for Armada, that would be the
+Ellisaw. For Cortex, I think it's the
+Buccaneer. I could be wrong about that,
+though. Randy in quite a bit of trouble
+here.
+It looks like he'll survive, maybe.
+Oh, that missile. Oh, he cloaks just in
+time. What a good play. Sorry, I had to
+had to interrupt myself for that. That
+was close. Those Janises, man. So scary.
+The the assault frig beats destroyers
+because the destroyers have a they have
+a big AoE attack, but it's very slow
+firing, so you can surround them with
+the assault frigates very easily.
+Uh, and then the destroyers beat
+submarines because they have the depth
+charge launchers and they can outkite
+the submarines by basically going behind
+them. the submarines have to fire
+forward. To that extent, the submarines
+are sort of your siege option.
+When you need to uh when you need to
+take down naval defenses, your your
+submarine is probably your best bet for
+that. But it it kind of creates this
+interesting dynamic where you need to
+have a mixture of all three in order to
+have a competitive force. But also, you
+want to make sure that you stagger your
+forces in such a way that your naval
+field is is advantageous to whatever
+you're fighting. So, if you're, you
+know, you're fighting a bunch of assault
+frigots, build a bunch of submarines,
+fighting a bunch of submarines, build a
+bunch of destroyers, and you guys get
+the picture.
+Yeah. You want to
+Yeah. Yeah. That's a testament to how
+important it is to to understand the
+unit matchups and what counters what
+because it it kind of takes the the
+thinking out of out of the equation. If
+if you know the unit matchups and you
+know in the case of C se and naval
+battles what to produce, it can um it
+can make the game a lot easier, so to
+speak. If you just, oh, I see
+destroyers, I make frigots. If I see
+submarines, I make destroyers. It can
+kind of take the guesswork out of what
+you should be doing in in your
+respective role if you find yourself as
+a Navy player.
+Yeah, you sort of you sort of have this
+understanding and and it becomes a lot
+easier to uh be well, it becomes less
+daunting, right? you feel like less
+overwhelmed. Oh, wow. What a play.
+Picked up the the trans picks up the
+commander with the transport.
+Well, I'll be
+midvid snatches the victory with some
+anti-air. Quite a play.
+Um, but you know, maybe that goes into
+our our final segment that we were going
+to talk about here, the uh the the map
+awareness. Uh [snorts] do you want to
+introduce some of the topics that we had
+listed under there
+while I scroll through these graphs?
+Yeah, so first and first and foremost
+you you really want to be aware of is
+the map a wind or a solar a solar map.
+And we can easily confirm that by just
+using the UI uh in the top middle part
+of the map. We can see the average wind
+speed. We can see the percent risk to
+drop below a certain amount. And the
+game also gives some tools about when to
+build solar collectors over winds for
+the respective races. So, as we can see,
+it's five for Armada and six for Cortex.
+So, if the average wind speed is below
+those two numbers, you pretty much only
+want to be building solar collectors um
+on a map with this lower average wind
+speed. So, having a little bit of map
+awareness in the in the sense of what
+kind of power or what kind of power eco
+I need to be creating uh will definitely
+serve you well as a newer bar player.
+Yep. And then the other thing that we
+talked about as far as reclaimable
+resources, right? Making sure that
+you're taking a look around, checking
+for metal, checking for energy in the
+form of trees or mushrooms or whatever.
+Being being aware of all that those
+reclaimable resources.
+Um, that's going to be really important
+thing things to keep keep aware of when
+you're when you're looking at the the
+game before you've started.
+There's there's also effective terrains.
+That's another thing to be be aware of
+here. And if you can always hit the Oh
+gosh. F no, not F5. Let's see. There we
+go. F F4.
+Yeah. No, F4. Let's see. F4 is metal
+spots. There it is. F1 is your terrain
+map. So, I know I've got this big uh
+window. Let me move that out of the way.
+You can see the terrain map here
+highlighted by the different colors
+present in the uh present in the the
+hills here. And so it's important to
+look at that and and know what you can
+do. But also, if you highlight a unit
+and you hit F2,
+it'll it'll color the map and all the
+areas that that unit can move around on.
+So you can see the mountains you can't
+move on. Of course, I mean, a lot of
+times it's obvious, but sometimes this
+can highlight areas where you can move
+where you didn't think you actually
+could.
+Let me exit that vision. That's a little
+a little bit jarring. [laughter]
+Yeah, and that is definitely kind of
+ties into like what decisions you want
+to make as am I going to be playing
+vehicles on a map or am I going to be
+playing bots? It's like bots have the
+ability to to traverse all these say
+impassible terrains to vehicles. So, it
+can kind of give you a movement
+advantage or what have you over your um
+vehicle opponent if you're choosing to
+make bots on a map that has some kind of
+different terrains or topographies that
+inhibit prohibit vehicle movements.
+Yeah. Yeah. It's it's it's an important
+decision to make.
+Um and then the the last point that I
+wanted to talk about there's there's one
+more, but I'll I'll let you talk about
+it. The the point I wanted to talk about
+was metal densities. And I think this is
+a great map to showcase this because you
+can see that all of the metal spots. If
+we go into the metal metal view here,
+let me just slow this down. So you can
+see that the metal spots are sort of
+spaced out pretty evenly. We they're all
+kind of kind of evenly spaced, but
+there's a few areas where there's more
+than one metal spot put together. So you
+can see there's a few here. There's a
+few uh over here. Any of these areas are
+sort of point control areas, and you
+want to make sure that you fortify it.
+And so indeed that's what we see, right?
+Light laser turrets guarding the metal
+extractors. But then there's also these
+other areas where you have the the metal
+extractors spread out. And that's an
+important thing to be aware of because
+you want to make sure that you're
+producing the right units for the right
+job. So if you need point defense,
+you're going to want heavier units,
+maces, thugs, any of the medium tanks,
+all that sort of stuff. Versus if you're
+doing a wide open field, you're going to
+need lighter things like the text, the
+pawns, the grunts, any of those those
+fiend fendish units
+or the fiend.
+Yeah. T2 assault bot or Cortex.
+Yeah. Yeah. The the T2 assault Cortex
+bot, the Fiend. I have a I have a long
+outstanding hatred for that bot. I do
+everything I can to empower people to
+beat those because it's first first time
+I ever rage quit in this game was
+because of fiends getting into my
+backline and just tearing everything
+down.
+Hate those units with a passion.
+Uh do you want to talk about the
+to your point though?
+Oh, go ahead. Yeah, and this is kind of
+maybe a little more of an advanced topic
+for players talking about like
+distribution of mexes across maps and
+when am I making these heavier units as
+opposed to lighter, quicker, more mobile
+units is this is kind of um maybe he can
+develop an intuition about this perhaps,
+but as a newer player, you really want
+to be aware of the fact that if you're
+going to be in long drawn out fights,
+you want these heavier units. you want
+to be protecting these points, specific
+metal, you know,
+high metal density points on the map.
+Whereas on wider, more open maps that
+have more of a field of these mexes, you
+need to have these lighter units, I
+suppose, or more mobile units to move
+across the map and hit hit separate
+locations more quickly than if you were
+playing vehicles.
+Yeah.
+Or using maces for that matter.
+Yeah, it's it's it's definitely a
+trade-off when you go for those uh those
+those bots. They're not as quick as the
+vehicles, but also they're not quite as
+durable.
+So, it's you have to be aware of that, I
+feel like. And I think that's I think
+that's something that comes with
+experience, but
+hearing it from us and and seeing it in
+a game like this, you can you can maybe
+get a sense early on about the
+difference between the durability of
+something like 10 10 pawns versus uh two
+or three stouts or is kind of an
+interesting
+interesting mix of health versus damage
+per second output there.
+Um, and I think that does it. I think
+that's the the five tips. Did you have
+any any notes you wanted to add on top
+of that?
+No, that's that that's um a great great
+list so far. So, you know, e economic
+markers, early game harassment using
+that resbot. I mean, that is that's the
+best T1 unit in the game, I would say.
+Just
+I 100% agree.
+So much value.
+Yeah, you you can get a tremendous value
+out of that. I I absolutely agree. super
+super important. And then knowing those
+matchups, right? Knowing knowing that if
+you're going bots, you're going to need
+a lot more bots against vehicles.
+And uh knowing knowing how to deal with
+that is important. And then uh keeping
+keeping your eyes on the map, making
+sure that you're you're looking around
+and paying attention to the advantages
+that you can use, you can leverage
+against your opponent.
+Thank you very much for joining me
+today, Barcast TV. And to all of you out
+there, you lovely listeners, I encourage
+you to go check out part two. Again,
+that will be up on Barcast TV's channel
+where we discuss the next five tips that
+we have for you totaling a list of 10. I
+guess that's uh just the nature of
+things to make lists of 10. Very, very
+nice. And I hope you all have a
+wonderful, wonderful rest of your day.
+Thanks for watching.

@@ -1,0 +1,507 @@
+hello everyone and welcome back to the
+brightworks today we're going to be
+taking a look at something that
+well I forgot this video has been in the
+been a necessary one should have been in
+the works from a long time ago this is
+assuming you've read the title you
+already know
+the new crush video
+now this build that I'm going to show
+here is
+just my best attempt at it it's not
+based on a
+it's not based on a build order from
+anyone else but I know that those are
+out there
+but you of course are welcome to use
+this build in any of your games
+and let me know down below if you have
+any tips for this build that you can see
+that are going to be able to make it a
+little bit more efficient I think
+overall for this build I accessed less
+than 40 metal
+and uh there's a bit of energy access
+but that was that was kind of hard to to
+manage towards the end so that's
+definitely one area that could be a bit
+better
+but aside from that this is a a sub 10
+nuke and a sub 15 nuke Rush
+which you'll see here in a little bit
+starting off here I did get three mixes
+because these are a bit spread out you
+can afford to get all three without
+stalling on energy so I started off
+with three different mixes on their
+spots and then I went for wind power
+wind uh on a couple different attempts
+this took me three attempts in order to
+get this one which I think is the best
+of the three
+wind was a bit finicky on the other on
+one of them it essentially stayed at
+five for almost the entire match so that
+that run kind of died because I relied
+very heavily on wind power
+another one I did I used solar panels
+and it actually works really well you
+just have to be really on top of
+reclaiming all of your solar energy
+just so you're not leaving that metal
+there on the ground
+and that that run also was pretty smooth
+but this uh that that one I ran into
+issues later on with with build power
+constraints so this one I think was
+probably the the best of all those runs
+now you can see I I threw up a bot lab
+after my first six windmills
+and then I queued up two construction
+workers and a Lazarus so the first
+construction worker I'm just sending
+over here oh by the way this map
+it's called ice cream
+this is a uh this is a really popular
+new crush map just because there's
+always one player in the back line right
+here
+it's going to be essentially locked off
+from the rest of the World by the the
+mountain ranges here so this is a really
+common one for people to go for new
+crushes on so I figured it was
+thematically appropriate to show you how
+to do it on this map
+if you're playing this spot this is
+probably one of the one of the few maps
+that I would say it's okay to go for a
+new crush uh you do want to communicate
+with your team though of course let them
+know
+what you want to do I start building
+some solar panels here I was actually
+just experimenting with something
+there's an interesting trick to these
+solar collectors for Armada and it's the
+fact that you can actually space them
+closer to each other than you would
+think
+so you can see how the box is like
+colliding with the the other solar panel
+right there so it turns out if you put
+one space between them you can actually
+build solar panels
+in like just a much tighter
+configuration which is kind of
+interesting
+but I decided not to go over that other
+solar panel instead using the Lazarus to
+reclaim the botlab for the metal to fund
+a geothermal plant as you can see here
+sending the commander over to build a
+geothermal and once the commander gets
+here I start up a construction turret
+now I start stalling for energy but
+that's all right because for the most
+part I'm I'm just worried that I'm not
+accessing anything
+but I am stalling on energy so maybe
+another solar panel would have been good
+here
+I stopped the Lazarus from reclaiming
+this just before it finishes just so
+it's ready to be reclaimed but it is not
+gonna overflow too much metal into my
+bank my metal web
+you can see this construction worker is
+almost finished with this metal
+extractor here so after that it's just
+cued to come back this way that's
+because I plan to upgrade these at some
+point so I want it to be ready standing
+by here when the
+T2 construction worker comes by you can
+see we're almost done with the
+geothermal here we've gotten lucky with
+the wind basically staying at 9.9 this
+would probably be a lot slower if the
+wind was any worse
+that's that's really the the main
+constraint here but as soon as the
+geothermal comes up we suddenly have
+access to tons of energy meaning that we
+can put up these construction turrets a
+lot quicker
+so that's what I do I go up to three
+construction turrets here using the
+commander two
+help these along
+and then I at this it's at this point
+that I tell the Lazarus to finish eating
+the plot lab so that's what that does
+and the construction worker over here is
+just about ready now you can see I'm
+accessing a bit of energy here so I send
+my commander over this way to build some
+of these energy converters
+and I I go for four here initially but I
+think eventually I end up with six which
+I think is a pretty good number
+I want to just make sure that these
+energy converters are up so that I'm not
+wasting energy
+since I have it at my disposal
+I start sending the Lazarus to collect
+these solar panels Harvest those up for
+their 150 each and then after that
+it should pick up all these wind
+turbines as well again in case you
+missed my hotkeys and controls video
+to reclaim all of your certain
+structures in an area you just hit e and
+then hold alt left Alt
+and then left click and drag and it'll
+it'll eat up any of the things that you
+had hovered over so in this case was the
+solar panels it would need all the solar
+panels if I did the same key key
+configuration hovered over a wind
+turbine it would do all the wind
+turbines so that's that's how that works
+instead of my commander over here and
+detonate it because I do need a bit more
+metal to
+finish off this T2 lab
+and so I use the 2000 you get from
+sacrificing your commander in order to
+finish off this T2 Advanced bot lab
+so that will finish up momentarily you
+can see our in-game time is 5 minutes
+and 46 seconds
+so mostly just worried about making sure
+that there's enough
+time or rather that this is a quick
+enough Rush that they can't have an
+anti-nuke up yet
+this first Constructor I was actually
+debating what to do with this I was
+unsure about what I wanted to do with
+this Constructor
+so I just I and the decision I was
+trying to choose between was making this
+Advanced geothermal and upgrading my
+my metal extractors I decided to go with
+the metal extractors and then start
+another Advanced Construction and use
+the second one in order to build the
+advanced geothermal plant but the
+advanced geothermal plant is incredibly
+efficient it's
+1250 energy for nearly half the price of
+a fusion reactor
+uh yeah in fact more than less than less
+than half the price of a fusion reactor
+for more energy output
+so incredibly incredibly efficient to
+build these things so you definitely
+want to go for those whenever you can
+but yeah so I have the second
+Constructor start using its build power
+on the advanced
+geothermal plant and I bring the Lazarus
+over here to start working on tearing
+down this T2
+bottle lab
+this Advanced spot web and the reason
+for that is that I don't need this
+anymore all I wanted are these were the
+TT Constructors and after that I'm going
+for the nuke so I want to get rid of
+that turn its metal back into economy
+buildings
+that's that's 2 900 metal that's tied up
+in an advanced spot lab and that would
+much I would much rather have that be
+spent on
+some other some other building and their
+metal extractors or
+geothermals or energy converters
+whatever it may be
+um at this point I realized this
+Constructor doesn't really need to be
+here because it's already started this
+and the construction turrets can finish
+it so I just send it to go upgrade these
+metal extractors figuring this one will
+stay closer to this base
+so I'll just use this for once I'm ready
+to plop down the nuke
+now at this point I'm actually running
+into a metal stall so I take take one of
+these construction turrets and I tell it
+to help eat up this this bot lab as well
+as this construction bot here
+and with that we have enough metal to
+finish off the building and we're just
+waiting for the energy to build up
+eventually now this probably could have
+been a bit faster if I had told these
+Bots here to go to a low priority
+basically forced all this into high
+priority this this probably could have
+come up a little faster so maybe 30
+seconds or so shaved off of this this
+building's production but I think it was
+probably fine and it was probably worth
+having this Constructor build these
+Advanced Metal extractors just so that
+we're producing enough metal to be ready
+to build a nuke
+the nuke costs let's see here
+the new costs 8 100 metal and 90
+000 energy so very very expensive to
+build one of these
+and we need to make sure that we pull
+that nine nine or eight what is it 8100
+metal just looked it up yeah 8100 metal
+we need to make sure we we're able to
+pull that out of wherever
+well wherever we're gonna get that from
+I figure probably the the easiest option
+is first of all we can reclaim this this
+metal storage because I won't need it
+after I after I start building the nuke
+and the other thing is the nuke itself
+is going to be a huge metal sink so we
+need to make sure that when we're
+pumping metal into there we're not
+we're not accessing anything or depleted
+on anything we basically want to have
+the perfect amount
+so I settle for seven construction
+turrets I a previous run I had gone for
+eight and it seemed like just a bit too
+much so seven was pretty good and you
+can see it actually balances out nicely
+I'm getting I'm putting in 86 metal
+per
+per second into this
+this nuke launcher so it's telling me
+it's going to take about a minute and a
+half which is pretty good that's uh nine
+minutes and
+it'll be that'll be done in what nine
+minutes and
+sorry it'll be done in 10 minutes and 30
+seconds or something like that
+anyways
+be done it'll be done pretty quick
+um I think I said sub 10 minutes that
+looks like it wasn't the case
+hard to remember I recorded this and I
+was I was so focused on everything I
+forgot to remember the times uh but
+still pretty fast close to 10 minutes
+anyway I think there is a way to do this
+in under 10 minutes if you're you know
+absolutely goated
+but uh this is my best attempt at it so
+this is what this is what I decided to
+show you you know some some original
+content original original works of art
+we can see these metal extractors are
+coming up and online so we're all we're
+already up to 45 metal per second
+more than enough to fund the 86 per
+second draw because it'll stall long
+enough that we can produce all the metal
+I also send my Lazarus over here to pick
+up these wind turbines because they the
+wind is dropping and they just
+contribute they don't contribute enough
+power to my grid to be worth the metal
+that they cost also taking some of these
+construction turrets and tearing down
+this
+metal storage because I don't need it I
+don't I don't have that much metal to my
+name so not worth having the metal in
+the storage tied up in metal
+so the nuke is almost completed we're up
+to 89 90 and this is when I start to
+metal stall
+which was sort of unfortunate but this
+metal extractor finishes up just in time
+so I'm like uh okay I'll just I'll just
+uh let this finish and indeed it didn't
+end up slowing this down very much at
+all so sub 11 minute I guess we could
+call it uh basically basically finished
+up at the 11 minute Mark and at this
+point we're just waiting for the nuke to
+finish right so the important thing is
+that the the nuke launcher takes 1042
+energy and eight metal per second in
+order to charge nukes
+so it's important that when you're
+building things when you go for the
+expansion you don't want to drain so
+much energy out of your system that you
+can't fund the nuke being built
+so I popped on an energy converter and
+then I realized I'm using way too much
+energy so I tell all of these to pause
+and then I just use the advanced
+construction worker in a T1 bot to
+build this thing in fact I think I even
+yeah I turned the T1 bot off as well so
+this is this is draining 108 Metal or
+rather 108 energy per second Which is
+less than the I mean quick maths here
+but we we basically have an excess of
+300 energy so I'm just making sure I'm
+not spending more than that so that the
+nuke has plenty of energy to charge
+now we're about halfway done with the
+nuke which does mean that we are
+well basically just waiting right now at
+this point it would be good to
+communicate with your team and let them
+know that you need a scout maybe ask
+them where they want the nuke place
+because I just targeted the back area
+over here
+um this is this is a pretty good area to
+Target because they'll blow up all the
+metal stuff over here and it'll also
+blow up the geothermal plant and also
+the nuclear land some of it sometimes
+depending on where you put it it'll
+collide with these mountains
+but yeah this is a good point to to get
+into chat talk to your team ask them if
+they have any areas that you think you
+should that they think you should nuke
+if they've scouted anything if they know
+where any anti-nukes are make sure you
+avoid those to the best your abilities
+and if you have a player that's already
+has an air air lab out and we're you
+know working on that sort of thing uh
+make sure to ask them to make a few
+Scouts and either give them to you or or
+Scout themselves
+now the nuke is almost done I've started
+up a fusion reactor this is sort of not
+not really the point of this video the
+the transition out of here but I just
+wanted to see what it would what it
+would cost like whether it be viable to
+go for a fusion reactor while you're
+still charging the nuke and indeed it
+does you can see that as soon as this
+thing finishes charging I unpause all of
+these and the nuke almost immediately
+stalls on energy so that's what we're
+avoiding and that's why I was
+restraining all this build power back
+here but as soon as it's done I start
+building all this stuff and you can see
+the nuke is launched and we'll we'll
+call it we'll call time officially as
+soon as the nuke lands
+uh whenever that will be looks like it's
+going to be maybe 13 30.
+13 25.
+boom 1326.
+so go ahead and Mark that down 1326 I
+think that's a pretty good new time I
+don't you know I usually I don't build a
+anti-nuke until minute 14 or so
+so this is a pretty good pretty good
+nuke rush now be aware of course that on
+this map specifically ice cream uh
+people are going to expect you to new
+crush so they'll probably have
+anti-nukes out a lot quicker
+if you're playing this backline spot
+also remember that instead of going for
+this other Fusion going for an antidote
+is also a good idea
+your teammates will be thankful
+especially the ones around here
+but yeah that's my uh that's my 13 was
+it 1326 new crush
+not sure how you call a new crush
+whether you call it by the time the new
+glands or the time the nuke builds 11 11
+minute nuke chamber and 13 26.
+nuke explosion
+uh anyway I hope this was helpful I hope
+I hope you guys got to see the build
+order
+um feel free to share this around if you
+if you think this is worthwhile give it
+some practice make sure to jump into a
+game like this and and practice doing
+this Builder because it was really tough
+I there's actually a lot to manage and
+it doesn't seem like it but I I don't
+consider myself an APM hero right I
+don't have thousands of disposable
+action per minute to to spend
+micromanaging and I'm also not that that
+great at it in general
+so make sure you practice this before
+you throw it into a into a public game
+before you know just in case something
+goes wrong this is obviously ideal
+circumstances they might send out
+bombers they might they might have units
+or something whatever might go wrong you
+just want to be prepared for that and
+and know what you're doing that way you
+can improvise when something needs to
+change
+anyway I think that's going to be all
+for you uh hopefully this hopefully this
+helps you guys and you you've uh been
+able to gleam some sort of information
+out of here feel free in the comments to
+discuss this discuss any points you
+found let's take a look at the
+statistics here
+uh metal produced metal excess 33 metal
+excess so I think that's pretty good
+that's kind of a
+you know the the lower this number the
+more efficient the build order is right
+and that's that that metal access
+probably comes down to like the the
+starting metal is probably like 10 of
+that or something
+like when you just land your commanders
+generating metal and you lose a little
+bit
+so I don't I'm not sure what the other
+metal access came from maybe one of you
+guys can spot it but I think 33 is
+pretty good
+energy excess of 9.5 that could have
+been some that it could have been
+converted into metal so that definitely
+could be improved
+but aside from that I really think this
+was a pretty good uh pretty good attempt
+at it let me know what you think and uh
+please consider subscribing if you want
+to help me hit my goal we're already up
+to 300 now so I don't even know I I
+thought I thought maybe this channel
+would get to 150 subscribers and we've
+already doubled that so
+I guess uh we'll just see how high we
+can get anyways that's all from me hope
+you enjoyed I'll see you in the next one

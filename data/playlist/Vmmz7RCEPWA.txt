@@ -1,0 +1,1551 @@
+hello everyone welcome back to the
+brightworks today we're going to be
+taking a look from start to finish how
+to get from the early game into the late
+game this is a really big topic and so I
+would not be surprised if I miss a thing
+or two here and there so I'm expecting
+that you guys are going to have lots of
+questions so feel free to leave those
+down in the comments and let's get right
+into this so first of all you spawn in
+right your commander drops and uh
+specifically on this guide I wanted to
+focus on how to how to start on the
+front line how to build from the front
+line so I've chosen a map that's pretty
+popular and it is all front lines it's
+bismuth Valley of course and on this map
+everyone has their own lane to play
+which means that you're basically going
+to be playing the front line no matter
+where you start so it's a it's a great
+map to Showcase that as far as the build
+goes here you can see that I'm gonna
+whoops I'm gonna try and focus a lot
+more on the numbers here rather than the
+uh just the the general specifics so
+oh you can see that the metal income
+right now is six from these metal
+extractors so whether you're spawning on
+actually I'm going to slow this down
+because it's already we're falling
+behind
+uh so much to cover and so little time
+here but I'll do my best uh so six is
+generally good typically you want to aim
+for eight uh on most Maps that'll be
+possible because your commander gives
+you two and then there's usually about
+six metal of metal extractors available
+on this spawn on bismuth Valley there's
+only uh four metal available uh but on
+other spawns here you're gonna have more
+or less uh depending on how where you
+spawn but basically you're aiming for
+six to eight uh with those first metal
+extractors and then you're gonna go into
+wind turbines I like to build I like to
+queue up six wind turbines and halfway
+through or basically once I get to
+around 60 energy production that's when
+I start building the lab so it's metal
+extractors until I'm at about six six to
+eight metal
+then it's windmills until I'm at about
+uh about 60 to 70 energy then it's the
+T1 lab and then it's back to making
+windmills after after the lab is built
+before the lab is even finished building
+a Q3 text right away you should always
+if you're playing Armada you should
+always bring out three texts first first
+thing in every match
+uh and so I queue these up and the way
+this works is that the commander is
+going to continue to scale power until
+we're at about 100 power
+uh and then he's going to switch over to
+building out of the bot lab because some
+of these some of the Bots that we're
+going to build here take about 100 power
+per second to uh to pump out
+you can see that tick what shot up to
+like 170 as we build this Constructor
+you're gonna see it's going to start to
+drain here we're going to take about a
+well yeah exactly 191 energy here in
+order to uh boost out this first
+Constructor this first Constructor I'm
+going to be sending backwards this is
+really common on on front Lane Maps is
+that you'll have some metal behind you
+but also you may have attacker behind
+you so this this first bot might not go
+backwards they might go forwards and in
+that case you can usually skip this uh
+this second and you'll see a third one
+come out here too
+now a note about the simulation here I
+am just playing on a blank map so it's
+just me with no other contestants so the
+way that I'm simulating this is I'm just
+going to have all my units move across
+the map as if they were lost to combat
+and we're going to treat that like a
+lump sum loss of metal here
+um we'll get we'll get into that further
+on into the t2 and T3 stages how exactly
+that might come into play because of
+course you would actually res you would
+actually be realistically reclaiming and
+resurrecting uh those units but in this
+we're just going to take it as a net
+loss sort of to simulate the worst case
+scenario uh hopefully hopefully right
+hopefully you're not going to be in the
+worst case scenario every time
+um there's a few things that I do in
+here that are also a little bit like
+ideal case scenarios like for instance
+being able to push up this far uh which
+sort of balance it out so hopefully uh
+those those kind of balance each other
+out it's sort of a sort of a yin and
+yang and I'm just doing the best that I
+can to show you guys how to manage your
+your front line while you're also
+building an economy I'll point out steps
+where I think it's probably unrealistic
+uh and and I'm also going to highlight
+steps where I think you're probably
+likely to see in game
+anyway we can speed this back up to one
+you can see the second Constructor was
+not boosted by anything so it was just
+it was just raw dogged out by the uh by
+the lab here
+um and you can see that I I use the
+second Constructor to build a third
+Constructor here if you were if you
+didn't have to send this one backwards
+you could just use this first one to
+boost out the second one and then use
+these uh as if they were they were these
+two Constructors here but anyway a first
+Constructor is going to start up a
+construction turret right away
+and usually the ratio I like to go to is
+about two Advanced solar panels to one
+uh build uh one construction turret
+that tends to work out pretty good here
+and there
+uh but definitely one of the uh one of
+the the problems you run into here is
+energy so uh this is this is my first
+note of things that I would probably
+recommend differently on this this map
+specifically but also just being aware
+of it does take a lot of energy to build
+these these T1 uh Advanced solar panels
+here so what you might consider doing is
+using this after you build a
+construction turret use it to build
+maybe six maybe 12 more wind turbines
+before you go into the advanced solar
+now we really want to get to that
+advanced store as quickly as possible
+it's the most efficient energy
+production that we have at least for
+this stage so it's really important that
+we do end up eventually getting there
+but yeah we're gonna we're gonna have a
+little ways to go before we do
+anyway this first bot is going to be
+sent forward and its purpose is to move
+forward and claim these metal extractors
+behind our commander so I'd recommend
+this if you're in for for the front line
+player
+um if you're going to be playing the
+front line get your commander out and
+start harassing down the enemy's metal
+extractors as soon as you can especially
+on maps like this where you can see the
+metal spots are worth different amounts
+these ones are worth 2.8 whereas these
+ones are only worth 1.8
+really really important to deny your
+enemy any of these these high high value
+metal points here even at the cost of
+not claiming them yourself and that's
+what this bot is for this bot is going
+to come along through the back Lane and
+it's going to eventually put down these
+metal extractors here
+while our commander is out on the front
+lines denying economy from the enemy
+because as long as you're denying it
+from them uh you you can sort of think
+of it as even on your scope so as long
+as they don't have these metal
+extractors I'm I'm free to relax on
+taking these metal extractors like it's
+a net zero once I have these it's to my
+benefit so of course you want to get
+these as quick as possible
+um but you you can think about it in
+that way if it helps ease your mind
+so now you can see that I'm bringing out
+pawns now normally of course these would
+just be on your front line you wouldn't
+just be running them into the back line
+like this but I'm just sending them
+across just as just to simulate that
+these are lost this is quote unquote
+lost metal
+um that's that's not being used at the
+moment
+that that becomes more more important as
+we step into the t2 stage but for now
+things are just moving at a normal
+normal Pace here yeah we're moving in
+one it's a little a little bit slow
+and you can see we've cleaned these
+metal extractors back here we're
+starting a Blazer defense just that's
+that's kind of a common thing I tried to
+try to play through this as if I were
+actually playing it for uh you know a
+multiplayer game
+and uh so so that's why I'm building
+these defenses whereas you know if it
+was a bot game I wouldn't have to worry
+about this but I I want to show you guys
+some measure of reality here
+um so this is a really bad thing I've
+stole completely on energy and I think
+this would have been prevented on one
+hand if I had gone for a little bit more
+wind production earlier on it would have
+let me build these these wind turbines a
+lot faster before the wind power shrunk
+down
+and that might have been that might have
+been a tremendous benefit either way we
+have the first win our Advanced solar
+panel up and that's going to help us
+scale really tremendously so getting
+these these Advanced solar panels helps
+pull us away from the windmills and get
+us into a nice nice economic uh lead
+here there's also another thing which is
+this geothermal plant which I actually
+didn't realize until earlier on here but
+that's another helpful tip for you guys
+if you're looking to push into the into
+the front Lanes here and there's an a an
+accessible geothermal plant like this
+just sitting in the middle of the open
+um definitely claim it it's a it's a
+huge energy boost here it's even more
+efficient than these Advanced solar
+panels
+um I guess it is to the benefit of this
+being a more general guide the fact that
+I didn't go for that geothermal because
+that's obviously not something you're
+always going to have the benefit of
+having
+uh but it is it is something to keep
+keep in mind if you're looking for a uh
+an advantage here remember that you
+always want to take advantage of
+whatever natural resources are out and
+about on the map
+now I'm just using the commander here
+patrolling it back and forth you know
+ideally you would you would actually
+have Bots here you'd be contesting this
+would all be micro dependent um but
+that's a subject for a different video
+how you actually control your units how
+you're going to do that
+um there's there's there's guides out
+there
+um check check the tutorials Channel
+because there's a tutorials playlist
+because there's info about that
+um but anyway this bot has finally made
+it to the front lines and we're going to
+finally get these metal extractors we're
+we're simulating this as if we were able
+to stall out this front lines and keep
+them from building these metal
+extractors and once we get ours up and
+running uh things are going to look
+really nice here
+now this is pretty common on this map
+that one player ends up in the middle
+here and then the the other player the
+the player that would be right on this
+swing uh sort of ends up leaking into
+this Lane but it's also pretty common
+that that doesn't happen and we have one
+two players down here in the middle and
+one player here that's where it becomes
+really important to dynamically adjust
+your situation to whatever your uh
+whatever your enemy is doing right so if
+they have if they have two players here
+you need to maneuver one of your
+teammates into helping you here or at
+the very least make sure that everyone's
+aware that your line is probably going
+to break at some point that's just the
+reality of it and there's no uh
+there was no shame in approaching that
+realistically uh just as long as you let
+everyone know so it's not surprising
+everybody the whole team doesn't have to
+make a snap decision when they uh when
+when they when they need to react to
+this
+I've shifted the unit queue to a more
+realistic one uh this is one that I like
+to use a whole lot and it is Five Pawns
+with two racketeers and a Lazarus and
+you just set that on repeat
+uh when you do that that's going to be
+really really helpful to get you those
+those Siege units out the the rocketeers
+here to start melting down light laser
+defenses and then the pawns are great
+because they give you a ton of vision
+they help these racketeers shoot out at
+range but they're also quick enough to
+jump on top of any Siege units that the
+enemy might be bringing out at this
+point energy converters are really
+important I've sort of changed my mind
+on these I used to think that these were
+sort of uh sort of devils in Disguise
+just similar to the the T1 solar panels
+I'm changing my mind about them I think
+especially on maps with really cheap
+wind energy and by Cheap I guess I just
+mean abundant
+they actually can be really really
+useful and they can give you a nice
+little economic Edge uh when you're when
+you're looking to step up into that T2
+game uh convene this this replay I've
+marked out the t2 transitions for myself
+so we'll know when I when I was thinking
+about doing those here
+um very very obviously
+uh for now I'm building some static
+defense back here again trying to
+simulate what would happen if you were
+actually uh worried about holding this
+line a little bit so building some
+Beamer turrets here maybe I wouldn't go
+for Beamers maybe I'd go for light laser
+turrets here
+you see that I've also queued up a
+gauntlet I was I was thinking of like
+the most expensive thing that I could
+put down as like a last case scenario
+kind of the least least efficient way to
+defend this line I guess you is another
+way of thinking about it and so I put
+this Gauntlet down and eventually that
+will be built but yeah it's gonna it's
+gonna be a while before we see that in
+the meantime we see more and more units
+streaming across here and so one thing
+that you might have noticed is that
+there's a gap between unit production so
+you can see we made this first initial
+10 Pawns and then after that there's
+this Gap where we have these rocket Bots
+coming out we have the uh the the
+Lazarus coming out the more pawns coming
+up so there's like this this period of
+time where there was no units out it's
+those lulls and activity let me like
+illustrate this actually so
+you imagine your army value is like this
+and it kind of gets up to this high and
+then uh over time you stop producing in
+order to Eco and so your your unit value
+is going to dwindle and then once you
+get to here you're at like a critical
+State and there's some there's some
+value right there's some value where
+once you cross it the enemy is going to
+be able to completely storm your side of
+the map so the trick is to get your
+units up to here and then instead of
+going down this low once you get to oh I
+don't know maybe here you realize okay I
+need to turn unit production back on I
+need to stop echoing and you start
+building up units again and then you let
+it you let it Coast out again and then
+eventually you continue that cycle and
+eventually you're gonna you're gonna
+spiral upwards as opposed to spiraling
+downwards
+that line that value by the way just you
+know this this kind of flat value that
+you're always constantly trying to stay
+ahead of is your enemies unit value so
+this this line actually will change and
+this this line is your your enemies uh
+unit production so it's important that
+you keep an eye on that make sure that
+they're well for one they're not teching
+upwards because that's an easy way for
+them to increase that that bar really
+really highly
+um their their army is going to be way
+more efficient than you
+um and it's also if they're if they're
+just focusing entirely on unit
+production whereas you're focusing more
+on economy you can see at this point I'm
+just building uh resources here we've
+got one bot working on a uh geothermal
+plant oh and this was a note I wanted to
+let everyone know about if you hold left
+alt and then you left click on a unit or
+well you do anything you click on a unit
+it'll put it next in line for the build
+queue
+so what that means is say you have you
+know the two racketeers Five Pawns and a
+Lazarus on repeat here if you let if you
+hold left all and you left click the
+construction bot it'll finish up
+whatever bot it's constructing and then
+it'll just build one construction bot or
+one of whatever bought the EQ that can
+be really really handy in case you want
+to pump out one or two extra Bots but
+you don't want to disrupt your entire
+unit queue so keep that in mind for
+future reference
+at this point Doug Gauntlet has started
+up and you'll notice that I'm paying
+attention to my my energy infrastructure
+uh here we go time for uh T2 is what
+this is going to say here
+yeah
+so now at this point the player is
+thinking about the player it's me
+me the player is thinking about going up
+to T2 so I'm going to clear this off the
+map and uh let's slow this down so we
+can actually take a look at what uh what
+what the actual status of the game is
+here um so you can see that I as far as
+numbers go I'm up to 35 metal per second
+I'm up to about 750 energy per second uh
+more or less and that is that is
+hindered a little bit by this Gauntlet
+that's still going up but once this
+finishes uh we'll actually get to see
+what the uh the True Values are here
+um okay yeah so you can see now we're
+just spending everything on our T2 lab
+which we've popped down here we have a
+we have a Constructor putting 36 metal
+per second a single Constructor you can
+put 36 metal per second 185 energy per
+second into one of these uh
+one of these these T2 Labs here so it's
+important that we reclaim everything we
+can here and this is the first stage
+where it becomes really important and it
+highlights the importance of
+Resurrection here so you can see uh we
+are nowhere near close to paying for
+this T2 lab we've got so far about a
+thousand metal pumped into it this lab
+is another 650.
+um that's that's only about half the
+price of this T2 lab uh where does the
+rest of that metal come from well it's
+tied up right here so if we take a look
+at all of these units right here I guess
+well let's not include the last the res
+Bots because those wouldn't be
+resurrected so you can see in all these
+units we have about 1 680 metal
+you don't get the full cost of your
+units back so let's call this maybe a
+thousand metal uh to simulate the the
+loss of units here but also remember
+that this is just my units so there's
+going to be enemy units that are also
+engaging with yours on the front lines
+going down and if you win those
+engagements if you push into those
+engagements and you take them in a smart
+fashion what you're going to end up with
+is you know the the combined reclaimed
+metal value of both armies here and so
+maybe it would be around 1 500 maybe
+that's what you could squeak out maybe
+it would just be about a thousand but
+either way all that metal is eventually
+going to funnel back to your economy and
+that is how we're going to finish up the
+the production here for this lab that
+way we don't stall as we are right now
+or you can see we're trying to use 71
+metal a second but we have nowhere near
+the uh the metal production in order to
+fund that
+so that's something to keep in mind the
+other of course is if your Commander
+goes down or if you just no longer need
+your command on the front line I would
+argue that my commander is pretty much
+invaluable or pretty much non-valuable
+at this time on the front line
+um and so you might consider sacrificing
+your commander for an extra boost of
+metal just to get that T2 lab up and
+running quicker now we are 12 minutes
+into the game this is by far not the
+quickest TT lab this this I would not
+consider a rush by any standards this
+this is not intended to be a uh a quick
+thing this is supposed to be a stable
+build kind of you know you just you
+build until you're uh
+you build until you're you're satisfied
+um but you can see there's this huge
+lull in time where there's no units
+coming out if we turn this back to 1x
+speed here
+you can see there's this there's massive
+amount of time and we're still not going
+to have units for a long long time here
+because what we're going to produce out
+of this this lab the first thing we're
+going to produce is two construction
+Bots and four Butlers which we should
+see here any second there We Are One
+Construction but two Butlers and then
+the same thing and so that's gonna be
+two Butlers per construction bot and
+you'll see the the reason why we're
+doing two of them is one goes backwards
+one goes forwards this is another one of
+those things where if you're on a uh if
+you're on a map where you're basically
+just spawned in the back lane or you
+have attacker behind you something like
+that you you don't need two of them you
+just need one and you just send the the
+construction bot forward you technically
+you'll see that I actually built three
+so you you would still need two uh but
+you wouldn't need one that goes
+backwards
+these Butters are going to help this guy
+and he's going to go all the way to the
+back of the map and start building
+construction to or rather building
+Advanced Metal extractors forward and
+then I have another another Constructor
+here that's going to be building uh
+building all of them forward which is
+really nice we can see this geothermal
+plant is up and running just in time
+because a thousand energy is right
+around where we want to hit in order to
+uh fully saturate a T1 lab make sure
+that we're producing as fast as we can
+here you usually won't have this
+actually if you don't have the
+geothermal you'll be stuck around maybe
+700 700 to 600 with a couple Advanced
+solar panels you can see the advanced
+solar panels we have here are about uh
+well exactly 375 energy for the five of
+them
+um where usually you want to be a little
+bit higher than that you want you want
+to be up around maybe six to six to
+seven hundred uh these windmills are
+supplementary energy that's that's where
+it's all coming in from and so it's
+really important to start those up I
+know this is something that I'd
+encourage or especially my Armada
+players to look into is building these
+cloakable Fusion reactors I've actually
+become a really big fan of these they
+can they can turn out a a good amount of
+energy and they manage to hide your
+economy Center really really nicely
+especially if you're playing on the
+front lines you're going to be
+incredibly subjected to run buys and so
+you're not so worried about your economy
+and being brutally efficient you're
+you're did I say that right your economy
+being brutally efficient oh that's a
+little bit of a tongue twister there uh
+you're more so invested in making sure
+that your your economy is safe right so
+rather than building static defense you
+can of course just cloak everything and
+then you're gonna have a a hidden uh a
+hidden reactor here and if they run by
+they're not going to be able to find it
+now this is something I complain about a
+lot in the the replays but I figure I
+should probably put this on camera I
+should probably get a guide out here so
+it doesn't look like I'm just
+complaining without a reason
+um if you are if you're looking to fund
+a reactor uh start eating up your solar
+panels because even the advanced solar
+panels are not nearly as efficient as
+the uh the reactors are so you can see
+I'm dedicating tons of build power to
+eating up these solar panels you can see
+that's almost 500 metal that comes back
+in each of these it's uh it's 370 mil so
+I guess closer to 400.
+um 400 metal comes into each comes in
+each time that I eat one of these solar
+panels up and we can see that we are
+about a third of the way done producing
+this uh this reactor here so getting
+getting this metal into the reactor is
+going to be really really nice to make
+sure that we can actually uh Tech
+everything up now I might have eaten
+these a little too early maybe I should
+have waited until this was about
+maybe half done maybe a third of the way
+done
+um just so that that metal instantly
+finished up the reactor but either way
+just make sure you're getting up those
+solar panels especially T1 solar panels
+as well it didn't help that I was also
+upgrading all the metal extractors at
+the same time but the real kicker is
+that I'm not producing units right now
+so if we pause the game here you can see
+this is this is the amount of units that
+I would have had out on the field this
+is it and it's I mean it's not a lot
+it's it's six racketeers and 25 pawns
+um that's about 2 000 metal worth of
+2000 metal worth of army here it is
+unrealistic that you're going to get
+away with that much Army now if you have
+this much static defense you have a
+bunch of light laser turrets you're
+starting up heavy laser turrets you've
+got a gauntlet up radar jammers Beamers
+all this great stuff
+maybe maybe it's possible that you're
+going to be able to get away but
+remember that this unit composition here
+a lot of these are going to be dead by
+now so it's not even really going to be
+25 pawns it's going to be like 10 pawns
+and four rocketeers and like an ideal
+scenario
+so this was extremely greedy this is
+this is what you do
+when you have a huge positional
+advantage and you want to Tech up to T2
+what you can expect right now is that
+they are going to push you and they're
+going to push you hard and with these
+units they're probably going to die and
+you're probably going to lose most of
+them and they're probably going to break
+your line and try and get into your back
+line here
+uh and it's gonna be really hard it's
+gonna be really difficult to hold that
+and so that's why it's important that
+you have static defense lines not not
+just one line but you have rows of
+static defense basically all the way
+back as far as you you know as far as
+it's feasible to do here
+and you make sure that you when when
+they attack you and when you lose ground
+you don't lose everything all at once so
+they can't they can't get a net positive
+out of out of whatever they kill right
+so
+that's why it's important uh to remember
+that these units here that are on the
+front line are likely going to be pushed
+in because their army is still
+continuing to grow especially if they're
+not teching yet they're remember their
+your army is just continually on a your
+army stopped here and then now it's just
+on this decline their army has grown up
+to here and then it's just gonna keep
+growing it's just gonna keep growing now
+eventually let's say uh right here is
+where you hit that T2 Spike eventually
+your army is still declining here right
+but once you hit that T2 Spike
+or rather once you start producing T2
+units your army value doesn't grow it
+doesn't it doesn't grow like this it
+doesn't grow in like an exponential
+pattern
+um like the T1 it grows like this like
+it grow it it goes like straight up
+relative to T1 anyway it's super super
+efficient way way more efficient than uh
+than the T1 stuff so that's what you're
+really banking on is once you get those
+T2 units out they're going to absolutely
+demolish any T1 units that are out on
+the field
+that isn't a long way to say that if uh
+if you find yourself in this position
+and you find that you have managed to
+get up to a T2 lab and you're you manage
+to eke out a reactor here
+uh you are probably going to get pushed
+in really hard and it's going to be
+really difficult to hold that how would
+I recommend you hold that
+that's a great question I'll tell you uh
+sprinters are a great option against T1
+tanks because they can get this around
+and the tanks can only fire at one of
+them they have to be microed really well
+though so that's important hounds are
+just as well they're more expensive and
+they're slower but when you put on their
+Gauss mode for their for the Hound they
+can definitely do a really really nice
+job of cleaning up those those T1 units
+making sure that they can't really get
+very much value out and that's that's
+really important uh the other option is
+probably the welder but this is sort of
+the greediest of the three this this is
+like least to least to most greedy I
+guess I would say
+um the welder is slow and tanky and it
+does a lot of damage but you have to
+have a lot of them out and you have to
+have them in position already and so
+what that means is you're going to have
+a really hard time getting those into
+the right yeah into the proper positions
+here
+when you're when you're looking to uh
+when you when you're looking to defend
+your front line it's going to be really
+difficult to do
+you can see I was taking this very
+seriously I started up in anti-duke here
+um of course this is a really late
+anti-nuke if there was a player on the
+other team that was rushing a nuke you
+know this would be way too late for it
+but obviously you're going to be
+scouting or at least you should be
+scouting and it's uh it's important that
+you you check for that so as far as
+whether this is too early or too late
+that's that's subject to the individual
+contingencies of the the specific game
+that you're playing
+um but certainly this is by no means the
+fastest anti-nuke and you would probably
+prioritize this a little bit higher if
+you were uh
+if you were if you were worried about
+them rushing a nuke because you didn't
+see a player on the front lines and they
+were there were no air out or something
+now uh I'm finally producing units and
+you can see the the unit spread that
+I've gone for here is just hounds and
+welders and this is a pretty pretty
+all-around solid unit composition to go
+for
+um you can just cue this in the back one
+or yeah well in the in the back of your
+mind and leave it running and eventually
+this is going to do really good work for
+you
+uh the hound and the the Sprinter or
+rather the hound and the the welder or
+make up basically two of the main
+important things which is having a lot
+of health and having a lot of range and
+so when they work together they can do
+really really good work
+you can see I'm already starting up
+another uh another Fusion reactor here
+which is really important
+the the Eco scaling that I usually tell
+people to go for is one reactor one uh
+or sorry one reactor two energy
+converters another reactor another two
+energy converters
+um another two energy converters after
+that so so four I guess after the second
+Fusion reactor and then and then go
+under your Advanced Fusion reactor
+what's important is the first Advanced
+Fusion reactor you don't put a lot of
+build power behind so maybe two or three
+uh construction turrets and it's gonna
+come up really really slowly but it is
+going to passively build you a little
+bit of economy in the back line and once
+that is finished in a couple minutes
+you're gonna have this huge power Spike
+literally a power Spike uh that is going
+to power all of your
+excuse me all of your energy converters
+here
+now you can see I send this guy forward
+and again this is unrealistic in a lot
+of maps you're not going to have the
+option to go for an advanced geothermal
+plant but if you can uh that's an extra
+thousand two hundred fifty energy
+you can just you can just toss on top of
+your uh your economy and it's going to
+be really really nice for you
+so you can see finally more units are
+coming out but really not a lot we've
+got two hounds and a welder on the front
+lines and uh if I had been pushed in
+here it would things would have been
+really bad Commander could have gone
+down that would be a huge metal sink all
+this static defense could have gone down
+and so it's really important that we're
+using the res Bots here in order to eat
+up anything that we can on the front
+lines here
+um any any metal that we can send back
+is going to expedite this whole process
+so uh minutes could be shaved off here
+by reducing the the amount of metal that
+we have to generate and replacing it
+with metal that's actually salvaged off
+the front lines
+it's not it's not unlikely that you'll
+see thousands of metal left on the front
+lines here I mean you can see just in
+the in the Bots we have up here there's
+1920 metal and uh it certainly it
+certainly could be much higher than that
+left on the on the battlefield
+I built a pulsar up here this is usually
+a good idea if you're gonna if you're
+going to be setting up a static defense
+line just build a single Pulsar because
+it can snipe things really easily super
+super long range and so I can reach out
+into the into the enemies back line and
+just poke things down really really
+nicely
+this is also my favorite uh static
+defensive line that you can build the
+sort of combo is heavy laser turrets the
+wardens or the OverWatch depending on
+which uh
+which which are Armada or cortex faction
+you are
+and then going for some of these uh
+lightning turrets or the uh the flame
+turrets for cortex and you just mix
+these together and what this gives you
+is AOE damage as well as high uh High
+you know spikes of damage the the
+overwatches the Wardens
+um and what that means is that you're
+basically going to have all of your
+bases covered more or less here it's
+gonna these will melt down pawns really
+quickly the lightning turrets and the uh
+pawns and ticks and that sort of thing
+grunts
+um and then the overwatches will melt
+down any sort of medium tanks or uh
+centurions heavy Bots that sort of thing
+um and they'll do really well against
+that so now you can see unit production
+well and proper is actually underway
+we've stopped it we've stopped most of
+the economy here we've dedicated half of
+our build power back here to just
+producing units and you can see that
+we're actually uh over producing a lot
+of energy here a lot of that is due in
+part to this Advanced geothermal plant
+coming up and online which gives us a
+tremendous amount of energy to work with
+all of our energy converters come online
+giving us an extra 18 metal per second
+as well that our our Advanced uh metal
+extractors are also up and running
+so by this point things are looking
+really good uh unit production is up on
+online and uh now that we're swelling in
+metal you can see that I write out time
+for T3
+um now we're not jumping straight to a
+T3 lab it's just time to get ready for
+T3 uh so what does that mean it means
+build power so we can see in fact we
+have the construction bike coming back
+here construction bot is going to be
+building up a nice array of construction
+turrets this is usually how I like to
+build them is in two rows but you can
+also do three in fact I think I upgraded
+this to three later two or three gives
+you enough surface area for these these
+construction turrets in order to uh
+in order to build enough stuff really
+quickly it's going to be enough build
+power to throw up Advanced Fusion
+reactors energy converters all that good
+stuff and uh you'll you'll see I'm
+basically just going to set this up to
+start happening in the background
+really I'm thinking about this because I
+noticed that my my metal is starting to
+swell and I can't really spend it on
+these units now it's time to switch into
+a different Army year because we're
+getting ready for that late game the T3
+late game we're no longer thinking about
+T2 units we're taking we're thinking
+about T3 units
+um so that's why we're going to switch
+to Sharpshooters now Sharpshooters are
+very expensive on the energy front which
+means that our overall metal production
+is going to fall because remember at
+this point our metal production is
+almost half done by the uh the metal
+extractors and half done by the energy
+converters here and so with eating up a
+ton of our energy we're actually going
+to be sinking quite a lot of that into
+uh
+sinking quite a lot of that energy into
+these Sharpshooters here which is good
+because we need to spend our metal
+anyway but the Sharpshooters are coming
+up these are absolutely critical if
+you're going to be going for any sort of
+late T2 stage unit and heading into T3
+we're right on the border here of
+transitioning from T2 to T3
+and so the Sharpshooter are going to be
+super important to burst down Shiva
+Razorbacks
+um even Titans and juggernauts if you
+have them and enough number here
+remember that surround bonus also
+applies to these so if you set them up
+in a really big concave they can
+actually get some really high damage out
+um they're they're already ridiculously
+high damage but if you just put some
+more in there it's going to be even
+better radar and radar jammer should be
+should go without saying those are
+absolutely critical to any sort of long
+range unit here if you're going for fat
+boys or hounds or anything else really
+long range unit we're going to want to
+see some of those radar and radar
+jammers but we might not expect are
+these sprinters
+these are also really important because
+what they allow you to do is to open up
+points of Defense with your
+Sharpshooters whether it's static
+defense or units that are positioned in
+a certain way and it allows your
+sprinters to run through
+so what you should always be thinking
+about is how can I harass my enemy and
+slow down their economy and of course
+that means destroying their their
+economy buildings right and so the
+sprinters are a really good option for
+that they're almost as fast as a tick I
+think they're actually a little bit
+slower
+111 versus uh we can check here probably
+yeah there we are 111 versus uh 132 so a
+little bit slower than to take but not
+by much but they do way more damage
+obviously
+and they're they're definitely the the
+best option that I found to complement
+this Army kind of cover all the bases
+they allow you to swarm the enemy with a
+sort of high tier unit but also maintain
+a
+maintain a level of
+uh adaptability so you can you can swing
+around the map without actually having
+to be worried about hey am I going to be
+it are my units out of position because
+of course these Sharpshooters are
+extremely slow
+um versus where you you have the
+assistance of these uh these sprinters
+and you're going to be in a much better
+position to react adaptively
+um continuing to build static defense
+this is something I also encourage all
+my Armada players to invest in is a
+paralyzer EMP Miss launcher
+um if you look at the range on this
+thing it is tremendous I mean I can hit
+half the map with this this single EMP
+launcher and uh this will benefit not
+only you but literally every one of your
+teammates I mean look there's there's
+maybe one or two people that this can't
+help out up in the northern section here
+if somebody's dealing with a huge push
+of units like you know big contingent of
+Tanks or something or maybe there's a
+massive static line that's really
+difficult to break through
+two EMB missiles can shut down a static
+line really really nicely and change the
+entire tide of a battle and just I mean
+just completely wipe it away here
+um now also remember see we're stalling
+on energy or stalling on metal rather as
+we're trying to upgrade here again we
+have to take into account the amount of
+reclaim that's going to be out on the
+field so if we select this now and we
+actually disinclude the T1 units let's
+just assume that those have all been
+destroyed by now
+uh you can see we have about 12 000
+metal and T2 units just left over over
+here
+um yeah ideally these would be they
+wouldn't actually be running across
+right they would be on the front line
+they'd be skirmishing they'd be you'd be
+you'd be posturing them around to try
+and uh keep your enemy pushed back here
+you'll notice I didn't upgrade these as
+well I feel like it would be unrealistic
+to upgrade these if you if you have the
+advantage where you can upgrade these to
+T2 metal extractors uh you're definitely
+already in a good enough position here
+and you probably could just win the game
+with T2
+so I'm I'm leaving these unupgraded as
+if to simulate that maybe they're just
+barely holding on and I have to replace
+them with the commander every so often
+which is why they're not being built
+into uh into T2 units at this point by
+the way the commander is at a huge risk
+if you keep it on the front line TT
+units can tear down commanders extremely
+quickly so it's pretty likely that this
+Commander would go down so I'm not
+really going to do much with it at this
+point
+uh anyway we were talking about the uh
+the amount of units here
+if we there we go just include all this
+so 12 350 metal and you can imagine that
+if even half of that was reclaimed and
+sent back we would have a huge economic
+boost in this massive economy back here
+would be uh would would grow a whole lot
+quicker
+now I've left a little note for myself
+indicating that uh one of the things
+that I'm thinking about here is
+reclaiming these Fusion reactors because
+well these cold fusion reactors are nice
+they are pretty inefficient as far as
+you know energy per metal goes so it's
+much better to reclaim these and put
+that metal into expanding the economy
+using these Advanced Fusion reactors
+uh so here's a little here's a little
+ratio that's important for you to
+remember one of these Advanced Fusion
+reactors is going to produce enough
+energy for four of these energy
+converters and then a little bit extra
+on the side and you can put that towards
+building units or building structures
+you know whatever it might be basically
+this is the the cue that I always
+encourage people to do this is a really
+low APM thing to queue up and you just
+build an advanced Fusion reactor and
+then four energy converters another
+Advanced Fusion reactor and four energy
+converters
+and if you keep doing that you're gonna
+be in a really nice spot in the late
+game you're gonna have plenty of power
+you're gonna have plenty of metal coming
+in and your economy is going to be well
+balanced you're not going to be draining
+all of your energy and then suddenly
+you're not producing any metal and then
+the whole the whole economy collapses
+right you're gonna actually have this
+really nice balance between these two so
+take note of this this is important to
+do
+now there's also tons of energy
+converters that I have out and about on
+the map you can see there's four up here
+and there was three in this back line
+here so that's why you don't see a lot
+of these opening up but eventually uh
+you have to kind of imagine that these
+might get harassed down by by sprinting
+units these ones are exposed over here
+so I wanted to show what I would
+probably do if I uh if I wanted to
+actually expand the infrastructure back
+here again I'm thinking okay I don't
+actually have the metal for this this is
+this is like the worst case scenario
+right where you you haven't reclaimed
+anything off the front lines you've just
+lost every unit which is unrealistic but
+um you know it's it's possible and so in
+that case you want to make sure that
+you're being hyper efficient with the
+metal that you do have in your back line
+and that's why we're going to reclaim
+this and feed it into producing another
+Advanced Fusion reactor here
+you can see once this is about halfway
+done uh you can see the metal production
+there right above the the energy cost
+right below the progress
+um you can you can see that it's it's
+really uh
+more or less about halfway done is when
+we can reclaim these labs and feed them
+in there although we probably should
+have reclaimed these Labs a little bit
+sooner but anyways now we're thinking
+about a T3 T3 Gantry now that we're up
+to two Advanced Fusion reactors that's
+usually right around the amount of
+energy production that I like to think
+is sufficient for going up to a gantry
+so what I'm going to do is I'm going to
+send this this T2 Constructor I had over
+here I'm just going to start up a T2
+Gantry I'm going to use the build power
+that I had for the t2 lab to build the
+Gantry it'll be sort of slow but that's
+fine because we're not really worried
+about it I've also adjusted the unit
+queue here I've added on archangels I've
+added on ghosts
+um important units to mix in there
+because by this point there's definitely
+going to be an air player and there's
+definitely going to be some sort of T3
+units on the field and if you can use
+those ghosts to paralyze them say for
+instance Razorbacks even Titans though
+or Shiva or any of those T3 units your
+snipers are going to have an even easier
+time melting them down and you're just
+going to be a happier camper overall
+now we can go back to 1x speed here and
+we can see that I'm building up some
+static defense on the front here this
+isn't really where I would build the
+static defense I'd probably build this a
+lot further forward but I wanted to just
+have this under construction just to to
+emulate what it would be like if you if
+you were building static defense while
+you were uh
+yeah well while you were defending the
+front lines here
+you see these pit bulls not going down
+for some reason it's odd just just
+standing at attention I suppose
+um but yeah we're just going to continue
+to expand the uh the front lines here as
+if you were building all this defense
+likely a lot of this would have actually
+been destroyed like the laser turrets
+and all this stuff so you'd be
+rebuilding this defensive line uh while
+you're protecting it with your units but
+for this case it was just mostly
+important that we were taxing the
+economy the same way that we might if we
+were building up the static defenses on
+the front line
+and you can see the Gantry is almost
+finished we're basically done with the
+start of the T3 economy here uh we're
+we're almost done building the energy
+converters we need for these Advanced
+Fusion reactors and at this point we're
+actually going to need more energy to
+produce units out of this Gantry here
+one of the things that I'm going to do
+is eat up this T2 lab I don't plan to
+use it for anything else and so I plan
+to either step down to T1 or step up to
+producing only T through T3 at this
+point so it doesn't really make sense to
+keep that lab around it's just metal
+that could be going into something a
+little better here
+and you can see we are now at an energy
+deficit where we uh we can't convert all
+the energy or rather we can't produce
+enough energy to convert it all so I'm
+actually just going to start up two
+Fusion reactors knowing that these T3
+units are really really energy dense
+now we will take this moment of reprieve
+here where the economy is just growing
+kind of linearly here to take a look at
+the amount of metal that we would have
+spent so aside from the t2 units over
+here we now have this huge cluster of T3
+units here and you can see that this is
+almost 13
+13 400 metal in units on the front lines
+and again a lot of this would go down
+and a lot of it would be reclaimed maybe
+uh 10 000 or so metal might come back
+out of this maybe nine thousand metal
+um and that's a lot that's that's
+definitely enough to fund this economy
+this economy would be growing a whole
+lot quicker you can see that in this
+sort of simulation it's 29 minutes and
+the first Marauders are out and about on
+the field here we're at 176 and uh metal
+yeah metal production
+about 8 000 ish energy production give
+or take with the wind
+um and we are we're starting to pump out
+Marauders the Marauders are a great
+option early on into the T3 stage
+because they're cheap only 970 metal
+um they're quick too so they're a great
+rating unit especially on big open flat
+Fields like this and as the front line
+player it's going to be really important
+that you're always looking for
+opportunities to harass the enemy
+launch an EMP missile here because I
+just want to uh take a look at how it
+works you know just just show it off and
+you can see it paralyzes this huge field
+of units you can imagine if these were
+enemy units and this was all paralyzed
+and you managed to jump on this with a
+bunch of sprinters or fiends or I don't
+know maybe tumbleweeds or something like
+that
+um yeah they would be unhappy to lose 13
+000 metal worth of uh of units here to
+just a single EMP missile and it kind of
+just shows you how how important these
+EMP missiles can be
+they really really complement an army
+very nicely
+now the advanced Fusion reactor is
+almost done here and once we get the
+second one up and running we're gonna
+have a huge amount of of metal at our
+fingertips because we're going to have
+enough energy to continue producing or
+to continue converting but we're also
+going to have enough energy to fund unit
+production here so I'm already switching
+to Razorbacks
+um this is a T3 unit queue that I really
+like you do three Marauders a Razorback
+and a Vanguard and that sort of covers
+your bases as far as the Vanguard having
+a huge AOE the Razorback being a really
+tanky and really uh robust unit for
+pushing and the Marauders are sort of a
+swarmy uh quick unit that you can use to
+wrap around enemies and and get that
+surround bonus really quickly
+so this is a this is a composition I
+would definitely recommend at least for
+our model players
+harder to say for cortex because you
+have a less diverse range of characters
+to play with in the T3 field
+um I guess I would just say to make sure
+that you're mixing in catapults with
+your Shiva
+get a couple cargoth out of here and
+there and yeah you're gonna be fine
+um a little bit different that that play
+style is a little bit different and
+we'll have to take a look at that on its
+own sometime in the future here
+um but yeah and you can see we're
+hitting the properly game we've got uh
+three fusion reactors here as well as
+the advanced geothermal plant can't
+forget that that is actually a lot of
+power coming in
+um and we're starting up our fourth
+advanced advanced Fusion reactor you can
+see that we're still not producing out
+of every energy converter out of all the
+energy converters we have we're only
+doing about uh
+6800 energy per second
+um
+which means that not even all of them
+are closed at the moment
+or not all of them are open rather
+and you can see this T3 Army is starting
+to grow exponentially
+now again what you probably noticed
+there is again there's that lull in unit
+production
+right you have these you have these T2
+units coming out
+and they're going to be on the field and
+then there's that gap between when we
+have the actual T3 units coming out the
+Razorbacks the vanguards some of the
+early Marauders maybe
+um and and you're not really gonna have
+any units so again you should expect to
+be pushed back when that happens and
+ideally you don't fall back beyond your
+initial line of defense but if you do
+that's what these D3 units are great at
+is mopping up any sort of push if they
+continue to try and shove through
+um so in that case just remember that
+this is a lot of metal that's going to
+go down it's going to die and you're
+gonna lose it and it's going to be it's
+going to be it's going to suck because
+they are going to get really close to
+your base and if your teammates don't
+help you they can be really damaging
+um but it's important to remember that
+this metal is still out there on the
+field and you need to get rest spots out
+and you need to you need to suckle that
+metal back up fold it back in and then
+you're going to be in an even better
+position than you can see uh player here
+is at right now
+we are 33 minutes into the game and
+we've got a sizable T3 Army we've got
+loads of marauders we've got a couple
+Razorbacks things are looking really
+nice you can see just how important it
+is to scale up your economy quickly and
+make sure that you're continuing to
+scale it in the back line I know that
+this is quite a lot to focus on all at
+once it really is you're worried about a
+whole lot of different stuff
+you're trying to manage economy you're
+trying to manage uh infrastructure all
+this important stuff
+you can see I have these energy
+converters cute but I thought better of
+it because I realized we're not actually
+even opening all of our energy
+converters at the same time right now
+because of unit production so what I
+actually decided to do is go for another
+Advanced Fusion reactor back here
+which is really really important now you
+can see that I've started up this here
+now this is uh this is going to be a
+part two to this video not not really a
+part two to this video it's gonna be a
+separate video so feel free to go check
+that out but uh this it's important to
+to build this little array here which
+you can see is I'm building two rows of
+construction turrets
+and uh in front of that we're going up
+to the T1 bot labs
+now this is important because when you
+build these T3 units they're obviously
+going to be very prone to being
+de-gunned they're they're a very obvious
+Target for a commander that's looking to
+dig on them so it's important to
+surround them with units that are
+disposable as sort of a uh a screen I
+guess so that they don't get uh the T3
+units don't get approached by cloaked
+commanders or you know cloaked anything
+for that matter coach scuttles or uh
+spybots or whatever it might be that's
+trying to sneak up on the visual
+Spectrum on any of your your units that
+are pushing forward
+now the other the other important thing
+aside from building a swarm of T1 units
+is you need to make sure that you get
+res Bots out because if you think about
+it this is a tremendous amount of metal
+that's being left out on the field here
+again 32 000 metal in this T3 Army
+and uh aside from being able to
+resurrect that Army and continue to push
+forward with it you also want to be able
+to fold that Army back in your your if
+you leave that metal on the floor your
+enemy you're just giving the enemy an
+opportunity to pull that metal back into
+their economy and build up to the same
+strength as you
+there's kind of this weird um tug of war
+right where if you have say you have uh
+scaled your overall metal like the total
+amount of metal that encompasses
+everything you own to this point
+and your enemy has only scaled their
+total amount of metal to say this point
+sorry I'm not sure what these are here
+I can't even delete it interesting there
+we go
+um and then you you start to Plateau
+because you're uh you're you're worried
+about building economy or something
+um so you're gonna be you're going to be
+growing like like slower than the than
+they are
+um see they kill some of your units
+they're they're gonna they're gonna lose
+some value initially but then they start
+to resurrect eventually their their bar
+is going to become very very similar to
+what yours is and so we see these in the
+graphs all the time
+um where these players kind of run into
+each other
+and you can see it kind of looks like a
+spider's leg but yeah you can see this
+is this is the enemy's line and they
+they are under your value and you've got
+more units in them but if they start
+resurrecting your units uh and
+reclaiming your units right about here
+ish on the on the graph
+uh you can see that they're they're
+going to catch up to you eventually
+so it's really important to make sure
+that when you're when you're producing
+these units you're sucking up all the
+metal that you leave on the field so
+that you continue to scale and they
+don't
+now you can see the red spots are being
+pumped out and uh we have uh we have a
+ton of units being thrown out here on
+the field
+now at this point you have a T3 Army and
+you're ready to you're ready to go and
+uh you're you're you're probably feeling
+pretty good at this point and you're
+you're ready to continue to push forward
+and win the game at this point Things
+become really difficult to decide on you
+you have to choose between how you want
+to engage with the Enemy where your
+units are most valuable is it worth
+engaging with their T3 units are you
+trying to do a run by send these
+Marauders really quick maybe one of your
+teammates is pushing around those are
+all higher level tactical decisions and
+things that you're probably just going
+to have to get comfortable making when
+you start playing beyond all reason so I
+think that's a good place to leave it
+here this kind of shows you how to get
+all the way up into the late T3 stage as
+far as notes on economy you're just
+going to want to continue to scale with
+this pattern just set up a couple
+Advanced Fusion reactors and then four
+energy converters per Fusion reactor
+you're gonna be in a really nice spot in
+the back line here
+um and you can do that kind of passively
+while you micro your units remember to
+continue controlling the types of units
+that you're pumping out whether you want
+to Tech up and go for Titans or Thor's
+or any of those really expensive ones or
+you want to continue to spam out cheaper
+units remember to manage these units if
+you see Juno's out on the field switch
+away from ticks switch into pawns and
+make sure at least one of these is
+producing red spots every once in a
+while so that you have enough red spots
+on the field to pick up your T3 units or
+slurp up the juicy juicy wreck piles of
+everything that they stomp across in
+your push thanks a ton for watching if
+you enjoyed this video and you found it
+helpful feel free to leave a like down
+below I'd really appreciate it helps
+with that video engagement number that
+drives all YouTube analytics
+and it always just makes me bring a
+smile to my face I hope to see you in
+the next video this has been the
+brightworks peace out

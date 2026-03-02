@@ -1,0 +1,133 @@
+in this video I'll cover a few really
+important things I wish I knew when I
+started playing beyond all reason these
+tips are game changing let's get started
+with some Basics find your commander
+Anytime by pressing control plus C you
+can see all your idle buildings and
+workers here and can cycle through them
+with control plus b and if you hear a
+ping or alert press F3 to see it now
+your commander comes with the D gun for
+500 energy you can one hit kill anything
+in its path but it has a short range so
+obviously you can't just walk up to an
+experimental unit and try this instead
+you'll need to learn about your cloak
+cloak units that stand still cost only a
+little bit of energy per second it costs
+more if you move note that cloaked units
+will still appear on the radar and can
+be revealed by countermeasures or if an
+enemy gets too close to you your
+commander has the highest build power in
+the game use it to assist with critical
+projects and notice how your commander
+has a line of sight and this farther
+green dotted range that's your radar
+range it can allow you to attack units
+and buildings beyond your line of sight
+however attacking into the fog of war is
+pretty inaccurate later on at tier 2 you
+can build structures which increase the
+accuracy of long-range fire but the buff
+gets smaller with each building so it's
+advised to build no more than three for
+an entire Allied team also radar can't
+see past physical barriers so try to
+place them up high and near the edge of
+terrain to get the best view possible
+and don't forget that you can dump fire
+into the fog of War if you know enemies
+or structures are there be sure to check
+bars really helpful online guides and
+Discord to learn even more tips and
+tricks that I didn't cover here on to
+building and combat tips worth knowing
+right away if you plan on using wind
+energy hover your mouse over the wind
+icon to note the average wind power on
+your map and to learn if wind power is
+even viable so you know how to hold chip
+to queue up any action right let's say
+you want to insert an action in front of
+a queue without canceling and starting
+over just hold the spacebar when you add
+the new action to insert it to the front
+of the queue you can also use shift to
+build multiple things in a line hold
+chip plus alt to build in a rectangle
+and multiple Constructors can split the
+queue amongst them but beware buildings
+explode when destroyed and this can
+cause a chain reaction devastating to
+prevent this space your buildings out
+once a building or unit is placed click
+on them and hold space plus X to see two
+red rings that show the explosion radius
+for death and a glowing one for
+self-detonation which is useful for
+surprising enemy swarms and preventing
+them from reclaiming your metal finally
+if you build basic solar collectors or
+Tier 1 energy to metal converters you
+can reclaim these less efficient
+buildings once you get started on tier 2
+to reclaim a good amount of metal that
+you might be needing phew that's enough
+about building shortcuts now let's look
+at some Army commands Control Plus click
+will get your group to move in formation
+that means they'll move at the speed of
+the slowest unit in the group if you
+hold click and move your mouse in a line
+your selected Army will set themselves
+up evenly across the line you drew
+excellent for perching an army next to a
+cliff or around units don't forget that
+flanking an enemy or building meaning
+you attack them from more than one side
+will increase the total amount of damage
+your units can output and note that at
+max range lasers only do 50 damage but
+this increases up to a hundred percent
+when you're right up against them some
+actions like repairing attacking and
+reclaiming can be set to an area by
+clicking and dragging on the object this
+creates a round zone of action for your
+units okay now let's say that your
+producing units like crazy and lost
+track of where some of them went no
+problem just select the units you're
+looking for and press Ctrl Z to select
+all of them on the entire map you can
+also double click to do the same thing
+but this will only capture the ones
+within your view screen here are some
+final tips you may not know units with
+higher ranks have reduced reload times
+and higher Health Bots have a greater
+ability to Traverse rough and hilly
+terrain than Vehicles do however
+amphibious vehicles can move along
+uneven terrain as well and hovering
+vehicles cannot be attacked by
+underwater Torpedoes from sub Marines
+the corners of a unit's icon shows
+whether it can attack air land or
+underwater there's some really critical
+info here and when you're setting up a
+game you can change locations number and
+the size of Spawn zones there's also a
+ton of ways to customize your gameplay
+experience for example under
+accessibility you can specify the teams
+can share one color or everyone can have
+their own finally hold alt and slide
+your mouse to the edge of the screen or
+use the middle Mouse button to change
+your perspective don't forget to sub and
+share my Channel with others I make all
+sorts of funny reviews and easy to
+follow guides

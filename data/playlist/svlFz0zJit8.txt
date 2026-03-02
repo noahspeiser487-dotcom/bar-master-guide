@@ -1,0 +1,584 @@
+hello everyone and welcome to the
+brightworks this should be a shorter
+video covering the bombing Essentials
+for cortex as opposed to Armada uh I've
+skipped through the first few minutes of
+this here because it's essentially the
+same as the video I made about Armada
+bombing if you care for an explanation
+on the the strategy behind picking a
+spot and you know why here on this map
+and you know all that go check out that
+video because I go more into depth on
+that here
+this is just where the the build order
+diverges from that uh
+uh that video so this is where we're
+gonna pick off you can see what I have
+here is three mixes and the order that I
+built them in was two Maxes
+followed by six of these wind uh
+windmills
+the third Max went up and then I built
+this soar battery
+sorry not a solar battery just a just a
+regular battery the energy storage
+and then I threw up a bot lab
+and that's that's the last thing I just
+did and you can see we're a minute and
+49 seconds into this game so that gives
+you kind of some perspective on where in
+this game that we're happening um this
+is all that Glitters by the way just in
+case we're curious what map this is
+um and I'm going to be showing you how
+to transition from here into bombing
+um this is this is probably the most
+common way to do it although you can
+technically do it with vehicles
+um Bots is just the best way because
+it's cheaper and that's really all there
+is to it
+uh but yeah so so let's unpause here and
+we'll we'll get right into it um
+so should show you what units I'm going
+to queue
+tutorial the or rather the the Armada
+version of this tutorial we made a
+construction bot followed by a grave
+robber followed by another construction
+bot
+I'm going to show you that you can in
+fact omit that second construction bot
+and did this entire build with just one
+construction bot uh so we're going to do
+that here
+um the commander of course should be
+rallied to build with this Factory
+um and we're gonna unpause and we're
+gonna watch how this unfolds uh
+again helpful if you need to know that
+command so you need to go to the
+bathroom or somebody is disconnected
+now the uh the Constructor is going to
+come out
+and the first thing we're going to do is
+throw up four of these construction
+turrets
+and drag this over here make that old
+shorter
+and then the grave robber is going to
+come out and
+then now I am going to do something that
+I forgot to do in the other demo which
+is build a metal storage
+this will be very helpful because later
+on you're gonna want it when you Tech
+out of all this
+um
+you're gonna need that in order to to
+not overflow a bunch of your metal to
+the to your teammates not that that's a
+bad thing in in certain circumstances
+but it can definitely be the wrong
+decision when you need every medal you
+can get and indeed for this build order
+you absolutely do
+uh so we're we're gonna be building up
+four of these construction turrets and
+then we're gonna be building some
+Advanced solar collectors
+uh for uh cortex just like our motto
+we're gonna go for four of them because
+I think wind energy is going to be
+sufficient on this map
+um so let's move the commander over here
+and let's have him build
+let's have him build four more of these
+uh wind turbines
+and hopefully that's going to be
+sufficient enough to to fuel our
+construction here yes I'm aware
+as long as you're not stalling you know
+using all of your resources that's
+that's a good problem
+um if you're if you're overflowing
+resources I mean unless your teammates
+are asking for them specifically we're
+actually going to queue up two more here
+unless you're you're your teammates are
+asking for them specifically
+um
+you know you typically don't want to be
+overflowing resources
+without some reason
+um we're not sorry not gonna reclaim
+that we're gonna reclaim the bot lab
+after he finishes this
+um these are going to help her clean the
+bot web as well
+um and then our commander is basically
+gonna go
+well I guess he can help build this um
+it's sort of a balancing act right you
+you have to get your commander away far
+enough that he doesn't get in the way
+and and when you when you explode it it
+doesn't uh cause problems for you but at
+the same time you know you don't want to
+just waste all that build power that he
+has it's a good 300 build power it's a
+it's one and a half of these turrets
+just in your commander alone
+uh now you can see we are going to start
+stalling on metal which means that I'm
+going to move
+in this is going to get us up to 300
+we're really aiming for 500 more or less
+the wind will kind of go up and down so
+we're pretty close to that threshold the
+next thing here is we are going to build
+our aircraft plant
+Commander is far enough away just have
+them keep walking just in case
+and then you send the grave robber in
+your team is down to its last of course
+that's why there's a AI sitting in the
+corner over there used to make sure that
+we are uh you know we don't lose the
+game immediately in a team game of
+course this isn't a problem because
+you're going to have uh
+you're going to have enough uh teammates
+that sacrificing one of your commanders
+is not a problem
+now we're going to build this air lab
+and in the other tutorial I built three
+Scouts and 10 bombers in this tutorial
+I'm going to build three Scouts and
+eight bombers
+we're gonna put them over here
+I do remember to turn off that land
+configuration that's a that's important
+note
+um and so we've eaten up our commander
+and now what we can do
+use this guy to help pump these bombers
+out uh let me let me explain actually
+before I get into that let me explain
+why the cortex bombers are different
+than the Armada bombers so the Armada
+bombers drop Six bombs I believe it is
+you can see that these drop five
+um but their AOE is is a lot higher so
+these actually have a much easier time
+bombing big you know clumps of things
+like uh the windmills the the
+construction or the metal extractors the
+construction turrets the advanced solars
+too
+um these are much better at targeting
+targeting structures and so you need
+less of them
+um so the the rule of thumb for our Mata
+was you basically need a
+uh you you basically need a
+a buddy system right you need to send
+two of these bombers to take out
+facilities like two of these bombers to
+kill these uh
+these uh
+windmills here and
+actually the one I actually pull up my
+own windmills
+um but you know you need two of those
+bombers to kill the windmills too to
+kill the you know the metal extractors
+sometimes three to kill the the
+um the construction turrets I'm gonna
+pause once more
+um just so I can talk about this stuff
+without the game time progressing
+um but you can see I was much more
+efficient if you go and compare this to
+the the other game uh I believe that one
+was like seven and a half minutes so I
+was actually slightly more efficient
+this time around
+um getting these bombers up you see you
+can really crank these things out super
+fast there's probably even you know a
+little bit here and there that I could I
+could tune up even better
+really really get these early bombers
+out as quick as you can
+um at a speed like this I mean if you're
+under seven minutes you are probably
+beating most of the anti-air tourists
+that are going to be up unless somebody
+is like really you know aware of your
+strategies like they recognize you it's
+not impossible for that to happen bar is
+still a pretty small community so you
+know that's one of the nice things about
+this community but it can also be to
+your downfall if uh someone knows that
+you regularly bomb
+they might say hey get some anti-air up
+you know so and so they're they're well
+known for bombing um
+indeed I've gained that reputation
+except for my Naval expertise rather
+than my aerial expertise but you know
+we're all constantly improving so that's
+one that's part of the fun of it
+anywho
+aside from people who are extremely
+paranoid and have already thrown up
+anti-air all over the place
+um there's likely not going to be very
+much anti-air for you to deal with here
+at the beginning
+um which is great but you have to know
+how to take advantage of that so same
+same exact concept for the uh cortex
+side as the Armada side say you know the
+the line essentially is like this per se
+um and you know this freak here has like
+a crazy amount of anti-air for some
+reason maybe maybe one of these other
+players was harassing they were like
+sending shurikens up these little these
+little stun paralyzer drones
+maybe they're sending those up so
+there's there's like anti-air in the
+middle of this field
+um same same idea as the Armada you're
+gonna you're gonna right click and then
+drag until you get the the spacing on
+these that you want so I'm kind of just
+pulling these until eventually they're
+in a spot that I like
+um where I know that they're not gonna
+collide with his anterior
+um and then sending them all the way
+back and you know you're going to do the
+same thing the bombers you're gonna do
+the also the same thing you first you
+want to move them up to like some sort
+of neutral position some you know ready
+position uh somewhere along on the map
+before eventually you break them into
+groups little strike groups and send
+them off to go bomb whatever you found
+uh with your Scouts so say you found
+wind farms from one player say you found
+one player with a bunch of construction
+turrets you know somebody else has a has
+a factory that's that's further up or
+something
+um you know all good targets for you to
+start bombing
+and keep in mind when you're bombing as
+well you can bomb the things at the
+front like you know there will be a base
+a player that starts right here as well
+as one that starts right here never mind
+that ping
+um you know one here one here
+any of these bases that you're flying
+over say you say you take your bombers
+and you you know you you fly them over
+this base because you're trying to bomb
+Eco back here
+you can drop bombs on this base you know
+you can you can blow up this base and
+just just as you're flying over it and
+then you can still move them towards the
+space and they'll be recharged by the
+time they get over there
+that's important to note to just to you
+know really crank out the maximum
+efficiency of your bombers
+um now as cortex that's you know that's
+that's where it that's that's the same
+as the Armada so if you've seen the last
+video that should that should be very
+familiar
+um the difference here is your choices
+after you've bombed
+um you actually have a slightly
+different one
+um you can Tech like in the other video
+you you now have an economy that's uh
+somewhat strong you know with your
+Advanced solars and your windmills and
+all that you have enough of an economy
+to Tech up to tier two Bots
+um and like in the other video you will
+also want to share with your teammates
+you know get them get them their T2 Bots
+and start upgrading everyone around you
+if everyone is upgrading their economies
+then your whole team is going to be all
+stronger and you know they might not
+give you credit for it but you'll know
+in your heart that you're the reason
+your team won it's because uh they were
+all rocking a a bomb economy because uh
+you you know you were you were good on
+getting T2 units up quickly
+um it's not uncommon to see T2 units up
+before you know the 10 or 11 minute Mark
+um and indeed you can do that with and
+still crank out a bunch of bombers
+um in the same same build order
+um the way you do that of course being
+you know you take this guy and you you
+select your Advanced spot lab and you
+put it down
+when you run out of metal the first
+thing you eat is your aircraft plant
+which is 840 metal
+that all goes into the t2 Factory and
+then what you do is you eat up your
+metal storage which is another 340 metal
+and that'll get you pretty close to what
+you need to be at to uh to build this
+Factory after that you can also build
+some of these energy converters and
+those will start working away on the
+energy that you're accessing because
+you're not going to be able to spend
+you're not going to have enough metal to
+spend all your energy
+um so you're you know you're gonna have
+you're gonna have some excess energy
+that you can turn into metal to help
+that process along a little a little
+faster
+and all that being said if you do that
+all all well and you you know you you
+control that properly
+you can get T2 units out really quickly
+especially if you you have your
+teammates buying units from you we're
+going to unpause here
+and we're gonna let these units do their
+thing
+so now see these guys are going to fly
+around and they're going to avoid that
+Big Field of anti-air here all of our
+bombers are gonna go here
+and let's say like this guy finds a big
+windmill farm right here
+he's built 20 windmills all in one big
+area we're gonna hit a and right click
+and drag all over that area
+and these guys are just going to blanket
+that field in tons of bombs
+all those bombs and now you can keep
+moving them backwards
+keep moving them backwards and then bomb
+this guy's Eco say his e goes all in
+this area over here
+bam you've you know you've now taken out
+two players Eco at which point you can
+split your bombers put these guys over
+here you know pull these guys over this
+way
+you know maybe this guy just harasses
+this guy over here or something remember
+you need less bombers for cortex versus
+Armada so you can really split these
+guys up really well one bomber is
+sufficient to do quite a lot of damage
+to a base
+um you can see their explosion is
+actually a lot larger if you're if
+you're fresh off the other video you'll
+like it'll be noticeable to you um
+just how much more powerful these bombs
+are
+but anyway
+you're you're gonna you're you know
+you're gonna direct your bombers around
+you're gonna try and be as efficient as
+you can with them and eventually they're
+going to get shut down either by
+anti-air or people get Fighters up or
+whatever it is however they deal with it
+eventually your bombers are gonna go
+down
+you have the luxury of being in the back
+line so what that means is that you can
+now go for T2
+um which we talked about or your other
+option is to start making these
+shurikens now if you've sent bombers out
+you have to remember that that means
+people are going to start building
+anti-air
+um you know it's like a reflex right
+like you just you know someone bombs
+your base you're gonna put up a bunch of
+anti-air to to prevent that in the
+future right like I mean that makes
+sense
+um
+but if you if you want to transition to
+shurikens after this you have to be very
+careful about the front lines because
+they're also going to build uh anti-air
+to protect from your bombers going in
+and destroying all them
+um speaking of destroying all of them
+don't be afraid to send your bombers
+into these little nooks and crannies but
+just make sure that you're kind of
+controlling them manually to make sure
+that they bomb along like Pathways you
+know big big areas where it makes sense
+to to bomb
+um you know coming from the side here
+and then bomb along this front here any
+of these straight lines are good ideas
+for bombing
+um
+just because if they have defenses there
+all your bombs are going to land on
+something
+uh so anyway
+uh that's that's your other option is
+you can go for these these paralyzer
+drones which uh cortex does not have all
+right sorry rather our model does not
+have
+um the Armada has gunships and
+gunships are interesting they they
+really are
+but they are so outclassed by the
+anti-aircraft that can shoot them down
+that it's almost impossible to get a
+good enough amount of value out of them
+before they're destroyed and their value
+is in the dirt
+um so that's why I don't recommend you
+go you go uh
+gunships as Armada but you can go
+paralyzers as as uh cortex
+just because you can crank out so many
+more paralyzers
+um so now you see you know we're up to
+we're at 10 minutes eight seconds that
+probably could have been faster because
+I wasn't really paying attention for a
+while there
+um and you know we can start pumping out
+these T2 units we uh with a metal form
+but that's okay we can eat this metal
+storage because we don't need it we're
+we're way excess metal
+um and that'll be fine and then you know
+get this guy back here and he'll start
+making metal Extra metal energy
+converters rather
+you know this guy this will probably
+keep this one for ourselves he'll he'll
+go uh
+do the same sort of Eco build that I
+suggest for everyone
+upgrade three mixes put down your
+put down your uh energy converter put
+down your first Fusion reactor put down
+your second energy converter put down
+your second Fusion reactor put down two
+more energy converters and then start
+building aphis Advanced fusions
+you know that's kind of the bread and
+butter like if you if you get that
+that's enough energy production and and
+uh energy converters to start building
+your Eco up and eventually you're going
+to be you know this will jump you from
+this this First Energy reactor or this
+First Energy converter will jump you
+from you know whatever you'll be at
+maybe uh I think it would be 15 to like
+20. or 25 or something like that and
+then you build the build the aphis and
+that's going to keep it online 24 7.
+um so then you'll be up to you know
+maybe 30.
+your second energy converter goes down
+then you're up to 35 Maybe 40. second
+Fusion goes down and then your next two
+energy converters and then eventually
+you're up to like 55 60 metal per second
+off of just this little setup here and
+that's well in a way enough to to start
+thinking about building aphis or start
+pumping out T2 units that's sort of 50
+middle per second is kind of the The
+Sweet Spot for where you want to be
+um you know or at least what you want to
+get to when you're when you're aiming to
+pump out T2 units but you can see you
+know these metal extractors I just want
+to show how much metal this is going to
+produce here as soon as this finishes up
+anytime
+anytime but you can see you know these
+energy converters working full time as
+well because you know they are
+uh 7.3 metal as opposed to 1.8 so like
+just a huge bonus there
+7 14 you're gonna be looking at like 20
+metal just from these three extractors
+which is which is enough to build your
+first energy converter and then your
+energy converter will help you deal with
+all this waste energy
+anyways uh that's a that's a pretty
+comprehensive look I think that covers
+basically everything I wanted to talk
+about for the cortex faction very
+similar to the other one um which
+shouldn't be a surprise I mean they're
+balanced right like it's not you know
+this isn't this isn't uh
+this isn't some some New Concept that
+these these uh two factions are balanced
+against each other but they have
+slightly different roles and it's
+important to know that
+when you're when you're dealing with
+cortex versus Armada bombers the the
+cortex bombers are a lot more dangerous
+and so if you see cortex bombers you
+need to be a little bit more afraid than
+the the Armada bombers
+they're just a little bit easier to use
+and a little bit harder to kill and
+overall you you want to deal with them a
+little bit quicker
+uh anyways that's all and uh I do hope
+you guys appreciate this uh I hope this
+helps a lot of the the newer players get
+get really comfortable with uh cortex
+and Armada so I definitely recommend
+checking out the other video I did on
+that I've also done a naval video
+um on Armada specifically and I don't
+know if I'll do a cortex video for Naval
+because um
+they're very similar um
+not not a whole lot of practical
+differences between the Navy
+um just sort of some slightly different
+units but they basically feel the same
+rules that being said you know if
+there's enough interest I'd be happy to
+do that uh anyways thank you very much
+for watching I hope you enjoyed I hope
+this helps and have a good one

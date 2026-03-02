@@ -1,0 +1,939 @@
+Hello everybody welcome back to the
+brightworks today we're going to start
+taking a look at bombing with the Armada
+faction
+uh I the bombing takes a lot of strategy
+um and there's a lot of interesting you
+know communication that you have to do
+with your team uh you have to be aware
+of the map and you have to sort of know
+how to do it properly in order for it to
+be you know really effective get those
+really really nice hits on the enemy
+that actually help your team not just
+throwing a lot of metal towards the
+enemy team
+um so you'll notice our setup today uh
+we have a inactive AI on my team as well
+as an inactive AI on the other team the
+reason for that I'll get into as we get
+into this but it involves a strategy
+where you blow up your commander
+intentionally in order to use his medal
+um to produce metal of your own or to
+salvage the metal and use it to build
+some of your units but I'm going to show
+you a nice little build order the the
+order on this is very tight and it only
+works in certain conditions so I'm going
+to explain those as we get into it um
+but I'm going to hit start and I'll talk
+about that while we load in here
+um now bombing the the important thing
+to know is that it's all about the ratio
+of units that you build so the the
+golden ratio for me is usually two at
+least for t one is two Scout units or
+sorry three Scout units two or three two
+Works uh but I prefer three
+and then uh about ten bombers I usually
+go for ten and I usually wait for all
+ten I don't you know I don't send out
+two and then another two because if you
+use all ten at the same time they're all
+going to put up a defense as soon as
+they see the bombers so you're more
+likely to score more hits uh as long as
+you use
+as long as you you use them all in the
+same time and in a timely manner
+um so looking at this map you can you
+can kind of see there's there's some
+forward spots and some back spots and if
+you're planning on going air it's really
+important that you communicate with your
+team about exactly what spot your all
+right or exactly what plan you're going
+to do and and uh
+choose a spot accordingly
+um
+you can see on this map there's a
+there's a couple spots that you might
+reasonably consider the backline spots
+uh basically anything like here here
+here
+and here would kind of be the back line
+um and then you have all of these spots
+here which would basically be the front
+line
+um you can see it's four and four
+because this is an 8v8 map um
+but you you can also
+sometimes lend these these four mixes
+like what I what I would do if I was
+going to this spot and I'm going to show
+you how to do it on this spot because
+this is a sort of common map and this is
+a good strategy to know of
+um
+now in this in this circle right here
+there's these form x's and what you
+might do is tell your teammate up here
+in this position to just capture these
+and just use their
+just use their their metal because it'll
+really help them hold their line if you
+look at the the reason why this is the
+the safest place to to go for planes go
+go bombers
+uh compared to all the rest of these uh
+is simply the amount of metal that this
+Lane has like all of this basically
+compared to the metal that this player
+is going to have which is these so I'm
+sometimes not even this one
+um
+you can sort of omit this one for our
+team as well but if you look at that
+that's uh three four five six seven
+Maxes versus you know one two three four
+five six seven eight nine ten eleven
+twelve plus if you lend them these four
+you know that's that's a huge advantage
+that they're gonna have in metal
+production right away it'll at the very
+least let them go Vehicles very
+comfortably um if not spam a whole lot
+of bots uh right into that lane
+um like they should uh uh so part of the
+strategy for if you're playing this
+front line here is to make sure that you
+capture these metal mixes and you're
+gonna have a very smooth time pushing
+through this Chokehold here
+um but anyway we're gonna play planes
+and we're gonna assume that our friend
+uh up here is going to capture all of
+these so we're not going to touch them
+we're going to let them have those Maxes
+we're gonna be very generous and I'm
+going to show you how to build up your
+economy and manage it and and also do
+you know all the rest the the sort of
+tricky maneuver of sacrificing your
+commander uh in order for the you know
+the greater good I guess you could
+suppose
+um
+in order to get those bombers out
+efficiently and really hit your enemy
+with that I guess you might call it a
+timing attack
+um shorts so anyway let's ready up and
+the first thing we're going to do is put
+our Maxes down and then we're gonna take
+a look at the wind power and you can see
+that it can drop to zero but it can go
+as high as 16. um so that's definitely
+worth gambling on uh although we sort of
+have to be smart about it so we can see
+it's dropping down to
+pretty low right now
+so the first thing I'm going to build is
+not a solar panel I'm going to build a
+or not a wind turbine I'm going to build
+a solar panel
+uh and the reason for that is that we
+basically just need this stable energy
+production of a
+of something
+now we are getting a little bit more
+energy because we have an inactive AI
+over there normally you would you'd be
+sort of stalling right now or you would
+be close to it anyway
+um but anyway we're gonna we're gonna
+build some some wind turbines here
+and we're gonna basically count on the
+fact that the
+wind turbines are uh
+are you know eventually going to pay
+back for themselves even though right
+now they definitely aren't
+um now at this point you would be low on
+energy the reason we're not is because
+of this enemy or this uh friendly
+Commander the reason we need this guy of
+course is because if we plan on
+sacrificing our commander we will lose
+the game if I just self-destruct my
+commander
+um such is the way
+now you can see wind is sort of slowly
+picking up so we're gonna you know have
+enough energy to basically build all
+this and then after we build our six
+solar panels we're gonna build a battery
+and the reason for that is that these uh
+these bombers take up a huge amount of
+energy so it's definitely worth it to
+build up enough energy while you can
+um in order to
+to reasonably sustain yourself
+um and then after that we're not going
+to start with an air lab it's a very
+common mistake that a lot of the newer
+players I see making
+um you'll hear it in every tutorial
+every every good player that that tells
+you anything about uh Beyond no reason
+they're going to tell you do not start
+with an airlab and the reason for that
+is the cost uh everything that comes out
+of the air lab costs a tremendous amount
+of energy and you just can't afford it
+in the early game compared to the Bots
+it's they're they're much much cheaper
+uh so anyway the cue that we're going to
+start with is one Constructor one
+Lazarus and then another Constructor the
+commander is going to help with all that
+um because we you know we want them
+around we're we're planning to use them
+for his metal uh so this first
+Constructor is basically just going to
+come over here
+um and start working on a chain of four
+different uh construction turrets the
+Lazarus we're just going to keep them on
+standby right now you know if you wanted
+to if you're bold you could send them up
+to the front line and kind of micro them
+around but you want to make sure to have
+them back uh
+um now this guy we we don't have a use
+for at the moment
+um
+because normally you would use this to
+go capture these mixes uh if your
+teammate if you weren't giving them to
+your teammate
+um even if you were giving them to your
+teammate you might still use it to
+capture these mixes uh and
+you you know just give them to the
+teammate uh as you wish the way you do
+that by the way is by selecting a unit
+and then clicking this arrow in the
+bottom right hand corner here these
+these kind of swap arrows you double
+click that
+it will when you have a unit selected
+and it'll gift a unit to your
+uh but anyway we're gonna you know just
+kind of consider this uh this this uh
+Constructor like no you you technically
+couldn't omit this from your build order
+if you see your teammate is already
+grabbing these
+um and save you know a little bit of
+metal 110 metal
+um now we are running low on power which
+means we're going to come over here and
+we're going to build another six
+windmills
+right here there we go
+as we do that we should be able to
+produce enough power
+to fund all this uh so after this last
+construction turret is built we're going
+to go up to
+uh you know wind is pretty good so we're
+gonna go with four Advanced solar panels
+you kind of want to go between four and
+six it's kind of the golden you know
+golden Zone to aim for I guess you could
+say
+um anywhere between there is going to
+give you enough power to reasonably
+build a aircraft Factory but you can see
+that we're rapidly running out of metal
+here so the next thing that we're gonna
+do is come over here with this Commander
+so you produce this and there's not
+really a reason for it you can also use
+it to help deconstruct this your
+commander has uh 200 build power I
+believe uh 300 actually and this has 80.
+so you know not like a crazy crazy help
+there but uh you know it makes a
+difference and we are stalling on metal
+so we can even use these guys to help
+take this down
+before they get back to work on that
+these Advanced solars cost 370 metal a
+piece
+so very expensive
+the commander what I like to do is take
+him back to the you know the back
+somewhere and and basically build these
+energy converters
+which is important because they
+you know they're they're basically the
+backbone behind uh getting rid of that
+energy stall
+and now you can see we're almost out of
+metal we're basically out right now
+so I'm gonna let this guy finish and
+then I'm gonna put him like way over
+here
+so these uh solar panels are are the
+sorry the wind turbines are the the
+advanced solar panels are done
+now we want to start the bot lab so we
+we spend as little time as we we have to
+um
+stalling uh you you might be able to
+crank out a few more of these uh energy
+production things these energy
+converters
+but when you're running out of metal
+like this and you're stalling on energy
+that's when it's time to sacrifice your
+commander
+um don't worry if you get some strange
+looks from your teammates
+um just you know explain to them that
+you're using it for metal you're using
+you're using so like I said we're going
+to queue up three of these
+uh Scouts and then 10 of these bombers
+and we're gonna put them on a patrol
+path right there
+um this guy gets on a patrol path and
+we're also going to turn off the land
+setting it's right here we're gonna tell
+them all to fly because of your planes
+land at any point they could be attacked
+by ground units
+now monitor your metal and make sure
+that you're not accessing it
+um because you don't want to be giving
+your medal away for free it has a
+purpose and you need all of it
+um you can see our energy is going down
+very quickly it's because these bombers
+cost 4 200 per
+uh you know per per unit
+um so you know our production of these
+is going to slow down drastically um at
+which point you can turn back on the
+metal harvesting uh and you know a lot a
+lot of people will stop their metal
+harvesting at like one percent just so
+you you know a couple metal left in
+their Commander
+in case it needs to be revived
+personally I've yet to find a game where
+you know I
+I that Commander um it really makes the
+difference
+usually you're going to win or lose by
+such a large margin that one Commander
+being up or down doesn't really matter
+at all
+um so once you know our energy is a
+little low because wind is dropping and
+that's something you have to monitor to
+remedy that you can build more so more
+advanced solar panels
+and in fact that's what I'm gonna do
+because when we when we transition out
+of this we want to be prepared for it
+with a you know the economy we need to
+move into T2
+um but that being said uh you know you
+know Metal's getting a little low so we
+turn back on the the reclaim bot
+waiting on this last bomber here it's
+going to take a little bit longer
+because we're building these Advanced
+solar panels but that's all right
+um and we finished eating up our
+commander that's great
+uh so now this now this red spot is kind
+of useless to our purposes
+um so if you want to send it to the
+front line give it to somebody or just
+start trying to harvest as much as you
+can
+um that will be just great
+so now we're gonna like hit pause in
+fact I'll literally pause this just just
+so we we pause at the appropriate time
+here
+um so about seven minutes in uh this
+this could probably be done a little
+faster I'm a little slow because of you
+know explaining all this and whatnot but
+now at this point you have 10 bombers
+out and three scouting units
+highlight a unit and then control Z
+that's to select all units of that type
+I mean you can see I've got three of
+these blinks I know they have a huge
+Vision radius so the way I usually try
+and do this
+you you have to zoom out on the map you
+know scroll wheel or you can hit tab to
+like auto zoom I really hate this
+orientation though so I hardly ever use
+it
+um
+you're gonna have a bunch of teammates
+that are pushed up to like various
+points right like they're going to be
+holding these lines you know whatever it
+may be sort of typically on this map
+you'll have like kind of this area held
+more or less that's that's like the
+ideal line um if this side up here is
+really good kind of this area sometimes
+they'll push out of this a little ways
+and then you're kind of bracketed into
+this defense that's a sub-optimal line
+but it's you know it's what happens
+sometimes
+um the most dangerous part of this map
+specifically this is this is specific to
+this map but it's relevant because this
+map comes on over time
+uh this this Lane is usually really
+difficult to hold because of the exact
+same reason that I said earlier where
+this this other this outside Lane has
+way more metal
+so these two players have to be really
+in sync with their movements um
+to the absolute Max in order to survive
+in this Lane
+um not impossible by any stretch of the
+means uh it absolutely can be done and
+I've seen some some amazing plays by
+taking advantage of these side routes
+here and then kind
+of um but just know that if you do play
+this Lane you are you are required to
+communicate with your guy back here and
+if they won't communicate you need to
+make them communicate or put someone who
+will Who will communicate there because
+um you're you're kind of you're kind of
+admitting defeat already by starting
+here
+um and
+not having the support of the guy behind
+you
+anyway that side tangent aside
+what what I meant to to say through all
+that was that you're gonna have a good
+idea of the defenses set up on the
+enemy's you know front line say it's
+here
+um you'll know like maybe they have air
+or anti-air turrets here and you know
+this one guy over here put an anti-air
+turret so this whole area is covered by
+anti-air and then kind of like this area
+is covered in anterior so obviously you
+have to zoom out and you have to look at
+that anti-air will be green just for
+your information the the circles for
+anterior green
+so you zoom out on the map and you you
+highlight your your blank your scout
+um you hit Ctrl Z
+uh and then you you kind of plan out
+your movements based on what you see
+right so if there wasn't anti-air here I
+would say just like an even spread of
+the three units just put them all in a
+line like this
+um and then just send them across
+and that'll give you a good idea of
+where the anterior is where the anterior
+isn't if you don't already know
+say we already know that there's
+anti-air here and anti-air here what
+that probably means is that there's
+anti-air built at the front but not at
+their base because they're expecting
+some sort of like you know uh stunner
+harassment or something of that nature
+so what I would do in this situation was
+let's take this specific situation
+not unlikely that there's a few anti-air
+turrets up
+we're going to put our our Scouts here
+we're going to cue them
+to go like this so that none of these
+lines cross the anti-air lines
+and then we're going to send them out in
+sort of like a wide pattern like that
+by the way if you don't know how I'm
+doing these uh these lines this is this
+is when you select multiple units and
+you right click and drag that's what's
+allowing me to drag these dots and
+that'll put a unit in each of those dots
+sort of evenly spaced it is the most
+helpful micro tool that there is
+um in in any RTS game I've ever played
+actually it's it's like insanely useful
+it's it's everything you've ever wanted
+to do to micro units to be
+perfectly concaved every time
+anyway uh you're you're now looking at
+like this this kind of nice thing
+where you've you've gone past the
+anti-air you know I don't really like
+this so I'm gonna hold shift and then
+I look like I believe yeah and kind of
+move these around to wherever you want
+them
+um let's pull this in a little tighter
+as well
+um and then you know just send them send
+them through and there you go and you'll
+have a nice Scout of where the enemy is
+now as soon as you send these out you
+also want to select your bombers a
+little bit of APM taxation here you want
+to send your bombers
+uh and and group them somewhere in this
+area where you know they're not going to
+be targeted right there's no you don't
+want to park them over anti-air
+basically
+um so your Scouts are gonna going to go
+out your bombers are gonna go park
+somewhere relatively safe and then as
+soon as your scouters have the
+information on where the enemy's ego is
+you're going to send your bombers in now
+there's a lot of technical stuff to
+discuss here your bombers what should
+you be looking for what are the what are
+the the primary targets for T1 bombers
+um the obvious ones energy converters
+these are highly explosive and pretty
+easy to chain react
+hardly ever will they be built in a
+spaced out manner
+the they're they're an obvious Target
+for bombers because they will explode
+and destroy everything around them
+pretty easily uh second target you would
+look for are wind farms so these little
+clusters of six wind farms I do build
+them like this intentionally that way if
+they target one of these the other one
+is still up and running and they have to
+they have to retarget that's why you'll
+sometimes see me build wind farms like
+this where I spread them out two or
+three clicks
+um that's because this will spare them
+from chain reacting so harshly against
+each other because they explode as well
+um and the third target is nano turrets
+these these little guys uh because if
+you look at this this is actually 840
+metal and
+12 000 energy these are actually very
+expensive
+they are definitely worth taking out if
+you can they chain react as well so
+they're another great Target for bombers
+um the ratios also matter so if you're
+looking to Target wind farms
+say we were bombing my own wind farms
+here say we had scouted this and this is
+kind of the base that we saw I would
+take two planes and I would hit a so
+that I'm in the targeting mode and you
+can see with the bombers it shows you
+exactly the targeting line
+you have to be careful with this because
+you bombers are one that you you
+basically have to Target them manually
+if you really want to do the right
+amount of damage
+um so don't just like hit F you know and
+just send a fight command and just move
+them over here that's that's really not
+going to cut it
+um they're going to be throwing bombs
+all over the place it's not going to be
+effective that's why scouting is so
+important is because you really need to
+Target the right areas
+um so what I would do is say I you know
+my bombers are coming in say they're
+coming in this direction
+so so I have my bombers and they're
+they're right here and they're coming in
+towards the base here I would I would
+have them queued to this location and
+then I would have them
+I would hit a and then hold shift and
+then right click and spread out their
+bombs to those areas right there and
+that's going to give me a nice spread on
+the bombs and enough of them will hit
+the windmills here that we're gonna see
+a chain reaction
+and two is usually sufficient to take
+out a whole thing of windmills
+label chain react
+two bombers is
+um for for these uh construction turrets
+you can do it with two as well but it's
+a little bit less consistent so I would
+say go for three if you if you have the
+spare bombers with 10 you definitely do
+um and so you wanna you wanna Target
+these with with three
+um if you if you're if you're not
+confident with your bombing or you're
+just picking it up I would say go for
+three just to be safe
+um now the other way that the other
+thing to keep in mind with bombers is
+they kind of start dropping like way
+over on the side you can see it's over
+by that top right construction turret
+um so you actually don't want to put it
+like right here in the middle or in this
+far one you want to bomb a little bit
+before any of these guys and that's
+going to get you at least three bombs
+landing on this from each of these
+bombers and that'll be more than enough
+to set off a chain reaction here
+and then the same thing you're going to
+do the same sort of thing for these
+other windmills just two two bombers per
+wind farm
+um and then for these energy converters
+you don't even need to you can you can
+actually just drop one bomber
+um and that'll that'll that'll basically
+do all the damage that you need done
+uh so so that kind of gives you an idea
+of the ratios for T1 bombers to T1 Eco
+kind of how much you need
+to spam no I am going to cancel this
+because I don't want to destroy all this
+Eco because I do still want to show you
+uh what we're looking at next so I'm
+going to unpause now
+a helpful command to know it's just
+pause
+you can also hit the pause key I believe
+it doesn't work for me because I I think
+I have it bound to uh volume control
+but anywho you can see the scouts going
+out and they have a nice huge radius
+that they're gonna go look around in now
+um
+so keep an eye on your Scouts you know
+keep a very wide POV when you're when
+you're sending out these scouts because
+maybe this one gets shot down and you
+don't you know that gets shot down so
+you're like okay there's anti-air there
+so I can't send it through that same
+path I have to you know I have to keep
+um
+you're supposed to be on fly
+there we go
+um so you know you know you don't want
+to like send them through that path
+because there's anti-air there so maybe
+you'll send them here maybe you'll send
+them around here maybe there's anti-air
+back here so you know not to bomb that
+base bomb you know the weaker ones
+basically wherever your Scouts don't get
+shot down
+those are the areas to bomb
+now if you do see a one light
+anti-aircraft Tower it'll shoot down
+your scout but if you know that for sure
+like it's just in the middle of their
+base and you know for sure that that's
+their last one
+uh it you can bond that anti-air Tower
+and your bombers will be fine your
+bombers can take quite a few hits from
+interior the the light ones
+um so then you send your bombers in and
+you do the same thing right like you do
+like two of these you do you know say
+they have a wind farm here you put two
+there they have a energy converter you
+send one there they have uh you know
+some other some other thing you're gonna
+send these three bombers you're gonna
+send them maybe around here maybe
+there's anti-air here so you have to
+send them around this way and this way
+and then bomb that area and then you
+know these two wherever maybe you send
+them to the front line that can also be
+helpful if you you know you have there's
+an enemy establishing a front line right
+here and it's really dense they have a
+bunch of light laser turrets or
+something send some bombers like this
+and make sure that they're attacking
+from the side but then just you know put
+them put them kind of spaced out and let
+them bomb that front line
+um no reason you can't do that uh just
+typically if there's anti there's going
+to be anti-air on the front line but if
+if there isn't then absolutely take
+advantage of that and help your teammate
+by dropping a bunch of bombs in the
+enemy front line
+um it'll really soften up those units
+and especially those laser towers and
+get them down to where really light
+harassment can take them out
+um so now you've done your bombing you
+know these will eventually get taken
+care of they'll get shot down that's
+okay you're you're counting on that um
+what you need to do
+yes I know what you need to do as a
+backline player now is look at what what
+does my team need right is the does the
+enemy did my scouting reveal that the
+enemy is going for bombers if so just go
+back to your T1 plant and get a bunch of
+Falcons up build a fighter screen uh
+what that looks like is just putting a
+rally point out here and then I mean the
+simplest fighter screen is just just one
+Patrol Point like that
+I usually try and make them a little
+more sophisticated I don't know why but
+I feel like it helps
+something like a trapezoid
+something something to that effect and
+you just click a repeater or click a
+fighter and you put repeat on
+and then you have a you know you have
+these Fighters that are going to be in
+production and then you'll be spitting
+these out and your team will be safe
+um you know for the foreseeable future
+at the very least
+uh from from bomber attacks but it is
+your responsibility as the air player to
+make sure that you're looking around and
+you're making sure like okay there's
+bombers coming from the right side grab
+the fighters control Z to select them
+all and then pull them all over here
+okay there's the fighters are gone just
+put these back here you have fly turned
+on so they're never going to land or
+anything Fighters don't land on their
+own but
+it's good to have that for everything
+disperse your Fighters so they're
+available if they push and you you miss
+it
+um but in the meantime you know you can
+build this fighter screen
+um the other thing you can do with your
+T2 position is now you have the economy
+to Tech
+you have a bunch of metal stored up in
+an air Factory because remember the air
+Factory costs 860 metal on its own
+with all the metal that you'll be
+gathering while you aren't bombing it's
+very very feasible to go straight into a
+tier two Factory
+um a tier two bot lab and so indeed
+that's the other approach you can do you
+you just put down this tier two bot lab
+eat this
+um with you
+the instructor you have uh and then put
+all that metal into this uh
+into this
+I do remember that that uh that factory
+actually costs more metal than you can
+store uh so I I did make a bit of a
+mistake there by not putting down a
+metal storage so do remember to do that
+um sorry if it's too late and you're
+watching this mid game
+it'd be pretty impressive though
+another helpful trick just while we're
+at it is these T1 solar panels
+contribute almost nothing once you have
+these Advanced solar panels up but they
+take up 155 metal which is like an
+insane amount of metal it's almost a
+third of the price of an advanced metal
+so eat those up as soon as you can
+because they're they're not worth
+keeping around
+I would take one of these guys and I
+would definitely go build some more
+energy converters
+um because we're accessing energy and
+whenever you see that that means build
+energy converters
+general rule of thumb I know you see you
+have this nice fighter screen that's
+going to keep your keep the shurikens
+those little paralyzer bots off of your
+front line that'll be very helpful your
+teammates will be tremendously grateful
+for that
+as well as you know stop any bombing
+runs that'll be coming back at you
+because remember your enemies are just
+as likely to send this strategy back in
+your face as you are
+um if you do decide to Tech
+be sure to sell some tattoo units to
+your teammates don't be afraid to ask
+like hey I'm just just stay in chat or
+real quick selling T2
+my chat selling
+T2
+and what that means is uh you're gonna
+for for 430 metal most people just send
+you 500.
+um you will you will build people
+construction turrets or construction
+Bots rather
+um and you will send them out to them
+wherever they need them on the map so
+whoever pays you basically
+um you know capitalism that sort of
+thing
+uh and but don't be afraid to ask for
+that while you're building the bot lab
+because that's that's another way to
+finance that um of course also remember
+that these uh energy producers or a ton
+of metal as well you have almost 2200
+metal a little a little more than 2200
+metal stored up in energy producers here
+but you're accessing energy so you're
+not even able to use all the energy that
+you have so you might as well uh spend
+it somewhere right so
+uh you can you can re-eat these eat them
+up and put that metal back into a bot
+lab all just tips uh these outside of
+air are also just good tips for you know
+good practice for for when you're
+actually playing
+um like let's see we're at we're at 84
+if we eat one of these and then throw it
+directly into this lab I I reckon it'll
+get us almost all the way there
+um yeah we're gonna be at like almost 90
+now yeah there we go now we're done
+um so now you know people are gonna be
+asking for T2 you just start pumping
+them out like crazy because you're the
+back line you don't really have to worry
+about people uh
+looks like that inactive AI actually
+shot down our
+Scout points let's keep an eye on them
+um anyway it looks like you know you're
+the back line you don't really have to
+worry about people harassing your units
+so you don't need to get units out super
+fast if you're gonna attack for
+everybody
+um but you know go go check out my
+general overview that contains teching
+instructions how to how to start
+building your T2 economy
+um in in brief the the build order is
+upgrade your Maxis upgrade at least
+three of your mixes
+um build a energy converter
+build a fusion reactor
+so it it looks like this let me just do
+it and show instead of tell uh upgrade
+three of your mixes
+build an energy converter build a fusion
+reactor build a second energy converter
+a second Fusion reactor
+two more energy converters
+and then you can start going into aphis
+this this cue right here will build in
+the background and with you know the
+right balance of build power about four
+turrets is pretty good
+um this will build in the background and
+eventually you'll realize you're up to
+50 60 and then 100 metal per second
+um and you know by that point hopefully
+you're building more build power
+producing more units you know looking
+around seeing what your team needs
+and uh
+that's uh that's that's the best way
+that I've come up with anyway for for
+handling bombing
+um and you know having your team be
+happy about it happy happy every time
+that you say that you're gonna do
+bombing from the back
+um because after all they're they're
+much more happy to let you do those
+interesting strategies do kind of those
+rare things if you're
+competent and you show that competence
+and you're and if you're confident too
+um you know I feel like confidence is 90
+of the battle here as long as you you
+feel like you know what you're doing
+you're not gonna be panicked you're not
+gonna be you know just dragging your
+mouse around hoping that you do the
+right thing it'll be you know just cool
+and calculated and you'll be thinking
+your way through it
+um but I think that's going to be it for
+today I really hope this helps you guys
+feel a little more confident with the
+air
+stay tuned for the cortex tutorial
+that'll be coming out very shortly after
+this one because it is similar but
+slightly different and so it will likely
+be a little bit more concise
+um
+but it should have some helpful info
+anyways thank you all very much for
+watching please consider subscribing it
+really does mean the world to me and
+feel free to check out some of the casts
+as well while you're here thanks and
+have a good one

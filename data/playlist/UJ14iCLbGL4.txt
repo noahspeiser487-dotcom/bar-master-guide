@@ -1,0 +1,323 @@
+welcome back to another beyond all
+reason beginner's guide where I'm going
+to be hitting you with some fast tips
+that you might not know about the game
+if you're learning how to play like I am
+I've been coming from the world of Age
+of Empires and Company of Heroes and my
+viewers on Twitch have helped me learn
+some things that aren't necessarily
+obvious and you should pay attention
+because this will probably help you out
+as well if you enjoy the bar content let
+me know in the comments and hit me with
+subscribe let's get right into it I'm
+not gonna waste your time so if you
+didn't already know you can select a
+building and do a whole line of it if
+you hold shift right you could do a
+whole line of buildings curve it
+whatever you can hold shift and ALT and
+you can get a block of buildings and you
+probably already knew about that as well
+but what I just learned is you can space
+your buildings out which is particularly
+helpful because buildings when they get
+destroyed by raid can have a chain
+reaction particularly the energy
+converters are very explosive so it
+might be helpful to space them out so
+that if one blows up it doesn't take out
+all of your production so the way you're
+gonna do this
+if you hold shift and ALT okay so I'm
+holding shift and ALT I select my
+building now typically it would build a
+block of them right now it's kind of
+tricky finger work here but you can
+adjust this layout by pressing the Z or
+X Keys now I know that's a lot so you're
+holding shift alt I've dragged this
+building out and if I press Z look at
+that it starts to space them out so I
+could space out maybe all of my my wind
+turbines like that and check that out
+now that blows up that's not going to be
+a chain reaction now the other cool
+thing about it is it remembers the
+setting essentially when you press that
+Z and X modifier it's spreading it out
+and making them closer together so watch
+when I do the next line of them now it's
+remembered that setting which could be
+really nice on the fly now you see it's
+only it's building specific too it's not
+doing it for here okay so maybe you
+always want to space out your energy
+conversion or stuff like that so Z makes
+it bigger and X will decrease it okay
+now sometimes you might only want to do
+like a few like you're probably most
+realistically doing doing a few of them
+right here but you can play around with
+this and how I recommend to test this
+out go into a skirmish mode just like I
+am right now delete the AI you can also
+use if you type in slash cheat and then
+slash no cost you can get access to
+everything to test out so that could be
+very helpful for you now one way you
+could really use this uh on the front
+line I've seen players do this is you
+can build these dragons teeth right
+these are your walls essentially in a
+bar but the Bots can or your tier one
+construction they can build the pop-up
+turrets that look like segments of wall
+and they can pop up and shoot so it's
+pretty cool so I'm going to show you how
+to do that but I gotta first real quick
+uh build myself a vehicle plant
+oh there we go we got it in sync built
+okay there's my construction now so what
+I'm going to do here it's a little
+tricky is first I'm going to build my
+Dragon's Teeth Now Commander build the
+Dragon's Teeth the or the uh the wall
+but which is Dragon seats but they can't
+make the dragon's claw which is the
+turret and I had to test this out if you
+space it out okay so if I go I'm gonna
+do a say a line of these walls uh you
+can see I've actually already done it it
+remembers from the previous game isn't
+that crazy remember your setting if you
+always want to set your building a
+certain way so what I did I'll put it
+back to the default setting so I'm going
+to press my wall
+and let me just decrease it by doing
+shift alt and X so I looked at the grid
+of this oh yeah I went crazy I zoomed
+out didn't like that try that again uh
+so what you can do is press shift alt
+and X it makes it smaller but I looked
+at the grid so you can see one two three
+four spots so I went one so that's two
+spots there I was like okay that looks
+like the spacing I want so I'm gonna do
+a line of walls okay and then I'm going
+to go back in here and now I'm going to
+just place a line of the Dragon claws
+which will be the pop-up turret and
+watch this
+look at that so that will now place a
+turret between every wall segment if you
+want to do something like that right but
+I just thought it was a kind of neat
+thing for the opponent they won't see
+this it looks like a wall socket it pops
+up it could be really cool your opponent
+might get caught by surprise and if you
+play around with these settings you
+could really do some cool Arrangements
+of building so that's a cool tip on how
+you can build your walls and again using
+just the spacing out layout in it
+remember it will remember your settings
+so you have to maybe adjust it back and
+forth if you only sometimes want to
+spread out like this
+um another thing I wanted to go through
+was uh how to navigate these hotkeys
+down here now let me just show you just
+quick reminder I have gone into my uh my
+interface here and my options and if you
+go into interface you can go uh the
+setting Where is it at it's oh is it
+game control control yes so if you go to
+your key bitings you see I have it on
+grid optimize it's originally on default
+so you want to switch it to grid up grid
+optimize but maybe you've already done
+that but even with this I was struggling
+coming from Age of Empires like getting
+out of my menus because if I press Z and
+I'm like okay well I want to go up a
+menu and I hit Escape
+like it doesn't it doesn't go up like I
+expected it might to do how it works
+with the grid layout in bar is you have
+to press you it's when you release shift
+that it goes up a menu so for example
+see I hit ZZ or I hit Z for a metal
+tractor but like I want to go back up a
+level if I tap shift now I'm back up at
+the main level okay so here I'm in
+combat I hit X hit shift it'll go back
+up so you have to tap shift to go back
+up but a lot of times you're holding
+shift right because you're probably like
+okay say I'm queuing those and then
+maybe you now want to go up you're going
+to release shift and it'll go out of
+there then maybe I'm queuing up a radar
+Tower and then when I release well I I
+clicked it there but if I had that
+screwed up and I hold release shift
+that's when I go back up so use shift to
+get in and out of these menus and it's
+way different it feels different at
+least for me going from Age of Empires
+but this helped me a lot uh with those
+grid layouts so use shift to get out of
+your menus and that's really going to
+help you use those hotkeys more
+efficiently now another tip I want to
+give you is about solar versus wind now
+notice this is a map has no end so
+clearly don't use the wind here but
+essentially you only want to use wind if
+it's higher than a seven as far as that
+max amount so think about some apps like
+this you're not using wind at all but
+what I also want to point out is the
+difference in cost between these two if
+you're floating a ton of metal and maybe
+you have like no energy you're really
+poor in energy or you just lost all of
+your solar
+if you look at the difference the wind
+turbines they cost 37 metal and 175
+energy produced on the flip side these
+solars they cost a lot of metal but have
+zero energy cost
+so metal is typically the more rare
+resource but in the moments where your
+floating metal don't make it harder by
+also producing these these turbines
+which is going to cause energy to get up
+online you can build some solar when you
+have extra metal and then as you tear up
+through uh you know to the next levels
+and you start adding in Fusion reactors
+and stuff like that go ahead and reclaim
+those so you can either hit e or hit the
+reclaim button but get those resources
+back out of that but that's a good way
+for balancing your economy out you might
+want to consider solar if you have a lot
+of metal you're trying to fix your your
+balance there also these energy
+converters are going to be super
+important that's like the backbone of
+your economy because you get your
+original metal extractors but those are
+limited right and then you're
+essentially from there you're trying to
+get more resources by trading that
+energy to be metal so use those energy
+converters and if you're going to be
+converting a lot of energy and you start
+to notice like in this case right I'm
+wasting metal you want to build some
+metal storage because you don't want
+want that to be lost or if you're like
+very claiming one of your buildings make
+sure you've got one of these metal
+storages set down otherwise you're just
+not going to get that metal it's going
+to float away to your team or something
+like that now uh the final tip I'm going
+to leave you with here well actually two
+more two more and my last guide I was
+really upset I forgot to talk about the
+construction turret these are so
+important your build power I think of is
+pretty much your third resource in this
+game you've got your energy your metal
+but then build power is a really big
+thing
+so you build these construction turrets
+uh in the area track usually like a
+block behind your production buildings
+and they will use the energy to boost
+that building and help you with your
+building so whether you're building a
+fusion reactor here and you want to have
+it's better than having one construction
+turret and you don't make a ton of uh
+construction vehicles like you might
+villagers and age vampires of the same
+kind there it goes tells you make one of
+the time but instead you might make a
+bunch of turrets here and you can
+quickly uh you can use that to boost
+your production of units there so I've
+got a cheat on right now so it's gonna
+be like instant anyways and you can also
+use these three claims look now I'm
+going to reclaim that matter and I'm
+gonna go up to the tier two right so use
+these construction turrets they're very
+very important but don't make too many
+of them if you're out of resources only
+make what you can afford to be spinning
+you want to be spinning all of your
+resources now the commander you can blow
+him up so he will do a big boom right
+you might lose them on the back line a
+front line or maybe you've lost on your
+base before but you'll see people are
+immediately doing this in games they
+self-destruct their commanders and the
+reason why they do this is you can
+reclaim the metal from the commander
+they're worth quite a bit of metal make
+sure you're not going to lose it
+remember the thing I said about metal
+storage so I'm going to go ahead and
+self-destruct them so if you select your
+paint Commander you usually want to walk
+them like into a corner way far away
+from your base I accidentally the first
+time I did this blew up all of my energy
+converters is the worst so I'm gonna hit
+control and B let's control boom right B
+so control B he will count down then he
+will explode
+and then from there you can see I I have
+once again there we go great
+demonstration make sure you're far
+enough away from your base because
+otherwise it's going to blow up
+everything but what I was going to say
+is you can then go to that commander and
+you can reclaim the metal so use one of
+your Bots and reclaim that metal and
+that's really going to help boost you
+particularly you'll see backline players
+do this a lot because you can use that
+metal to get to that next tier to get
+those first fusions out to get those
+tier two units so that's a thing you can
+use but if you reclaim all of your
+commander you can't use them to de-gun
+those tier 3 units there in the game
+which can be really nice to snipe out
+with your commander I've also heard you
+can reclaim all the metal but leave just
+a little bit in it and then you can
+actually revive it you can resurrect it
+so if you want to bring your command com
+back you can do that but now that
+blowing my base but I also hit all my
+tips
+no reason hope it helps you out let me
+know if it did I've got a Discord link
+down below and you can join grab the bar
+roll and we've got a chat where you can
+strategize with me and hope to see you
+for one of my next live streams over on
+Twitch until next time thanks for
+watching and I'll see in the next video

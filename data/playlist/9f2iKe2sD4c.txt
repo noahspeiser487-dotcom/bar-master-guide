@@ -1,0 +1,218 @@
+hello again and welcome to another
+beyond all recent video in today's video
+we're going to go over Radars radar
+jammers and cloaking now to get started
+when we select an engineer it could be
+tank 1 or tech2 you have the radar
+building so as we can see here this is
+the tech 2 radar and in tech one
+Engineers this is the tech one radar now
+when we select the radar itself we'll
+see a very wide area in which we'll be
+covered by the radar by the big outer
+green circle
+now Radars in bar are line of sight so
+unlike games like Supreme Commander
+where they just can see anything in the
+circle bar Radars have to have line of
+sight the Target now we're going to
+demonstrate this by building this radar
+just behind this rock
+and as we can see here the gray area
+here will mean that anything behind the
+rock we will not see
+so as we go and build this radar now
+we'll see that a bunch of things have
+been detected
+as we select there is a little bit of
+overlap and we can see
+these units just the South here and then
+a few others now you also have what's
+called true site
+which is where there is a slight
+difference here
+there's a very slight Gray Line here
+where that's the actual Vision provided
+by the radar as we can see here we can
+physically see these Pawns
+now
+to get around line of sight issues you
+will build a radar generally on the
+highest part so if we build a radar up
+here instead you will notice that we're
+now able to see a lot more things
+this now takes us on to radar jamming
+and cloaking so as we can see here this
+is a bunch of units have been built by
+Fred that have the ability to cloak and
+you will see that whilst they're
+uncloaked they are visible they are
+visible on radar and we can see them now
+once they cloak
+you can see that they are instantly no
+longer visible however you will notice
+that the commander the Sharpshooter
+sniper bot and this amphibious crawling
+bomb
+are still technically there now the
+difference is these units have cloak
+they also have stealth and or radar
+jamming like the proximity cameras that
+we see here and the stealth Bots also
+have jamming on them as well what this
+means is when these units cloak they are
+completely invisible and are no longer
+on radar as we see now as they cloak
+they just completely disappear and
+they're not there at all one solution to
+that
+is the intrusion countermeasure system
+now both arm and core have these at Tech
+2 and they will look slightly different
+but they do the same job when you select
+them you'll see this wide area here that
+it covers
+so if we place this down
+and now that this is active
+once those units move a little bit
+we can now see that we are getting areas
+where it's saying there are units there
+now this only comes up while those units
+are moving once those units stop moving
+they completely disappear
+so this doesn't give you a direct Target
+to fire on but tells you buff be in the
+area that they are in another way of the
+cloaking units is through getting too
+close to them each stealthy unit has a
+small area around it where if you get
+too close they will declote the unit so
+we see now that we move close in here
+and there we go see we spot this target
+here but then as soon as we move away
+it re-clokes so you need to be paying
+attention when you're trying to declote
+units to as to where they are
+okay now the next thing radar jamming
+now there are multiple ways to jam
+you can use the radar Towers radar
+jammer towers as we see here from this
+Castro and you can also build Bots at
+Tech 2 that also have radar jamming
+what radar jamming does is it removes
+these dots from the map
+so as we see Fred turning on the radar
+jammers here
+we will now see that those units that we
+could see because of the cloak are no
+longer visible that includes the stuff
+that were outside of our line of sight
+so if Fred turns off the Jammers again
+you'll see all those things come back
+into existence
+now there are some units
+that have Jammin built into them by
+default
+as we look to the South here by these
+Pawns
+we have radar coverage on this area
+but there is a unit here that we cannot
+see and as Fred walks this unit into
+shot we will then be able to see it
+there we go it's detected now this unit
+the Commando itself has jamming in a
+small area around it and also has
+cloak now if Fred moves this Commando
+with these pawns out of our vision
+we should also then not be able to see
+them
+and there we go we can now no longer see
+those units at all
+except for this stealthy units detected
+because he's cloaked it and we're in
+range of the counter intrusion
+now there is a group of Five Pawns there
+with that Commando that we can now no
+longer see even though it's inside radar
+Vision so
+radar jamming is very important to be
+aware of now what can you do to remove
+radar or to remove Jammers now there is
+one building that is specific for that
+purpose and that is the Juno
+this anti-radar Jammer Minefield and
+Scout spam weapon is a missile launcher
+that only does damage to Radars Jammers
+minefields and Scouts
+so we click attack this
+Juno itself has unlimited Vision so you
+do not need to worry about it having
+enough vision
+and as we fire it off
+towards Fred
+as Fred puts his radar jammers on
+and we see we cannot see those units
+anymore and as the Juno lands
+and destroys them we are now able to see
+everything again now it leaves a small
+like electric field after it explodes
+which means you can no longer build
+anything in that area for a short period
+of time it's not very long at all now
+bear in mind that the Juno itself also
+does basically no damage to anything
+else other than those specific things
+now finally
+radar wobble now we can see that these
+units at the back here especially if we
+zoom in
+move around a lot
+however
+they are stationary they are these units
+aren't actually moving like this now
+this is called radar bubble
+what this means is that when you are
+trying to attack these units in radar uh
+with something that's high accuracy like
+a sniper bot your sniper bot has a high
+chance of missing so to get around this
+you need to build a
+pin pointer now both teams have this
+it's not necessarily called the same but
+as for core here it's called a pin
+pointer for each one of these you build
+it's go your radar bubble is going to be
+decreased as we see here
+we've built one
+and we can already see
+that that has substantially reduced the
+wobble
+okay and we build our second one
+[Music]
+and again there you see it instantly
+snap and move position and the wobble is
+a lot less
+after building three of these
+the return on them is very little so at
+most you only ever need to build three
+and there we go so now this radar wobble
+is barely moving at all and for sniper
+boss or something like that will easily
+be able to hit their target now you also
+want these for things like your
+basilisks your long range plasma cannons
+it will help substantially for those to
+be able to hit targets that it only has
+on radar pinpointers and these targeting
+facilities
+work on a team-wide basis you only ever
+need to build them once across your team
+so once your team has three of these you
+do not need to build any more
+and that's it for this Beyond a reason
+video it's a very quick one to just go
+through radar any questions feel free to
+pop them in the comments uh and that's
+it so thank you all for watching and
+I'll see you guys next time
+foreign

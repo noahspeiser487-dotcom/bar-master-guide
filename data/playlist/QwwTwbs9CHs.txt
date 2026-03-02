@@ -1,0 +1,612 @@
+hello everyone welcome back to the
+brightworks today taking a look this
+title might indicate
+at the new and improved new crush guide
+now the little uh forewarning to this
+right do not just do this in every game
+please I am I am begging you as a friend
+as a mentor as a fellow player
+make sure that you talk to your team
+make sure that you give them some heads
+up about what you're doing
+make sure to communicate and be a team
+player really helps the uh helps the
+whole mentality of the group and I'm
+sure your team would be more than happy
+to let you do it as long as you
+communicate properly and you assure them
+that you've seen a guide or two and you
+know what you're doing
+now let's get into this this guide is so
+to speak now if you didn't know I did
+already post a new crush video that
+showed you how to new crush on a
+different map called ice cream
+and that map features a specific spot
+that was really really popular for nuke
+rushing
+and in fact the developer for the map
+the the map maker actually changed the
+spot so that it was less appealing to do
+a new crush so you can't actually rush
+out a new quite so fast on that map
+anymore so I figured I would release a
+general nuking guide that just starts
+with three metal extractors which is
+pretty much what you're going to start
+with on most games and I've chosen dsdr
+because not only is this a pretty
+popular map but it also has a dedicated
+economy spot or a tech spot which is the
+player over here
+typically they're going to be in charge
+of doing some sort of greedy strategy
+quote unquote
+and new crushing well it's about as
+greedy As It Gets
+uh so you'll see I went for three metal
+extractors right off the bat followed
+off with three wind Harvesters three
+wind Mills as you might call them wind
+turbines as the game might call them
+big fans as I might call them just like
+everybody who watches all my videos I'm
+sure
+uh and so we're gonna transition off of
+that into the energy storage in order to
+allow us to collect energy a little more
+efficiently make sure we don't overflow
+it and then we go into our bot lab and
+the bot lab is important because it's
+cheap the Bots are relatively fast and
+they're going to be able to build
+themselves quick enough that our
+commander having to worry about building
+them now I am e-stalling a little bit
+here and that's just a factor of the
+wind being so low a little bit of
+Randomness there that you're not really
+going to be able to deal with because I
+don't think you'd want to do this with
+and or rather with a solar collectors
+because I think it might be too much
+metal and you know it's probably
+possible if you shifted it around I I
+tried one where I did solar collectors
+and I didn't make it work but I decided
+to just go with wind after that of
+course it also depends on the map that
+you're playing on right this map has a
+very high variance it can go from 1 to
+16. so when it's 16 times are good when
+it's one times are bad
+but I don't think it has too much of an
+impact here there are other things that
+I'll point out as they come up that I
+think have a much more significant
+impact on how successful this Rush
+actually is and we'll take a look at
+that together note that I didn't claim
+exactly what time the nuke launches and
+lands at that's because uh I don't wanna
+I don't want to misquote like I did last
+time I don't want to accidentally uh
+tell you guys the wrong time so instead
+we're just going to watch this together
+and I know that it's I know that it's
+sub 20. I think it's around 15 minutes
+but we'll get the exact time for you
+when the time comes
+if it's not in the video title of course
+which probably will be
+it's trying to switch away from the wind
+metal or the the wind Metals the uh the
+wind turbines into advanced solar
+collectors about as fast as I can you
+can see that I was I was almost
+e-stalling there because the wind was so
+terrible and it's just really important
+to get off that that sketchy wind energy
+as quickly as possible also so you can
+just build up to a more efficient energy
+source right if we take a look at these
+it's 370 metal versus each of these wind
+turbines is 37 so it's it's exactly 10
+times the cost so you need 10 wind
+turbines in order to make up the
+difference
+now I'm not sure right off the top of my
+head exactly how much yeah so 370 metal
+to make 10 wind turbines
+and if I pull out my handy calculator
+here I guess we could just do the math
+while we're watching and waiting
+10 wind turbines times uh let's say an
+average power of eight right it's going
+to be well that's going to be 80 energy
+where the advanced solar produces 75
+energy so you can see that if the if the
+wind is good it'll be slightly more
+efficient to have windmills if the wind
+is bad it's going to be slightly less
+efficient
+but I think the consistency is really
+important here and especially because
+we're going to have to charge up the
+nuke and remember the nuke takes a
+thousand energy in order to charge so we
+really have to get into that T2 economy
+if we want to actually have enough
+energy and enough metal to build a
+nuclear launcher
+so you can see I've set up a few energy
+collectors in my commander before I'm
+going to send it over here I don't
+sacrifice it right away because there's
+still some metal left over here that I
+can use to build these energy
+extractors these solar collectors and
+that is in the form of my bot lab so
+this is 650 metal just lying in the form
+of a bot lab here so I want to keep that
+in mind I do detonate my commander I'm
+going to send this guy over to start
+harvesting but not after harvesting or
+only after harvesting the botlab
+so we're metal stalling a little bit
+here on this construction turret but the
+bot lab gets picked up and for just a
+second we probably spilled a little bit
+of metal there but it's not too bad at
+all since we were stalling we didn't
+really spill much maybe 10 or so metal
+not the end of the world there's there's
+bigger gaps in this that are more
+important here
+at this point I start reclaiming these
+wind turbines doing that by hitting by
+clicking on the construction turret
+hitting e holding down alt left alt and
+then left clicking and dragging a circle
+on whatever I want to mass reclaim and
+so in this case the wind turbines
+also reclaiming for my commander of
+course in order to fund this T2 bot lab
+important to get this t2bot lab out so I
+can get the Constructor bot and then
+after that I don't really need the
+construct or I don't need the t2 lab
+anymore so I'm going to break it down
+for its metal as soon as I get that T2
+bot out
+you can see I've queued up the t2 bot
+I'm working on tearing down these wind
+turbines for whatever metal is tied up
+inside of them see there's a it's not a
+ton but it's it's enough that it's worth
+pulling them down and especially for the
+space that they take up also leaves you
+prone to bombing if they target your
+wind turbines those can all chain react
+so it's important to shift to less
+vulnerable
+uh energy production as soon as you can
+now we have a bit of an overproduction
+of energy and an under production of
+metal and that's why these energy
+converters come into play here of course
+turning all that excess energy we have
+into a little bit more metal for us and
+that's going to benefit us greatly as we
+try and produce this T2 Constructor
+now there's a few things that I do with
+this uh basically right away and the
+first one is I build a
+energy or rather a fusion reactor and
+get everyone start on that then I use
+the T1 Constructor to build a metal
+storage and the reason you need the
+metal storage is because I want to break
+down this lab this is 2900 metal and our
+storage is only at 850 right now and
+then what I do is I go around with the
+the t2 Constructor and I start up metal
+extractors in all three of the spots and
+I assign Builders now this is one of the
+things that I definitely misplayed here
+I should have had this this uh T2
+Constructor go back to working on this
+metal extractor as opposed to working on
+this
+uh energy or rather this uh metal
+storage and so for that I lose a little
+bit of metal that was put into building
+this again not a ton but it does add up
+a little bit here and there so that's
+that's one piece of fat that could be
+trimmed off of this this uh build order
+here
+now I'm not sure exactly when but at
+some point I realized that I'm like oh
+crap why am I not building the third
+metal extractor so I
+have him uh turn and look at that and
+yeah you see IQ it up there so we do
+want to tear down this T2 bot lab again
+2900 metal that's definitely going to be
+a uh
+going to be important for using for
+upgrading all of our infrastructure so
+we have the necessary funds to build up
+all our stuff so dedicating two build
+turrets to each of these metal
+extractors basically just gonna have
+these going in around Robin upgrade all
+the metal extractors and then we're
+going to start working on the Fusion
+reactor
+so you can see we're at eight minutes on
+the other map we had a nuke up by the 10
+minute Mark I believe some somewhere
+around the 10 minute mark
+and uh we we fired the nuke by like 11
+or 12. so it was really really quick on
+this we really have to build a lot more
+infrastructure just because we need the
+energy and we don't we don't get that
+cheap energy from the geothermal plant
+so there's a little more infrastructure
+that goes into building up for this nuke
+so it takes a couple minutes longer
+not detrimental I think I mean if your
+front lines are holding well enough the
+the difference between 10 and 15 minutes
+it's significant but uh hopefully
+they're good enough to hold you
+definitely don't want to do this behind
+some weaker players some some newer
+players
+because they're not going to be able to
+hold as efficiently as some of your
+other uh some of your some of your
+better players might be able to and for
+that reason they might end up losing the
+front line in that 10 to 15 minute range
+that's sort of when we expect to see T2
+units start to come out so very very
+risky within that time frame now use
+this res bot that I that I had eaten up
+the commander with to collect some of
+these shrubs over here always important
+to do this on whatever map you're you're
+playing on there's usually some sort of
+some sort of uh buildings or structures
+or trees or plants or whatever that you
+can go eat up so might as well do that
+in your free time gives you a little bit
+more energy to spend
+and you can see that with three build
+turrets uh we we have just the right
+amount of build power that we're pretty
+much using as much energy as we can
+collect although not all of it so we are
+we are gaining up a little bit of energy
+and that's good because the next thing
+that we want to build is a energy
+converter right the energy converter to
+turn all the energy that this produces
+into metal effectively and that's that's
+something that this t21 is much more
+efficient at doing than the T1 energy
+converters
+so that'll be the next cue that we do
+and we're going to eat up one of these
+solar panels in order to finish off this
+Fusion reactor remember that if you're
+building a energy production facility
+you can tear down energy production
+facilities
+in order to fund it because you're going
+to get a net positive as long as you're
+attacking upwards
+kind of a kind of seems unintuitive to
+tear down the energy that you need to
+build the
+the facility but it does actually work
+in your favor most the time anyway
+you just have to be careful you don't
+remove all of your energy production
+right
+so this is another big fault that I make
+here is that I'm I'm actually accessing
+quite a bit of energy while I'm trying
+to build this up and I think what I need
+to do here was build a little more build
+power
+uh so I what I should have done yeah I
+was circling it here because I wanted to
+make sure that I highlighted this uh I
+think what I probably should have done
+is thrown down a uh construction turret
+to probably two more construction
+turrets before building this energy
+extractor or maybe in parallel with
+while I'm building it
+but I didn't so I ended up leaking quite
+a bit of energy here and we'll we'll
+take a look at the end of the statistics
+of the total energy and metal excess and
+I think it's I think there's definitely
+some fat to be trimmed up but I think
+this serves well enough as a guide so
+yeah I think these these build turrets
+should have gone down uh basically
+before building this energy extractor
+energy converter rather
+now at this point I'm expanding the
+build power to work on the nuclear the
+the nuclear launcher nuclear Silo let me
+clear that Mark by the way
+because I know that I want about five
+turrets five to six turrets
+um
+so I go for six here kind of ended up
+with this weird shape because I put the
+metal storage there but it works out in
+the end
+um now I was gonna go for another Fusion
+reactor but then I thought the better of
+it and I realized well there's probably
+enough metal production to be at least
+half of the the build cost for the
+the uh nuclear launcher so I actually
+abandoned the uh
+the fusion in place of just starting up
+the launcher yeah you can see I'm just
+hovering here because I'm thinking about
+it I'm like yeah is there enough what is
+won't there be enough I'm not sure and I
+decided to go for the new culture and I
+think it was the right decision here
+uh you can see that we were we were
+using both of the advanced energy
+converters uh for a second there which
+meant that we had balanced everything
+correctly
+but at this point it costs 66 metal per
+second in order to build the launcher
+and we are producing 32 per second out
+of this energy converter and the
+Advanced Metal extractors
+so I think that's a pretty good balance
+because it does mean that this is going
+to this this our metal fund is going to
+Decay at a pretty slow rate
+um we're basically going to be whittling
+that down very slowly and of course
+that's that's basically what you want is
+you you spend time here now there's an
+interesting balance that comes about
+when you build the nuclear launcher
+because this uses up like I've said
+before a thousand and 24 energy or
+something like that 1042 it uses up a
+little over a thousand energy so you
+kind of have to think of your economy
+like you are resetting it back down to
+like a T1 economy where you only have an
+extra I don't know 240 energy let's call
+it 200 energy to uh to spend here
+so the reason I send this T1 bot over
+here to make windmills is that I need to
+kind of think like I'm building up a T1
+economy again so I'm going to start
+building windmills and then I'm going to
+transition you'll see later into the
+advanced solar panels
+kind of a tricky Balancing Act to to
+think about that but it is important to
+remember that you definitely don't want
+to stall your nuclear launcher on energy
+otherwise the new well it won't come out
+as fast and speed is the name of the
+game here
+now this nuke watch or this nuke rush I
+would say is is a little less potent
+than the other one um in fact it's
+definitely less potent you you really
+can expect that the enemy will have ENT
+nukes up by the 14 minute Mark like by
+default that's kind of the the golden
+Zone
+so sort of like and not sure you know
+how how worthless it will be but I would
+say if you know that you don't get
+scouted right if there's no if you don't
+see any planes from the enemy nothing
+like that it's probably worth it and and
+all all in it's basically just going to
+be a gamble right like you never you
+don't you're not really going to know if
+it's gonna pay off
+um so just make sure that your team
+knows what you're doing so that they
+don't all look back at you and think oh
+what the hell this guy's produced
+nothing in 15 minutes of gameplay and uh
+it still doesn't have a nuke out right
+so
+uh you can see there I eat up some of
+those solar panels in order to fund the
+rest of the nuke it'll look a bit weird
+because I am going to build more solar
+panels later on uh you can see I send
+the The Constructor over here to help
+the bot but then I think better of it
+and I think okay well actually what I
+want to do is
+now that I have some wind turbines I
+want to expand into advanced soar and I
+just want to make sure that I don't
+overtax my system on energy
+so now it's sort of a waiting game uh
+the new finished up at let's call that
+1436 and now it's just a waiting game
+until the first nuke is charged
+so 1436 the new Nuka cannon goes down
+the new Builder the nuke silo
+the launcher
+and we're going to see how I continue to
+expand out of here so you see I canceled
+the windmill production and I start
+sending this guy backwards I didn't
+really need to March this T2 over to him
+but I you know I just I queued that
+beforehanded it wasn't worth the APM to
+to March it back again so I just rallied
+it on to the worker so it'll just help
+with that
+and so I was looking at my energy and I
+was looking at the cost of a advanced
+solar collector and you can see that
+it's 5000 energy and I have an excess of
+seven thousand so I'm thinking okay well
+I can build one Advanced soar uh
+collector and then stop and that'll and
+then and then basically just wait for my
+energy to build up again so I start one
+and then I stop it
+and then I'm just waiting right because
+I'm using a thousand energy plus a
+little more for the metal extractors
+that's also important to remember these
+are pretty greedy
+um so now I'm waiting for my power to
+build back up and once it gets a little
+higher then I'm going to start up the
+next one and so on and so forth and
+basically that's just to make sure that
+I do not stall this nuclear launcher in
+any way shape or form it's the last
+thing that you want to do
+uh about 16 minutes now the nuke is
+almost charged like two-thirds of the
+way done
+um the the energy is back up again so I
+start up this and this is another
+critical error that I make uh instead of
+pausing this I forget to pause it and so
+it starts up the next thing and I catch
+it almost immediately I pause all my
+turrets I pause my Builder uh
+everybody's paused and I realize that
+I've spent a bunch of energy and so now
+the the nuke launcher stalls for a
+second there so that's a huge blender
+right there I shouldn't have stolen my
+nuke launcher because that's just gonna
+mean an extra couple seconds that this
+thing isn't firing isn't charging and uh
+at that point that's you know that's
+that's that's really bad
+um but anyway once once that energy had
+built back up again I finish out this uh
+Advanced solar collector and then I keep
+building these because at this point the
+nuke has fired so unclear to start
+building up some more energy production
+and at this point with four of these
+down we're producing essentially in
+excess of 400 Energy Plus the windmills
+um give or take a little bit because of
+the metal extractors now the nuke has
+fired and we're going to stop the clock
+officially when the new glance so let's
+call it a sub 17 nuke launch it's fit
+1657 nuke launch
+and uh that's pretty good I I think you
+can probably get it under 15 if you're
+if you're really goated with the sauce
+um but I think this is probably the best
+that I could do I I know that there's a
+little bit of fat to trim off this and
+so
+um you know take notes and after you've
+watched this right right down in the
+comments anything you saw that I might
+have missed any uh any inefficiencies
+that you might have noted uh you know
+I'm by no means the best at piano reason
+but I've been playing long enough that I
+kind of understand the the economy flow
+and sort of how much different things
+cost and what what you're really
+supposed to be spending your money on
+uh I do keep playing here because I
+wanted to try out how you would build
+out of having a new Contour that costs
+so much energy and build it back into
+like a T2 economy or T1 economy or
+something to basically get yourself back
+into the game
+um so I built some of these Advanced
+solar collectors uh hoping that it would
+be enough energy to produce enough metal
+to fund my expansion and so you see
+these Advanced energy converters kick on
+sort of waiting for metal to come up but
+anyway that that is the end of the nuke
+tutorial
+and uh I hope this was helpful I hope
+this kind of shows you what you needed
+if you want to go for a new crush this
+helps some of the new players that are
+hoping to go for the nukes because they
+are awesome in this game right like
+they're they feel so much more impactful
+than games like Starcraft or others
+where the nukes are kind of just like
+ticklish right like they do a lot of
+damage to units but they don't do much
+to Bases they actually devastate this
+battlefield so I think that's one of the
+most important parts about them
+uh but I hope this was informative again
+you know if you're if you're looking for
+um
+the tutorial on this here it is but be
+warned that you should definitely
+communicate with your team if you want
+to do this again
+uh because you're you're taking yourself
+out of the game until at least you know
+what was that 15 or 16 for 1657
+so make sure that you uh make sure that
+you're you're communicating thoroughly
+anyway this has been the brightworks
+thank you very much for watching
+consider subscribing or checking out
+some of the other videos or both uh if
+you are interested in this kind of
+gameplay uh tutorial uh there's also
+cast I do I do a lot of casting and if
+you're interested in learning more about
+bar definitely recommend that you join
+our lovely little community
+I'll leave you here with the statistics
+page we can take a look at the metal
+excess and the energy XS yeah not bad on
+the metal XS only eight metal XS so
+that's not bad
+2.3 K energy access though that's that's
+pretty bad that that is uh I mean if you
+think about that in terms of metal every
+600 of that turns into 10 Metals so 6 12
+18 almost 40 metal uh accessed in energy
+there it's not I mean it's not awful
+it's not the end of the world but it's
+definitely sympathic be trimmed off of
+this build
+thank you very much for watching I do
+hope you have a great rest your day and
+I'll see you in the next video

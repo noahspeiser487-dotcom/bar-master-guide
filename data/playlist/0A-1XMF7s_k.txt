@@ -1,0 +1,309 @@
+no i'm telling you it's way too early to
+build a vulcan
+oh hey didn't see there just talking to
+the commander here about the baser bill
+looking pretty good
+so you want to learn the basics of
+building an economy well you came to the
+right place stick around and i'll teach
+you a few things
+to start off you're going to need to
+know where to spawn
+this is indicated by the green bar and
+red bar that you can see there
+green bar is your area to spawn the red
+bar is the enemies area to spawn
+now
+where do you spawn like what area in the
+map do you choose well
+you're going to want to know where the
+metal points are
+this can be done by pressing f4 by doing
+this all the metal points and the
+geothermal points will highlight
+you want to pick an area with as many
+metal points
+close together as possible now once
+you've chosen a starting location before
+you click ready you're going to want to
+queue up some buildings and this is
+where you come to your second decision
+do you pick solar or wind
+that depends on the map
+and to decide that you're going to need
+to see how much wind is generated on a
+map
+you can do this by looking at the energy
+bar and to the right of that you will
+see a propeller
+with two numbers in it
+the top number
+is the minimum amount of wind that the
+map will generate and the bottom number
+is the maximum amount of wind that the
+map can generate
+it normally fluctuates between those two
+numbers so just keep that in mind
+whereas solar will always
+generate 20 energy whilst the solar
+generator is running
+however it does require a lot more metal
+to build whereas
+wind doesn't require that much metal but
+does require energy to build so you need
+to have energy first in order to build
+the windmill so to start off with um
+i would normally go
+one max
+two wind
+one max and then the factory if i can
+squeeze in an extra max
+perfect
+now
+what you normally want to do is first
+thing out the factory
+is if it's the pvp map this is
+especially is you want to build a couple
+of scouts if you can um they are low
+energy cost which will mean that during
+that time you you can use your commander
+to build a couple more power generators
+then as soon as those scouts are done
+your engineer will be
+building
+with that you can then use your
+commander to assist that first engineer
+out before you leave your base
+this gives you the time to build the
+energy
+so that you can assist that engineer out
+so that you don't energy stall
+then from there you basically continue
+to
+build
+more of your chosen power and slowly
+scale it up generally you want to have
+at least one engineer constantly
+building power this way you'll never run
+out of it
+however
+also know that wind takes up a lot of
+room so if you don't have a lot of room
+you're going to want to upgrade
+and replace that wind with something
+more powerful down the line
+these bars along the top are your income
+bars
+it will show you how much
+of each resource you are producing and
+how much you are using
+these red squares show at what point
+your economy is shared with the rest of
+the team
+you need to
+give your teammates more of your
+resources you can lower that slider
+giving them more of your capacity
+the yellowish looking slider is your
+energy conversion
+slider
+this is the point where any excess
+energy over that line will get turned
+into metal by your metal makers
+that will be something we'll get into
+after we've talked about tech 2.
+on a lot of the maps
+there is reclaim available for you
+to reclaim this you need either an
+engineer or a reclaimed bot
+this can vary from being a substantial
+amount of metal but generally is power
+this can help you supplement your own
+power supply until you can get your own
+power up and running especially for
+windmills which as i said require energy
+to create
+as with tech 1 tech 2 also has its own
+economy structures
+it has tech 2 maxes and 2 types of power
+the fusion and the advanced fusion
+factory
+to build a tech to metal extractor you
+need a tank 2 engineer of some
+description
+as you can see here i've got a tech 2
+air constructor
+now you've got two ways of upgrading
+your mixes either you can manually build
+them by clicking this button
+or you can click here to upgrade max and
+then select the mex you want to choose
+and then that will upgrade it there is
+also a toggle
+which will allow your engineer to go
+about its own business upgrading any
+mechs you have
+bear in mind though this will only
+upgrade basic maxes
+unless you are core and then it will
+upgrade to the cause version of the the
+weapon one but armada's cloaked maxes
+will not be upgraded
+another thing to note is that all metal
+extractors require power to run a tech
+one metal extractor only requires two
+energy
+whereas
+a tech 2 metal extractor requires 20.
+you need to have at least one solar
+panels worth of power
+just for that metal extractor
+therefore
+as soon as you've gone to tech 2 and got
+a couple of your extractors upgraded you
+need to invest in some form of tech to
+energy
+normally you will build a initial fusion
+power plant which will cover you the the
+foreseeable future until you start
+building advanced fusion
+now there's another resource which isn't
+really shown
+very easily
+and that's the unspoken resource of
+build power
+now
+factories engineers and the commander
+all have varied build powers
+factories build power themselves is not
+that high
+so generally you want at least one
+engineer at the beginning assisting your
+factory
+the sooner you can build nano towers the
+better they have 200 build power which
+is more than
+the majority of the engineer units you
+can build
+not only that but they automatically
+work in the area around them so they
+will repair they will reclaim and they
+will also assist anything in the nearby
+area that needs build
+so they're very important to build and
+so that you don't have to micromanage
+your base
+so when it gets to building more
+advanced economy
+they're very useful to build to increase
+the speed in which you can build
+buildings so as you can see here i've
+built 10 nano turrets okay also got some
+a bit low a bit lower by the aircraft
+plant
+so what we'll do now is we'll just build
+this advanced fusion just outside of the
+range of the nano turret
+we'll see that it takes
+nine minutes with the current build
+power i have
+to build that advanced fusion now that's
+way too long
+so we need more build power on it
+so what we're going to do is we're now
+going to build this advanced fusion next
+to
+the nano turrets
+so here you can see the build time on
+this advanced fusion has now gone to
+one minute and fifty
+that is a lot more acceptable time to
+build an advanced fusion
+now we've put the advanced fusion here
+between
+both the sets of nano turrets and the
+build time went from 150 to 110
+so
+as you can see the more bad build power
+the better however obviously you need to
+have the economy to support it in the
+first place as you can see here i'm
+slowly losing metal now because i'm
+using more than i'm producing
+the advanced fusion generates a 3 000
+energy though so one of those is
+substantial enough to basically supply
+the rest of your power you'll need
+for the foreseeable future up until the
+point where you start making a metal
+maker economy
+so what is a metal maker economy
+well metal maker economy is used by
+building metal makers
+uh to do that you select your take-two
+engineer
+and you use this advanced energy
+converter
+this advanced energy converter converts
+600 energy
+to 10 metal every second bear in mind as
+mentioned before it needs to be above
+the yellow slider on your energy bar if
+you're stalling energy the energy
+converters are not going to work so one
+advanced fusion reactor can support four
+advanced energy converters and have a
+little bit of extra energy left to
+support your expansion in your building
+so a metal maker economy generally goes
+along the lines of
+one advanced fusion
+four energy converters one advanced
+fusion four energy converters and you
+continue that
+basically forever it's an infinite scale
+one thing to note however is obviously
+you're limited on space
+and
+all of these buildings are extremely
+volatile
+so the tech 1 energy converters
+really are not worth building
+unless you are desperate
+absolutely desperate for metal
+is the only instance you should consider
+building them
+one energy converter of tech 1
+uses 70 energy for one metal
+that is almost the same amount of energy
+produced as one advanced solar
+so the conversion rate is just nowhere
+near as good
+bear in mind that different maps will
+have different amount of metal
+uh from each of the metal points so it's
+quite useful to see how much you're
+actually generating from those before
+deciding where you want to go
+a big thing as well that a lot of people
+forget is reclaim is key
+all of the units you lose on the front
+line have metal in them if you can get
+that metal coming into your base for you
+to put that into an economy
+great do it as quick as you can if you
+control that front line now that's
+pretty much all there is when it comes
+to building a basic economy in bar you
+have any questions though feel free to
+join me on twitch i stream every friday
+i can ask any questions there
+or
+jump on the bars discord they're very
+helpful guys there any questions you
+have i'm sure you get multiple people
+willing to help you and without the way
+thanks for watching and i'll see you
+next time
+[Music]
+you

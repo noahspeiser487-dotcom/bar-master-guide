@@ -1,0 +1,1124 @@
+hello and welcome to the brightworks
+today uh we're gonna do a video that's a
+little bit different
+um slight slight change of content not
+not necessarily a cast but I I did
+notice that there was some interest in
+the uh the learning curve incarnate
+video that I released a while back
+um and I was wondering if maybe people
+were interested in more videos that kind
+of looked into the early game and and
+sort of the tips tricks and other you
+you know kind of uh
+introductory things that you can learn
+to make the the bar experience a little
+nicer before you jump into those big
+daunting eight versus eight games uh so
+today I wanted to kind of start from the
+very beginning kind of the very ground
+level and just go through what beyond
+all reason is kind of the decisions that
+you make before starting a game when a
+game starts and after uh your the game
+is started and you're actually playing
+um
+so let's start from the beginning I
+suppose uh even further back than this
+this is this is beyond all reason you've
+you've downloaded the game and you've
+opened it up for the first time
+um this isn't a tutorial for that but
+I'm sure those are out there it's very
+simple you just go to their website and
+you can you can download it
+um if you would like to play multiplayer
+you have to you have to make an account
+you you sign up for their account and
+then you can access their list of
+servers so you multiplayer and Co-op
+then battle list and then you can see
+this list of all the different servers
+uh and you can see it's quite large this
+uh you know about two months ago this
+was this was like two or three servers
+that were filled with people now there's
+actively multiple battles going on
+constantly and uh that's thanks to a lot
+of part to the the growing popularity of
+this game from a lot of the popular
+content creators
+um but that's not what we're gonna look
+at today that's that's uh this is where
+you go after you've watched this video
+after you've learned all this stuff
+um so anyway getting into this uh this
+is a single player mode there's loads of
+scenarios you can play
+sort of like a campaign but not really
+not not like a story per se but just uh
+a way to to kind of get some experience
+playing against bots
+um but what we're gonna go for today is
+Skirmish uh and Skirmish just lets you
+kind of establish scenarios and well not
+scenarios shouldn't use that word they
+it lets you it lets you set up a game
+for you to play
+um you know kind of a single player game
+uh we're gonna click on this change map
+button and and you know you can kind of
+see all the the list of maps
+um
+you know you a lot of these you won't
+have downloaded at first but they'll
+still show up here and then the first
+time you click on them uh they will be
+they will be downloaded and and then you
+can use them uh we are going to use
+let's see we'll go to River run this is
+a pretty popular eight versus eight map
+um now you have some controls here uh
+these are the these are the AI that you
+can inject to the other teams
+um what I'm going to do is by right
+clicking you can pull up the the action
+menu for you know whatever Ai and I'm
+going to kick all the AI on my team
+because I don't want I don't want them
+fighting
+um and I'm actually going to kick all
+the AI on the other team as well
+and then I'm going to click this add AI
+button and you're presented with this
+list of different AIS uh the Raptor
+defense and scavenger defense these are
+two game modes where you just add one of
+this AI
+and essentially you know up to eight
+players on your team can play against
+this one AI in scavengers it's like it's
+like uh it's similar units to Cortex and
+Armada which I'll get into in a second
+but um
+aside from that uh they they also have a
+lot of res Bots and reclaimed Bots that
+go around and bring units back to life
+so it's a very it's like a defensive
+game essentially you're trying to just
+stall out waves uh Raptor defense is
+similar except instead of using your
+units it's these uh I believe they're
+called chickens
+um or Raptors but they're uh alien
+creatures that attack you
+um
+and you have to defend against those
+um there are the the different types of
+AI the simple AI simple Defender and
+simple Constructor these all kind of do
+what they say the simple AI kind of just
+does whatever but a lot slower
+uh simple Defender will basically just
+build a lot of defensive structures
+around their base but won't attack you
+very much
+simple Constructor I believe just only
+builds
+um
+they only like build things and they
+they do like very very little attacking
+um and then Barbarian AI which is like
+the tunable AI so you can make this a
+lot harder or a lot easier but this is
+kind of the hard Ai and then versus
+simple Ai and then there's an active AI
+which is actually what we're going to
+use and it's just an AI that stands in
+the corner and does nothing
+perfect for exactly what I want to show
+today
+there's a whole host of advanced options
+you can change in here you'll you'll
+it's worth taking a look at this menu
+and you'll kind of get familiar with it
+as you go
+but for now
+uh the the idea is you basically
+uh don't need to change any of these
+commands for the base game
+um but you can and they affect a whole
+host of like a hundred different things
+that you can change about the game and
+most 8v8 games this is kind of just
+going to be standardized but if you want
+to play you know your own game or set up
+your own Lobby you're more than welcome
+to do that you can change those Advanced
+options to make it you know suit your
+needs so anyway we're going to start
+this game
+and we're going to get into
+um
+we're going to get into the
+oh
+well hopefully we're going to get it
+there we are we're hopefully going to
+get into the uh
+the the
+idea behind starting your economy and
+sort of the the strategy that goes into
+looking at a map and um
+and
+eventually you know I I hope that you
+come out of this um
+with a with an understanding of why
+you want to decide why you want to make
+different decisions not just I don't I
+don't want to just tell you like you
+should do this and you should do that
+because it's not really how bar Works uh
+it's a lot more like you have to kind of
+look at the situation that you're in and
+and decide what's the best option to go
+with
+um
+games like Starcraft 2 are definitely
+more about build orders you know you
+have to rigidly build everything in the
+exact same way every time otherwise
+you're you are at a disadvantage
+um Beyond no reason
+is like that for about the first minute
+um and I'll explain what that means this
+is River Run um you can see the whole
+map is broken up by these little rivers
+and that's one of the things that I
+wanted to Showcase so this is the this
+is the early game this is the pre-game
+uh when you're on yep so the nice lady
+will tell you to choose a starting
+location I'm against AI so I'm going to
+take as long as I want here but in a in
+a regular game you kind of I mean you
+don't want to stall this really you know
+your teammates will get upset at you
+um anywhere on the green boxes where you
+can place your character so you can see
+I can move my my little TNT around
+wherever I want
+um the the red box is where the enemy
+can place their characters
+um and so any good map will have will be
+mirrored so that their the spawns are
+basically exactly the same
+uh and so when you're when you're
+choosing a spawn location typically
+spawn locations will look like this let
+me annotate here on the map they'll look
+like this or
+this here
+um sometimes they will look like this
+where they have two but there's a
+geothermal available
+geothermals are worth uh
+they produce a lot of energy which you
+can turn into metal which is why uh
+they're they're you get less metal at
+the start here for these kind of spots
+um so what you want to do is kind of
+pick a spot that's um
+you know has has three metals on the
+front now if you're a new player and
+you're just picking up bar for the first
+time it's very tempting to look at these
+back spots and think okay well I'm you
+know I'm new I don't wanna I don't wanna
+um you know be a burden to my team I
+just want to just want to play and do as
+best I can uh you're you're actually a
+lot more likely to perform better to do
+better if you choose a spot towards the
+front so on this map there's not a whole
+lot of those you're kind of like
+restricted in where you can spawn
+um because it's not super well like
+super well defined
+um but you wouldn't want to spawn it
+like either of these two or like this
+one
+um or this one where you'd want to spawn
+is like here maybe or up on the mountain
+here but what I'm going to show you is
+probably the best spot for if you're
+just brand new and you really want to
+just uh you know start running Beyond a
+reason
+you're going to start right up here in
+this Northern corner for the other team
+you can see of course it's going to be
+mirrored and you would start right down
+here
+in the bottom right hand corner
+um you know you can you can change the
+orientation of your map with shift o I
+believe Ctrl shift o there it is
+looks a bit of a little bit bizarre but
+you can see that the map is perfectly
+mirrored so now instead of being in the
+top left we are now in the bottom right
+um sometimes I will put myself on the
+bottom here just because it's you know
+it's kind of the orientation that I like
+but for this purpose we'll just keep it
+is
+now uh when you're in this
+pre-deployment phase you can also choose
+your faction
+so these are both worth learning cortex
+versus Armada
+there's um there's no clear-cut answer
+to distinguish like this one does this
+and that one does that they both have
+their units that perform different
+things and fill the same roles but in
+different ways so I know that's a lot of
+you know a lot of words that kind of
+mean things but don't really have
+anything behind them so I'm going to
+show you what I mean
+by by starting this game here
+uh so so you also have an uh choice to
+build different things from your
+from your
+build menu over here and you can see
+that they are broken down into different
+tabs here I would definitely recommend
+the best thing you can do as a new
+player the best thing you can do is
+start using these
+control hotkeys as soon as possible
+if you're using a wasd keyboard
+you know with your your three middle
+fingers on wasd
+um your thumb is already gonna pretty
+naturally rest on either your space bar
+kind of right around your C or V key
+somewhere around there
+um so it's really easy to get used to
+using your thumb to just hit each of
+these four keys so you can go economy
+calm you can go economy you have to
+right click to go to back out of the the
+menu that you're in so you know economy
+combat utility production and you can
+see when you switch into one of these
+you're presented with a with a key bind
+menu now you can actually change this
+this is one of the options you can
+change up here in settings
+and control and then you can change your
+keyboard layout your keyboard s you can
+change all that
+um and it's it's very very highly
+customizable
+but that being said when you're in this
+pre-deployment phase you're going to
+want to start by placing Dynamics
+that's the first thing you should always
+do and you want to make sure that your
+commander can reach the max so you don't
+have to perfectly you don't have to put
+it all the way in the circle but it has
+to be pretty pretty much although all in
+the circle maybe I don't know 75
+something like that rough ballpark
+um and then you want to cue another mix
+now on maps where the metal extractors
+are spread out like this you can jump
+straight to your third mix with not a
+lot of problem
+but uh on a on also on big Maps like
+this it's very important to get units
+out as quickly as possible to to Really
+hold your your position
+um so there's a few key Stepping Stones
+you want to memorize um and one of them
+is when you're building a bot lab
+uh which again if you're if you're new
+and you're just starting out you
+probably want to learn Bots before you
+start learning the other um
+the other uh
+you know different different Factory
+types
+because Bots are very easy they're
+they're forgiving
+um and you can you can build them a lot
+quicker so what I like to do my my uh
+starting setup is to place one mix down
+and then go for go for another mix and
+then I will go for if I will go for wind
+or solar until I have about 50.
+50 to 60. and that can vary depending on
+the map
+you're just gonna have to pay attention
+when I start this year and I'll explain
+as uh what I mean when I say that
+um now if you're playing on the front
+lines your your job essentially is to
+let the people behind you have a more
+relaxed time they can produce less units
+so that they can produce more economy in
+turn they should be giving you
+Constructors and whatnot to upgrade your
+economy when they finally reach that
+step so it's important to communicate
+back and forth with the the person you
+know at least directly in front of you
+if not with the whole backline
+and see who's who's going to go air
+who's going to go
+uh you know who's going to Tech which
+means basically just rushing for
+upgraded units rather than building
+units
+all that sort of stuff very important to
+communicate so we're gonna hit ready um
+we're gonna start this game
+um and we need to see the wind power so
+you can see the wind goes from 1 to 19.
+basically anything over 10 is is good is
+going to be good wind
+um you can see I didn't even place my
+commander close enough so maybe it's not
+75 maybe it's closer to 85 or something
+but anyway the wind is high enough that
+it's worth building windmills so I'm
+gonna I'm gonna Place The Windmill and
+I'm gonna hold shift and then left click
+and drag
+and I'm going to build three windmills
+now because the wind can drop to one on
+this map you have to watch this and make
+sure that it doesn't drop really low
+when you're starting otherwise you're
+going to run out of power you can see
+it's already dropping down
+which is sort of sort of scaring me but
+we're then we're gonna go for a bot lab
+to do the next thing up and so you can
+see when the commander is building the
+bot lab it costs 61 and it's always
+going to cost 61 when you build this
+first plot lab so that's why you you
+just want to aim for like the right
+amount of uh wind turbines to basically
+build the bot lab without stalling on
+energy
+after you build the bot lab what I like
+to do is go for two more windmills and
+if you're Armada you want to take your
+Bot lab and queue up three ticks right
+away
+and just send them across the map send
+them towards where you think an enemy
+might be
+don't send them into the enemy just send
+them where you think the enemy might be
+so this is a this is a spawn location
+right here right oh right here so I know
+that there's going to be an enemy over
+there so what I want to do is send ticks
+in that direction
+meantime you're going to want to build
+an energy storage uh if you're going for
+wind power
+if you're building solar power it'll be
+a little different
+but now you can see the commander is
+working on that and you're in time here
+to look back at your station and see
+that the ticks are finished building so
+you're going to want to build two
+Constructors
+and you can now use your commander to
+help with these Constructors because
+you've built this energy storage you'll
+have enough energy to finish this first
+Constructor
+and once that's done send your commander
+to go claim some metal because your
+first Constructor that's out now can
+help build the second one
+and in this way you're kind of like
+you're in this cycle where you like have
+the Constructor and it can it can finish
+this Constructor by right clicking on it
+and then you can send it forward so I'm
+going to send it over here it's going to
+build a turret I'm going to send it up
+here it's going to build another turret
+and that way each of these metal
+extractors is protected and then what
+you want to do on a big open map like
+this a lot of Pawns because these are
+the fast infantry Bots for cortex this
+is going to be grunts
+um which is their one and it costs a
+little bit more uh almost double
+um at least in metal
+uh but they they out range the pawns by
+quite a bit
+so you're it's sort of a trade-off but
+but you can see they fill the same role
+so you're going to want a lot of Pawns
+because if your enemy is using grunts
+you're going to need more pawns to push
+into there
+um oh yeah and so I've forgotten uh on
+this map this so this is another good
+point you want to study the terrain and
+you kind of have to memorize per map how
+the terrain works on this map the water
+is too deep for ticks to cross so these
+actually cannot get across to the area
+where I sent them so I'm just going to
+reroute them like along the shore
+somewhere and they'll basically serve as
+my early warning system
+now my commander is done with uh
+building that so typically your ally
+would have built back here so that you
+so you can't go claim those Maxes so I'm
+going to ignore those uh I'm gonna send
+my commander forwards
+and uh we now have a few pawns up at the
+front line
+um and they're doing well but we need to
+start building more build power
+so about After Five Pawns or so you're
+going to want to start working on a
+construction turret
+and this will be done after a minute or
+so
+um if you if you're commanded if you're
+uh gosh what am I trying to say if your
+commander is in a opportune location
+like if he happens to come back by your
+base you can use him to help build this
+turret and we'll speed things up a
+little bit
+um but otherwise just uh just let it
+finish itself and then that's another
+200 build power which you can see by
+hovering over it of course
+um same for the construction Bots and
+all the others
+um but yeah we're gonna we're gonna send
+the commander forward we're gonna come
+claim this and you you know like kind of
+right in the middle of the maps where
+you expect to see the enemy so I would
+start posting defensive turrets to stop
+light units because you know they're
+going to be using light units because
+it's such a big open empty
+uh but after this after this turret gets
+finished what you're going to want to do
+is start thinking about like
+how am I gonna build up enough metal to
+start teching right and so there's a few
+options you have
+um one of them is just use your regular
+economy that you have right now
+build these stealthy res repair and
+reclaim Bots and build a few of them and
+send them to the front line that way
+when your units go down as long as you
+control the area where the metal is
+you can reclaim it and recycle it back
+into your your War Machine
+um
+now the other thing is we have this
+geothermal plant right here that we kind
+of want to take advantage of so I'm
+going to start another Constructor and
+just send it up there to go claim that
+and it won't be finished for a while but
+that's all right because
+that also means that we're not pumping a
+ton of resources into it with just one
+Constructor working on it that's sort of
+the sort of the catch of this this game
+is the resource balance so you can see
+that I've run out of power but luckily a
+lot of the maps have trees and terrain
+that you can use
+um because they they contain a lot of
+energy you see a hit uh e on the
+keyboard is the hotkey for this it's
+your recycle mode it's also your Salvage
+units but if you hover over these trees
+you can see there's there's no metal in
+there but there's 9 900 energy that you
+can go Harvest
+um and so I'm going to send this this uh
+res button in fact I'll send both of
+them right now because I don't have any
+units down normally there would be
+skirmishing right like you'd be fighting
+somebody on this front line
+uh but I don't have any units down right
+now so let's say it's an ideal situation
+where I haven't lost anything I can just
+use these guys to harvest the trees here
+um that's going to give me enough energy
+to start building all this stuff uh now
+it's good practice to basically just
+have one Constructor that's like your
+your base tender you can have multiple
+uh but
+but one will serve you well uh at least
+in the early game and you want them
+constantly building some sort of economy
+so in this case I'm going to have them
+build a bunch of windmills
+because the wind power is doing well so
+far
+and then but I also you know you also
+have to balance it because you don't
+want to like just be working on economy
+you also have to build build power and
+you also have to push your front line
+right so let's say I'm like winning this
+battle
+winning the winning the front line
+um you know kind of want to secure this
+these turret lines are very important uh
+they they stop the the Run buys
+um
+say this guy can get up here all the
+while what I'm basically watching is my
+metal income on the top left here
+and seeing how high I can get it because
+if I can get this up to like 50
+then it's well worth it to start going
+for T2 like I'm actually I'm actually
+late if I if it's already up at 50. um
+but you know at 15 I'm not I don't I'm
+not really producing enough metal but
+you can see that I have a little bit in
+storage like I have 800 in storage
+because I haven't been producing units
+um which really I should
+a good comp for Armada specifically is
+two rocketeers and five
+uh pawns and you just click the repeat
+button and it'll give you uh that ratio
+of rocketeers to Pawns
+um and you'll always have those as long
+as you you know you send them to your
+front line you always have those at your
+disposal
+uh and that can be tremendously useful
+because they are an extremely good unit
+now on maps like this with a lot of wind
+it's good to build these energy
+converters
+the T1 energy converters are kind of
+controversial I happen to like them a
+lot I think they're I think they can be
+valuable
+um you can see this still isn't even
+done yet but this will be almost
+doubling our power output because this
+produces 300 energy you can see that
+we're at 345 so we'll we'll have a ton
+of energy once that finishes
+uh in you know in a minute or so
+it'll also be enough energy to run a
+couple of these energy extract or energy
+converters rather
+and we'll just say like I mean by now
+most of these grunts would probably be
+dead
+we can we we'll just send those to the
+front line you know sort of symbolically
+um but say we're like sort of winning
+the fight and we're pushing the line
+forward you want to you want to kind of
+keep building these defensive turret
+lines
+um just to to make sure that light units
+Don't just run around you and go kill
+your economy you can see these guys
+finished harvesting those trees so we'll
+tell them to eat up all that as well
+and we'll we'll just keep building
+economy so this is kind of the this is
+kind of the flow that you want to get
+into is like
+check your base check your front line
+check your base check your front line
+you know you kind of go back and forth
+um however you like I'm using the middle
+Mouse uh wheel to click and drag here
+uh you can also scroll to zoom out
+move your mouse to where you want to
+zoom in
+and then zoom in that's another way to
+do it
+I use typically both of those in
+conjunction
+now you can see our energy just shot up
+300 because this
+this bot finished up this uh geothermal
+plan
+uh so now we really have enough power to
+kind of be kind of start fueling this
+whole operation
+roughly speaking you're ready to go T2
+energy wise when you have 500 power
+especially if you have a energy storage
+or a yeah an energy
+Bank you're basically ready to go T2 so
+now I'm going to use this Constructor my
+little base tender to go make T2 and
+this guy that built this geothermal
+plant I'm just going to tell him to come
+build solar or windmills just to his
+heart's content that way there's always
+some sort of energy growing
+doing this so now you know I've got all
+my units here and they're they're doing
+well but
+I I like realistically these would be up
+at the front line and they'd be
+skirmishing and you'd be constantly
+trying to you know Buck them around and
+and make sure that you're killing enemy
+units you'd also have your scavengers up
+here
+um picking off the the wrecks and
+whatnot
+um but let's say you're doing really
+well and that's all going good you're
+going to want to eat your T1 Factory
+because uh you once you have an army of
+this size like you have enough metal
+invested in Army uh you can you can
+stall the enemy long enough to get your
+T2 Factory up and running which is
+really what you're doing here
+so you know this is this is going to
+take a while so in the meantime like I
+know that this is going to take a while
+sometimes these numbers are incorrect
+but you can see the progress of the
+percentage bars and I'm like okay that's
+going to take like a minute maybe
+um so I don't need to look at that like
+that's you know I don't need to keep my
+eyes on that but I need to keep my eyes
+on is the front
+and so I'm constantly like you know
+checking my
+checking my front line making sure that
+this all this all looks good you know
+shuffling my units around basically
+keeping them in position keeping them
+spread out so that AOE damage doesn't
+affect them
+um and you know moving them around where
+I need them concentrated more and more
+um setting them into formations like
+this can help if you're if you're under
+artillery fire and you're basically just
+stalling for time just you just spread
+them out like crazy just drag a big
+zigzag like that and they'll spread out
+and then the AOE won't be able to get
+all of them
+um or at least you know it'll have to
+attack 100 times to for each you know a
+total to to kill all these units as
+opposed to just
+um you know getting them in a big
+cluster so that's really important unit
+positioning um you know Commander
+probably should start heading back once
+you head into T2 you can you kind of uh
+don't want your commander on the front
+lines anymore I noticed that my T2 is
+done I don't I don't need to check it
+because on the bottom here you can see
+it's it's available but also I notice my
+Metals start to climb again
+uh so I first thing you want to do if
+you have time if your units are still
+holding
+um you're not on an immediate Retreat is
+build a T2 Constructor
+and the first thing this guy does every
+time is build your Advanced Metal
+extractors
+uh every single time that's always what
+you want to do because these are the
+most efficient way to start producing a
+lot more metal
+just just across the board they're the
+most efficient
+um and what I like to do if I'm a Ramada
+is right click on this guy and click the
+butler twice
+um and that'll build two of these Butler
+Bots which are basically just build
+power that you can move around and send
+to whoever you want
+uh and that's a that's a great way to
+basically attach a bunch of build power
+to this guy and so this first bot I will
+usually just make my like metal
+extractor upgrader and he will just go
+to Every metal extractor that I
+currently have and upgrade it
+now Armada you have to decide on a few
+units
+um if you're pushing a front line that's
+like a lot of like
+static defenses slight laser turrets and
+that sort of thing you're probably
+looking at the Hound it's a mortar
+Skirmish bot that shoots a big AOE
+attack
+um and I'll build one here just to show
+it off
+if you're facing someone who's just
+spamming a lot of T1 units
+um the welder is probably what you're
+looking for this is a assault bot it has
+a a pretty good amount of health and it
+has a attack that can sort of chain
+lightning to other units so it'll if
+there's a bunch of units in a big
+cluster it'll attack multiple of them
+with one shot
+and that's very very uh useful against
+very T1 very early T1 units but also T2
+fiends which are the Pyro units from the
+cortex faction
+this is your best bet to hold off a big
+wave of those
+so sometimes if I'm unsure of kind of
+where what direction the fight is
+happening I'll just cue both of them and
+put it on repeat and send them to the
+front lines because you can always use
+both you don't have to specialize you
+don't have to choose you know which one
+but you can always use a mixture of both
+you know in conjunction with each other
+and they're arguably more powerful a lot
+of the times the units are more powerful
+in a a group like that than they are in
+a
+just just having a Spam of you know a
+bunch of these these units uh and that's
+you know something to keep in mind
+um now the Hound it fires this sort of
+lobbed AOE projectile
+um but you can also click this button
+here to turn it into a Gauss Cannon
+which just fires a little bit faster and
+the the projectile also travels a bit
+faster
+um
+you can experiment with that and figure
+out you know what are that you kind of
+like which mode is kind of useful when
+typically I use the artillery mode for
+sieging and the Gauss mode for if I'm
+engaging with like light and fast units
+um and the welder shoots this kind of
+bolt of lightning you can see
+uh just it's kind of a cool like Arc of
+lightning but it will attack you can see
+those juts of lightning shooting off in
+every direction those will attack
+enemies nearby as well so that's why
+this is kind of a good AOE thing
+but the number one thing is you just
+want to make sure that you're you're
+stalling on metal and not on energy
+because that means you're using all the
+metal that you currently have and that's
+good that means you're you're keeping up
+with your economy
+now uh
+this this is sort of approaching the end
+of the early game and so there's a lot
+of decisions that you're that you're
+moving away from here that you kind of
+you kind of have to you kind of have to
+start thinking and zooming out at the
+map and kind of looking like okay what
+flanks are falling what what uh
+you know areas of the map are are
+endangered do I need to help a teammate
+am I clear to keep pushing yada yada
+um and when you do that you'll you'll
+kind of get used to like what the
+transitions are and what you can go for
+so you know you can you can salvage your
+T2 lab and go into like two t1s and you
+can go for like aircraft and vehicles or
+Bots and aircraft or Bots and
+uh vehicles or something like you can
+kind of combo two to or go T2 it's kind
+of how I think about it anyway
+but either way you're starting to build
+up this massive units on the front line
+you know these T2 units that are much
+more damage efficient but you're also
+building up a T2 economy
+once you're up to 40 40 to 50 metal
+that's where I would stop producing
+these units turn repeat off and I
+produce another T2
+um
+produce another T2 Constructor
+and what I would say to do is go
+somewhere in your base and plop down one
+of these Advanced energy converters
+and just one of these is a lot more
+efficient at doing the same job as these
+tier one energy converters
+um you can do the math on it and it is
+more efficient I promise you but
+basically it's just gonna convert the
+energy um you know slightly slightly
+more efficiently but it's also just one
+thing that does it
+uh and then once you do that you can
+start thinking about building a fusion
+reactor
+we are we are out of the early game by
+the way this is this is moving into late
+game and so this device is getting more
+and more specific to us to a certain
+scenario than generalized for a game
+um but this is gonna this is now how you
+how you build an economy
+um and and exactly where you what what
+like Milestones you're looking for in
+order to build your economy up
+so now you have this this uh
+Advanced Energy converter and it's
+working away churning out 10 metal a
+second um at the cost of 600 energy
+um and you can see that we can actually
+keep up with that like we're actually
+doing just fine
+um the commander now that he's kind of
+obsolete you don't really want him at
+the front I like to tell him to go build
+a bunch of windmills too because he can
+throw those up pretty quick and it's
+just another way to produce a little bit
+more energy
+so the the first thing that I like to
+build once I built one of these energy
+converters is a single Fusion reactor
+the regular one
+um both factions have access to these
+Fusion reactors and they both produce a
+thousand energy
+but you want to make sure that you have
+the economy to support putting one of
+these up before you do
+and so the the sort of late game build
+order I guess you could call it is to
+put down a fusion reactor put down a
+another energy converter
+and then put down another Fusion reactor
+and then another two more energy
+converters
+and then go for a fusion an advanced
+Fusion reactor
+and so that's kind of the stepping stone
+that's like the that's kind of the one
+of the stepping stones or stepping
+Pathways I guess you could call it that
+uh lets you move into a tier two Economy
+based on energy instead of just metal
+extractors
+um you can see these metal extractors
+are pulling 6.4 from each metal node
+whereas the regular ones are pulling 1.6
+so vastly vastly more economically
+efficient
+our Advanced Fusion reactor goes up and
+our economy nearly doubles
+just like that
+and so you see this is the reason why we
+put down the react or the converter
+first so that we can use it to help pay
+for the advanced Fusion reactor and you
+can see we're actually almost leaking a
+little bit of energy here as we start
+producing the second one and that'll
+that'll make sure that we're not leaking
+energy
+while we build our second Fusion reactor
+um now from here I will usually just
+queue up like
+two more of these and then an advanced
+Fusion reactor I'm not going to do that
+though because I want to show you some
+other
+s using this setup
+while I have all this you know economy
+built up basically
+so we are going to build this and then
+tear this down
+and this guy is going to build a
+um a air plants because I want to show a
+little bit of air gameplay
+um if you're if you're a new player this
+is probably the next thing I would
+recommend learning is how to play Air
+uh and so
+never mind what I'm doing now this is
+this is all off Off Script
+um you know the buildings I'm making
+here I'm just making sure I have enough
+build power to show you what I want to
+show you
+and basically it's the best way to do an
+early bonding run so you don't need to
+go bombers this late in the game you can
+get bombers way way sooner um like eight
+minutes you can you can have this setup
+that I'm going to show you but what I
+like to do is basically cue a rally
+point and then a patrol Point pretty
+close by
+um and then three of these blinks and
+then 10 stormbringers
+and what that'll get you is a sufficient
+enough scouting Force to uh figure out
+where the enemy's economy is and then
+bomb the hell out of it with your
+bombers
+and you can see these bombers are pretty
+expensive uh when you when you look at
+the economy spending they're you know
+maybe around 54 um uh economy per
+so they're they're definitely a costly
+investment
+so you need to do some damage with them
+is basically
+now uh make sure that you do wait for
+all 10 of them don't go with eight or
+nine make sure you get all ten
+it's important because two of them is
+Enough To Kill
+a construction turret or a wind farm
+um
+so you don't want an odd number of them
+you want to kind of group them into two
+but usually what I'll do is I'll I'll uh
+highlight one of my blanks and then I
+hit Ctrl and Z that selects all units of
+that type
+I want to make sure I click this land
+setting off so they'll stay flying and
+then kind of evenly space them out
+across the map
+I wait for that
+and I will usually pull my bombers I
+will do the same thing
+select Ctrl Z and then turn off the
+the fly command and I'll usually pull
+them a little bit you know towards the
+towards the middle of the map basically
+so now I have these uh these Scouts that
+are
+you know looking around the map
+um and you know presumably your front
+line is going to be held by these people
+um you wouldn't be holding this at T2
+though you wouldn't be holding this two
+minute 22 minutes into the game this
+would be this would be you know 14
+minutes into the game when your bombing
+room is ready
+um and then you're gonna send your
+Scouts across so I'm going to just send
+them for the back line
+um when you're when you're playing with
+your team they'll have scouted the
+anti-air turrets around so make sure
+that you're not sending your Scouts into
+the anti-air turrets of course you you
+want to make sure that they're um
+you know going going somewhere more
+productive
+uh and so now we're gonna take a look
+around
+um you know you'll be finding windmills
+or turrets or whatever let's say I find
+this enemy Commander over here he'll be
+our standing example you want to Rally
+your bombers
+and you want to spread them out so you
+want to drag like an arbitrary point and
+just make sure that they're not flying
+right next to each other the reason for
+that is that if there's uh T2 defenses
+that are set up
+um they're gonna do a lot of area damage
+to your bombers
+um that can be mitigated if you spread
+them out like this
+and so what I would do is I would spread
+them out in kind of an arc like this
+and then
+cue and attack so we're gonna go bond
+this guy
+and so you can see they kind of come in
+at like different angles um in different
+areas and they only sort of group up for
+this final bombing run
+but then they'll come in here and
+they'll drop their bombs
+uh you know do do whatever damage they
+can and then they'll just swarm around
+until they are either destroyed or the
+target gets destroyed
+what you really want to do is Select
+like two of them like this and go tell
+them to go bomb this area of say it's
+windmills over there or whatever else
+you want to you want to make sure that
+you uh Target economy before anything
+else
+so I think that's everything I wanted to
+show you that's kind of a glimpse at the
+early game moving into the late game and
+then another uh look at how to do early
+game bombing with with early game units
+uh I hope this helps and if there's any
+questions you have feel free to leave a
+comments
+as well as if there's uh some other some
+other videos that you'd like me to put
+out I was thinking about a naval series
+doing tips and tricks on that but some
+of my casts go into navel really heavily
+so let me know and and uh I'll try and
+get back to you I do read all the
+comments
+but for now take it easy and hope this
+helped enjoy

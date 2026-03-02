@@ -1,0 +1,406 @@
+hello there guys and welcome back to the
+menu screen this time today we're taking
+a look at the settings hopefully this
+will be a really quick guide and we're
+just going to look at the various
+settings around and uh we're also going
+to at the end of the video look at how
+you can change your key bindings that's
+uh something people have asked me about
+and frankly in this game it's actually a
+bit more difficult it's a bit more of an
+involved process so I figured I'd make a
+guide for it in case any of you wanted
+to optimize your keyboard layout and
+make any changes here so anyway this is
+the main menu and the first settings tab
+that you can look at is up here
+and this is a Lobby setting so this is
+all
+um I mean these all kind of just make
+make uh sense right out the bat but they
+chose different things you can toggle
+like show rank icons that shows the
+little Chevrons open skill values that
+shows a little number next to people
+um animations non-friend animations just
+yeah you can just kind of surf through
+this at your leisure and uh you'll
+you'll basically be able to eventually
+you know you'll you'll be able to uh
+fine-tune all this to your to your
+liking but this isn't really the
+settings that usually people are talking
+about now the settings that usually
+people are talking about are in games so
+I just wanted to show you that these are
+here in case you're curious how maybe I
+get those numbers to pop up in the
+bottom right hand screen on the replays
+or if you uh you know you were looking
+for something and you didn't find it in
+the other settings settings menu it's
+probably in here
+um anyway the the other thing that's
+important that you can see here is this
+Keys button
+and this shows you the default key
+binding layouts for the various key
+modes that there are
+um so in my opinion this is kind of
+poorly laid out but I'll do my best to
+explain this so these three buttons
+right here default Keys control keys and
+ALT keys uh these are all grouped
+together so what this really should say
+is default Keys default control keys and
+default alt keys but anyway so you can
+see right now we're looking at default
+keys and this is the key binding that I
+use except the only difference the only
+thing that I've changed is I swapped my
+T and my y so my T sets the Target and
+my y tracks whatever unit I'm selecting
+um but I'll show you how I did that and
+that'll be a good example of how you can
+alter these uh these
+these key bindings in the future but
+when you look at this this shows you
+basically if you were just to press this
+key in the game this is what it would do
+it would it would you know whatever key
+you pressed it would have this effect
+um and it's actually a really useful map
+here if you've got a control keys this
+is as if you were holding left control
+this is what would happen so you can see
+you can self-destruct or select all
+units or you know whatever it might be
+um and and this is uh this is important
+because there's a lot of interesting
+commands in here probably specifically
+the self-destruct command is probably
+the most prominent here
+um but then also there's the alt keys
+and then this this shows the uh you know
+the other the other options for if you
+were holding alt
+um alt to increase build spacing
+decrease build spacing that's pretty
+important
+um also controlling your auto groups is
+is done with all but yeah so this is
+this is how you read this menu basically
+is with uh you you select whichever you
+whether using default or grid
+um and then you can see what the effect
+the control will have what can affect
+alt would have
+um and then neither right so and then
+same for grid keys and uh feel free to
+just mess around with either of these
+and see which one you like more but uh
+they I mean obviously it's the same
+controls right it's just mapped out
+differently so that's up to you to
+decide anyway let's jump into a match
+here and I'll show you the in-game
+settings which is much more extensive
+we're going to spend a lot of time there
+and we'll uh we'll take a look in depth
+all right here we are just got a quick
+game of uh of supreme straights for you
+to watch here so uh the settings inside
+of the game are much more extensive and
+it's up here in this top right hand
+corner you can see the same Keys menu
+um although described a little bit less
+uh artistically here
+um but up here in the settings you can
+see the massive array of different
+settings that you have at your disposal
+uh you can see these are all the graphic
+settings for the most part I'm just
+going to walk through these and just
+just show them
+um just so that you guys can see now if
+yours doesn't look like this you might
+have this basic versus Advanced toggle
+turned on so you can you can switch this
+to just some of the just basically the
+the less important the less minute
+controls here or you can hit Advanced
+and it pulls up literally every effect
+in the game it's one of the beauties of
+the game is that well you have the
+option to control virtually everything
+about it but also it can be a little
+daunting uh anyway these are my graphic
+settings in case you're curious what I
+use
+um I don't think most of this is beyond
+standard but it's it's been a while
+since I've changed it so you'll you'll
+just have to cross compare this with
+whatever you're using as far as
+interface goes
+there's a lot of different different uh
+options to customize the values that
+appear all sorts of different stuff you
+can see you can change things like this
+uh the the panel down in the right hand
+side you can change all the the unit
+totals music players mascots all this
+different stuff you can change here
+um again if yours doesn't look like this
+you probably have it on basic but you
+can turn it to Advanced if you want to
+see the the hacker man version
+you can hide spectator chat that's uh
+that's that's kind of nice but I I can't
+do that because sometimes the spectators
+bring up good points I need to see those
+um you can see all sorts of stuff over
+here and then don't forget that there's
+these little arrows over here to
+actually go to different pages so
+there's a whole another page back here
+where you can see all the different
+stuff you can toggle the info so this is
+like the uh
+this is the stuff that pops up on your
+screen and you can see there's so many
+options to toggle through anyway that's
+my interface controls for game controls
+this is really important the cloak units
+one this this determines which units are
+cloaked and which units are not cloaked
+straight out of the uh the laboratory or
+the Constructor of where whenever
+they're built here
+um so this is this is actually a fairly
+important one here uh but there's also
+behavior and you can see you can you can
+hover over things and it shows you
+exactly what we're uh what we're talking
+about here
+um and you can toggle the AI of all
+these different units to work in
+different ways
+um yeah so there's my game my controls
+uh now I use a custom key binding and
+we're gonna we're gonna have a whole
+section after we're done looking at the
+settings here we've talked about
+adjusting key bindings
+um so this is important when you're when
+you're entering your control for the
+first time uh if you're on basic this is
+what it'll look like if you go to the
+advanced this is what it'll look like
+um and you can see the keyboard layout I
+use is qw-e-r-t-y
+uh and then the key bindings I use are
+custom so by by Static it'll be default
+or it might be grid optimized but anyway
+it'll usually be one of these uh it's if
+you want to change your key bindings
+it's important that you select custom
+here because this is going to create a a
+file that we're going to have to
+actually edit if we want to adjust our
+key binding so if you're if you're
+thinking about changing your key
+bindings you do need to take this step
+you need to hit custom and then that'll
+create a uh that'll create a file that
+we're gonna edit here in a minute
+um but anyway we'll get through these
+settings first you can see all this this
+stuff I really uh not a big fan of chic
+or anything like that so uh anyway
+tracking cam smoothing I probably should
+turn that up as high as I can huh anyway
+audio uh someone's asking about my audio
+settings I don't know if I've changed
+any of these uh the only thing is my
+audio was routed through a external
+filter from an external uh software by
+Razer that basically turns everything
+into surround sound so that's why my
+sound might not sound the same as your
+sound well that's a lot of sound in one
+sentence huh
+but if you are looking to edit any of
+your sound settings to change them to be
+like what mine are this these are my
+sound settings for anyone that's curious
+and then it also shows all the uh the
+music you can actually import your own
+music by the way in case you wanted to
+you can always add music to this
+playlist and uh listen to your own stuff
+when you're playing Beyond no reason
+notifications these are the uh the
+little uh the little voice pop-ups when
+whenever a say a T3 unit is detected or
+T3 unit is produced or well I mean you
+can see the whole list the extensive
+list right here
+I mean you can also change the voice
+which actually I didn't know apparently
+you can uh you can switch between two
+different voices telling you to uh place
+your commander and whatnot
+but yeah you can see there's there's
+like a
+super extensive list of commands here
+that you can cycle through
+um and then there's accessibility and
+this is other uh this is mostly colors
+recoloring things you can tune all the
+different colors to be uh different
+shades in in your liking so
+that's definitely uh that's that's
+definitely one nice benefit here
+um okay so that's all my settings now
+let's talk about hotkeys so like I said
+you're gonna have to switch this to
+custom and we'll hop out of this game
+here and we will just take a look at uh
+we'll take a look at the settings that
+you need to change the actual files and
+we'll we'll jump over to that here in
+just a second
+all right so now let's take a look at
+how to actually adjust some of your
+beyond all reason hotkeys so if you
+haven't already you're going to have to
+maybe you skip to this point in the
+video uh what you're gonna have to do is
+go into the game go into that settings
+go into the uh the keys area and switch
+your laid out your layout to custom
+uh once you've switched it to custom
+you're going to close your beyond all
+reason you're going to relaunch it
+you're going to go into the launcher
+which you can see here
+you get this open install directory and
+what that's going to take you to is this
+this uh file right or this folder right
+here your uh beyond all reasons data now
+you might notice this is the same where
+you would go to access your replays
+which are in this demo folder but that's
+not what we're talking about today uh
+today what you're going to do is scroll
+down to Bar hotkeys custom and you're
+going to open this with whatever you
+know whatever uh file editor that you
+like whatever uh you know whatever
+whatever software you use to edit code
+and you're going to open this up you can
+I mean you can always do it in notepad
+too if you don't have any other options
+but it's going to pull up something like
+this and so what you can see here is uh
+kind of sort of makes sense at a glance
+but we're going to take a better look at
+this but these are all your hotkeys so
+these are this is every hotkey available
+in the game and so you can kind of read
+this and it sort of makes sense like if
+you do um oh I don't know what's a good
+hotkey you can see
+SC underscore F so that's that's the F
+key on your keyboard
+is the fight command so that would that
+would actually issue a fight command you
+can see G for the guard you can see k
+for the cloak
+uh let's see what else we have we have
+move and we have M we have P for Patrol
+uh you can see Q for drawing labels
+um but yeah so if if you wanted to
+adjust any of your key bindings this you
+would go in here and you just literally
+would actually select the the key
+binding that you wanted to change say
+for instance we wanted to make a uh
+wanted to make drawing on the map
+instead of being Q we would just make
+this uh I don't know you
+as an underdog
+and then we save this file and it would
+uh then when we go into the game if you
+hit U and you start dragging your mouse
+around you it's going to be the same as
+if you were dragging uh if you're if you
+were dragging around with your uh your Q
+button pressed
+so in some sense it uh it doesn't it's
+not incredibly difficult to change your
+key bindings but does it is a little bit
+more involved than uh than than most
+games uh so you do need to to be aware
+of this you can see the build facing
+you're probably aware of how to change
+your build facing with the
+with your bracket Keys here but this is
+this is where you can actually see where
+that is defined in the code here
+so you would you would just adjust any
+of these these ones that come after the
+SC here and you're going to change that
+to whatever key you want
+um now I didn't rehearse this but I
+might be able to find the
+ones that I've changed
+the uh the the only the only
+uh edit that I've made to my keybind was
+making a
+making the target key
+a different key making the Target and
+the and the tracking unit keys different
+so we take a look through here
+I don't see it in here must be
+somewhere up in this direction
+[Music]
+hmm
+maybe we could do it like this
+Target
+uh here we go
+so you can see Target normally would be
+y but I've set it to T just by changing
+this value right here so if you're
+looking at your menu and you uh you hit
+Ctrl F and you type in Target it should
+take you to the same spot
+and yours will probably be Y and I
+changed mine to T because T sounds
+better for Target than y
+um and uh
+that I could probably do track track
+mode yep there you go so you can see my
+track mode is set to Y as well
+uh and so yeah you can you you sort of
+have to manually track which Keys you're
+actually swapping around here and there
+and sort of keep track of it but as long
+as you take it slow and you you approach
+it calmly and with a plan
+um I'm sure you're gonna have a a
+wonderful time and you can really you
+can really edit a whole bunch of the
+different keys that you uh that you have
+available
+um but yeah that's going to be that's
+going to be all for the key binding mode
+and I think that's all for this tutorial
+too as always feel free to leave any
+questions Down Below in the comment
+section I'll do my best to answer them
+uh hopefully I didn't miss anything too
+critical here and I hope to see you in
+the next video

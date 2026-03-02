@@ -1,0 +1,452 @@
+hello everybody and welcome to another
+bar video today we're going to be
+looking at the lobby system as well as
+the launcher uh all the settings and
+stuff like that so let's get straight to
+it so when you open up the bar uh
+shortcut on your desktop you're going to
+be met with this screen now there's a
+few things you'll need to know if you
+click on this config in the top right
+you'll see alpha alpha no C and D engine
+test and Dev Lobby uh there used to be
+some different options here but nowadays
+you don't really need to touch this at
+all unless you're specifically helping
+out with the dev testing so if you see
+your set to anything other than just
+Alpha uh put it back unless you know
+what you're doing but if you know what
+you're doing you're not watching this
+video so leave it at Alpha
+um next fit we're going to be looking at
+is uh there's a couple of buttons on
+here
+um the next one for us to pay attention
+to is the one that says open install
+directory if we click on that
+it's going to open where you have bar
+installed uh now you may want this for a
+couple of reasons uh first thing if you
+want to grab your screenshots from
+in-game you're going to want to click on
+that and then you can go to screenshots
+another thing you may need it for is uh
+replays I'll show you how to go and do
+all that a bit later and then also if
+the bar devs need your hand with any
+troubleshooting uh then this is where
+they may ask you to go next thing uh is
+the toggle log option you may be asked
+for this you click toggle toggle log and
+it will have disappear and you can just
+copy and paste this into a text file and
+send it across or just post it straight
+to Discord and the last bit of this is
+the button that says update sometimes
+when you go to launch this game uh it
+may need an update if it does it will
+automatically going to say update
+however if you're in a game and your
+game crashes and there's been an update
+out whilst the game is running you may
+need to to make sure your game doesn't
+update to do this just untick the tick
+box that says update and that will allow
+you to launch the game straight away
+without any updating
+um and then that way you'll be able to
+rejoin the game that was in progress and
+get back to the game without having any
+issues okay so now we've done that uh
+we're just going to click Start I'm
+gonna go straight in okay so here we are
+in the main part of the lobby system now
+on the left here you can see single
+player multiplayer Co-op replays and
+help so first things first we're gonna
+go straight to single player and in
+single player there are a couple of
+options that you can go through we have
+Skirmish scenarios and load
+we'll go through them on the top first
+so Skirmish now Skirmish is a
+uh open Skirmish it's you can completely
+change the settings change how many AI
+you want to go against if you want them
+to be on your team this will be set up
+the exact same way you would set up a
+multiplayer game uh the only difference
+is that you won't have some of the
+options that you see in the multiplayer
+Lobby such as locking and unlocking a
+battle because you don't need to do that
+but in terms of changing a map and
+adding teams they're all there and all
+you would do is Select them all and just
+click the start button and that would
+get you straight into a game now to
+configure all this properly we're gonna
+go through that in the multiplayer one
+and get it all out of the way in the
+same time so if you don't know how to do
+those stick around for the multiplayer
+section next bit scenarios now scenarios
+are some predefined missions it's the
+closest thing for our has to a campaign
+at the moment and you can go through
+choose one the real order of difficulty
+and when you select one so we're just
+going to pick one here
+uh you'll bring that with this screen
+will give you a bit of information about
+what you need to do as well as
+difficulty and faction choice
+and then you will always make sure you
+read the bit at the bottom that gives
+you some tips there on how to complete
+it once you've done all that click Start
+scenario and you're off okay next
+section load game now this section isn't
+currently available as such as the saved
+games feature doesn't work at the moment
+now with single player covered we're
+going to move on to replays
+if you click the replays button you will
+see all of the replays of any games that
+you've currently played including
+anything in single player
+start one of these scenarios all you
+need to do is click the start button and
+these are all the scenarios located in
+the demos folder
+in your install directory now if you
+want to get any replays from games that
+you haven't played in say for example
+you want to look at the 1v1 final from
+the tournament and see what both players
+did you go and click the download button
+which opens up the bars website and then
+what it will do is uh it'll open to the
+replay section from here you can see
+every game that has been played and you
+can search for a replay you can filter
+by player by game type and by date range
+once you have found the replay you want
+you click on it and then you hit the
+download button once your file is
+downloaded
+you copy the file into the demos folder
+and then when you go back to the replays
+section
+there will be a refresh button you hit
+the refresh button that will then bring
+the new replay up okay now moving on to
+multiplayer and Co-op select battle list
+and now we have all of the lobbies that
+are currently open for the game
+now there are some filters at the bottom
+for password friend running and locked
+if we quickly turn these off we will see
+a whole bunch of lobbies that are
+currently not accessible to us
+and you'll see some different colors
+here
+purple is passworded red is locked
+blue is empty
+yellow is in progress and green is open
+and the game hasn't started yet and
+there's there's players in there so
+generally uh you're probably going to be
+joining either a Lobby that is green or
+a Lobby that is blue
+um unless you're wanting to spectate
+then obviously you want to jump in one
+of these games that are already in
+progress okay so we're just going to
+find an empty server here for us to do
+testing with and here we go we jumped
+into this server here first thing we're
+going to need to do just quickly is
+we're going to lock it you can lock it
+by clicking the lock button there lock
+makes it so that no one else can join
+the room while you're making changes or
+if you want to have just you and your
+friend in you can open the room let them
+jump in and then lock it again so that
+no one else can get in to unlock a room
+click the unlock button now the next
+thing you want to do is set what kind of
+game you want to play so to do that use
+the preset option here and select the
+game type you want to play for example
+we're going to do co-op Sai so you would
+click the co-op option okay man that
+changes all the preset settings to that
+if you want to change the amount of Team
+size you can select it from here next
+thing we'll want to do is pick a map
+now this is the map screen and all these
+bars along the top are filterable so you
+can change the sort by type terrain size
+and name you can also use the search
+feature to find a specific map for
+example rec room Outpost the next thing
+to check here is you can see this button
+adds teams if you want to add an
+additional team for let's say a freeway
+FFA or if you wanted to do you know
+four teams of two or four teams of four
+or something like that then you may need
+to add additional teams with that
+function next thing for us to look at
+here is the start boxes on the map
+as you see on the map there there's two
+gray boxes we currently have two teams
+so there's two spot start boxes and you
+can adjust these by these buttons
+underneath the map
+these uh indicate the start boxes and
+their positions
+and the plus and minus allow you to
+manually add and remove a start box now
+you can also adjust these start boxes
+manually by clicking in the bottom right
+hand corner where there's a little line
+and you can track these to whatever size
+you want making it quite useful for
+doing some custom Shenanigans now if you
+want to reset them you can use the split
+start boxes option and move that bar to
+wherever is accurate all of these split
+the start boxes to a certain degree but
+this one splits it straight down the
+middle and you can go all the way up to
+50 so you can spawn anywhere on either
+half of the map now the next thing to
+get you started on is the AI now there
+are a bunch of different AIS and as you
+see here we have to pick one
+player so at the top we have Barbarian
+AI these are the most skilled and
+hardest AI that bar has to offer they
+can be customized by selecting the
+cogwheel before you select big AI
+so if we go ahead and click the Cog
+wheel here we will see what options we
+can give to the Barb AI so we've got
+line of sight Vision enables Global line
+of sight this means they'll be able to
+see anything anywhere merge neighbor
+barbarians um this basically means that
+if there are two AI commanders that
+spawn too close to each other uh they
+will just work as one unit instead so
+you may end up seeing two commanders
+that are red for example out and they
+will both be working together rather
+than as individual entities disabled
+units this you can physically disable
+individual units we don't worry about
+load game config and then the defaulty
+profile this is how you adjust how
+difficult the AI is
+once we've done that you click on the
+Barbarian Ai and it will add it with all
+those settings now the other AIS we have
+SIMPLE AI
+simple Defender simple Constructor now
+these are basic AIS their property where
+you're going to start off with as you
+would expect a Defender based AI we'll
+do mostly defending and a Constructor
+one is going to mostly just build a
+bunch of stuff and then the simple AI is
+the most well-rounded of the simple ones
+next is the scavenger defense and Raptor
+defense AIS
+these are both the AIS for the special
+game modes the wave defense style you
+only need to add one of these per game
+mode to the game in order for it to work
+you can play as both of these so if
+you're playing with your friends all you
+need to do is add one of these AIS that
+starts the game mode and then you join
+the team with the Scavengers for example
+and have your friends on the other team
+and then you will get to play as the
+Scavengers versus them instead which
+might make for a bit of a fun Friday
+evening next we have the inactive AI
+this AI is purely for testing
+so you don't need to worry about this at
+all unless you want to you know mess
+around try some builds out you might
+need to put this in so the game doesn't
+automatically finish
+and lastly we have the control mode AI
+this is for the control point game mode
+uh which is currently in development
+okay now that's done the last thing for
+us to look at in the lobby here is the
+advanced options now there's quite a lot
+of options in here for us to go through
+so we're just going to briefly go over
+what's available on each tab so we start
+here with the other tab now this is
+everything from water level on the map
+is it lava
+um starting metal energy so on and so
+forth uh there's a couple things here
+for you maybe to notice is the anonymous
+mode this is useful for free throws if
+you don't want people to know who each
+other is so you can't like snipe one
+person in particular everyone will just
+be question marks and then it makes it a
+bit fairer and free throws next tab we
+have is scavengers this is how you can
+adjust the difficulty for scavengers as
+well as a bunch of other settings
+and similarly we have Raptors for again
+the settings for Raptors the next tab we
+have is a very fun tab called
+multipliers this changes everything
+about all the units in the game weapon
+ranges Health damage
+um including even your income
+multipliers
+um this cannot be done in minuses so
+everything starts from one and goes up
+so
+this is very fun to play around with and
+there are specific game modes which
+we'll go through a little bit later
+where this changes all of this for you
+um and randomizes it to to give you a
+fun crazy game to play next tab we have
+is the control tab this again is for the
+control Mark point mode which is still
+being worked on next we have
+restrictions this is for restricting
+units so if you want a game with no Tech
+2 or Tech 3 no nukes uh you can do that
+just come in here tick the boxes problem
+solved you want to make a game mode that
+only has 100 units
+you can do that come in here change that
+one thing to note buildings also count
+as units so if you are changing this
+setting just bear that in mind and the
+last tab is experimental this is where
+you go if you want to turn on things
+like the legion faction or if you want
+to test out the new command of changes
+or unbekom for example or if you want to
+enable scavenger units
+um which if you played the scavenger
+game mode you will know what they are
+once you have made all the changes you
+want to make click apply and this will
+transfer all the settings into the lobby
+the next thing we have to discuss is
+chat commands now there are still some
+things you need to do by manually typing
+stuff in and there are buttons for that
+and the first thing you're going to need
+to do before you can do any of these
+commands is give yourself boss of the
+room
+to do that type exclamation mark boss
+followed by your name
+press enter and this will then make you
+aware that the boss mode has been
+enabled for you
+now these next commands I'll go through
+pretty quick there is the gatekeeper
+command this enables you to set the room
+specific to friends only obviously if
+you want to do that you can do that if
+you want to leave it open don't worry
+about it I personally have never used
+this
+um next command is rename if you want to
+rename your room to change it to be
+whatever you want type dollar sign
+rename and then space and then whatever
+your name is for the room and after that
+we have welcome message if you want to
+make a welcome message uh for your room
+type dollar welcome hyphen message space
+and then your message it doesn't have to
+be bracketed or anything like that it
+just knows what you want then when a
+player joins your room a pop-up comes up
+not really a pop-up but a message comes
+up in the chat on the right hand side
+and it gives them the message if you're
+a streamer or a content creator and you
+want to link your Twitch stream for
+example you can put a message in there
+saying hey come join my stream or if
+you're doing a specific game mode for
+example like you're doing a meme one you
+could explain what memes you're doing in
+there and the last command for us to
+talk about is the meme command you type
+dollar Meme and press enter that will
+give you a couple of options as we see
+here the options are ticks no defense
+greenfields poor Rich hard T1 crazy undo
+and Deathmatch undo obviously undoes all
+the meme changes and for example we're
+just going to type exclamation mark not
+exclamation mark I'm gonna type dollar
+meme crazy and it will just randomly
+pick a bunch of things for us now you
+can go in afterwards and change these
+settings manually in the advanced
+options as I showed earlier on so just
+bear that in mind and that's it in the
+lobby section let's go back to the main
+menu here and we can see on the right
+hand side now either you've got the
+welcome section that is the general news
+for the bar and everything from
+tournaments and stuff posted there we
+have the chat the main channel here in
+chat is linked into the main channel of
+bar Discord as well as the Newbie
+channel is linked into the mentor
+Academy program so if you're a new
+player and have questions you can ask in
+either of those channels and someone
+will help you out
+after that we have the friends tab which
+is obviously where you add friends and
+you can talk to them and stuff
+settings is for Lobby settings
+um not game settings just the lobby and
+then finally we have the downloads
+section uh this is where you will have a
+list of your maps that you're
+downloading or for example older
+versions of the game for example if
+you're watching a really old replay
+you can see the progress of them there
+um are there any other thing you might
+need to know is the key keys button at
+the top we click on that it will show
+you all of the keys for the game
+which will be useful for you to know and
+you can just close that with a button at
+the top right and uh that's it
+um I hope this has been useful for you I
+did have an older version of this but
+then the lobby changed so is an updated
+version for you all and thank you all
+for watching and I'll see you guys next
+time
+[Music]

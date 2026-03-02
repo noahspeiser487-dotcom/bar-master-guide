@@ -1,0 +1,388 @@
+welcome to the ultimate beginner's guide
+to beyond all the reason also known as
+bar the free to play open source RTS
+that has every single feature you've
+probably been looking for in recent
+strategy games and coming from someone
+who has thousands of hours in Age of
+Empires I've been having so much fun
+unpacking bar getting to learn how to
+play it and you're about to figure out
+why players like day 9 tv and Ozzy
+drongo have also been playing the game
+as well now if you do enjoy this video
+this is going to be my very first
+beginner's guide and there's so much
+depth in this game I'm gonna try to keep
+it at a high level so you can get in and
+get your hands dirty but I will have
+future guides Casa games and all kinds
+of stuff similar to my vampires content
+on my channel so make sure you subscribe
+down below and I've also got a link to
+my Discord where you can pick up the bar
+roll and I've got a general chat and a
+chat where I will be posting my guides
+as I create them so let's get started
+how do you play bar how do you get it on
+your computer it's not on Steam you go
+to beyond all reason.info or just Google
+beyond all reason and come over here to
+the download tab over here you'll find
+the installation instructions and you
+will download and install it on your
+windows just like you might any other
+other application now before you close
+this website there's a lot of good
+beginner info for you I would recommend
+coming in here to the units Tab and you
+can just click through and take a look
+at the different units read about what
+they do or maybe come back to this after
+you've played a game or two and want to
+learn more about the units that you're
+building that's kind of what I did and
+as far as my perspective so far I've
+been focusing on Armada there are two
+factions there's Armada and cortex they
+are very similar but there are of course
+differences which we'll cover over time
+but just to keep things simple right now
+we're going to start with Armada where
+most players do start
+and once you've downloaded that game you
+go ahead and launched on up it's not
+gonna be in Steam and it'll blink in
+just a second there and there we go uh
+and you can either dive straight into
+multiplayer if you're feeling really
+risky that's what I did I was kind of
+crazy but I had the benefit of twitch
+chat to backseat me but I'd recommend
+going into single player and you might
+be wondering do I do Skirmish or
+scenario as well there are some
+scenarios that are kind of built for
+getting started there's the Fortress
+assault testing the waters helping hand
+Etc you're gonna read three of those but
+what I like personally was just kind of
+playing around so what you want to do is
+go into Skirmish you have to delete all
+the AIS if you right click them you can
+actually remove them from your lobby
+and then just start it up and then from
+there I'm going to basically be showing
+you the basic resources how to do an
+opening as a Frontline player which is
+where I recommend starting off for your
+first game the typical mode is an eight
+versus eight in multiplayer and uh I
+from there I will turn it over to you to
+have fun with the game and then you're
+going to come back and we'll have plenty
+more Guides of the more advanced
+features of beyond our reason so very
+excited here we go loading on up by the
+way when your game's loading do not
+click anything I noticed this screen can
+like bug out if you start expanding keys
+or doing crazy or clicking just like
+leave it go let it load okay so the
+first thing I do when you load into the
+game is decide where you're going to
+spawn now basically there is either the
+concept of being a back line and you
+could spawn back here or the front line
+those are going to be the two lanes and
+multiplayers you're going to decide and
+I recommend starting with the front line
+and which is what I've been doing so far
+trying to master being a Frontline
+player
+by the way if you're wondering how I did
+this cool drawing thing it's kind of
+neat you can't do this on the other
+rts's the other players can actually see
+this if you hold the tilde key on the
+top left and left click you can draw and
+then you can clear it out in the bottom
+right so you'll see me do that from time
+to time it's gonna be really fun for
+making videos but anyways where you're
+going to spawn basically there's these
+different metal points and some are
+worth more here they're all 1.8 mils you
+actually notice towards the middle of
+the map there's a here's a 3.2 so this
+will be a valuable spot to hold later on
+but uh we're going to start in one of
+these zones that has three around it and
+you want to be kind of right in the
+middle because the goal is to maximize
+your Commander's build time you don't
+want him walking around a ton just like
+villagers and Age of Empires so he's
+gonna be in the middle so he can just
+turn and that's the radius you basically
+can build from
+you've got two resources in bar you've
+got metal and you've got energy that is
+it okay so you have to worry about a
+whole lot else it's getting those
+resources and of course building your
+army holding map control
+and how you're going to gather this is
+going to be with your metal extractor
+now you might be saying hold on a second
+fitsboro your UI looks different and
+while I'm not going to go into hotkeys
+and all that jazz right now I'll show
+you how to get this menu you're going to
+go into your settings tab go to controls
+and then under hotkeys I've changed mine
+to grid optimize instead of the default
+somebody else told me to try this and
+that's how I've been liking it the
+biggest thing I like about the grid
+optimized is that you can see it's
+broken down by economic combat utility
+build it's easier to find what your
+buildings are and how to make them okay
+so at the very beginning you want to
+build three metal extractors I'm going
+to cue them up before this game has
+started and then I'm going to build two
+solars those will be for the uh for the
+energy now
+there's a debate do you go wind or do
+you go solar it's up to you and there's
+a lot of factors that play into it some
+maps have more wind some have less wind
+and wind can be variable this top number
+is it could be possibly zero wind on
+this map or it could be possibly 16 win
+strength it gives you some information
+about you tells you the risk but for
+starting out don't worry about too much
+start with two solars always and then
+build some wind and then maybe some more
+solars let's figure it out from there
+but don't stress out too much right now
+yeah wind and solar that's all you need
+to worry about
+okay I'm happy about that I'm gonna let
+him start building my commander is going
+to spin my metal and energy it's
+passively generated at these resources
+as I get them
+okay there we go very first thing we do
+every game three Metals two solars
+that's all you gotta know and then from
+there you can either choose a bot
+Factory a vehicle Factory or air if you
+want but the front line you probably
+don't want to go air okay so I've got
+those there's my two metals you see how
+my Commander's just been mostly spinning
+around not doing too much walking so
+it's maximizing the time it'll build two
+uh solars and then I will build this bot
+lap
+okay that's done and so you can see my
+passive metal going up as these are
+completed and now each building in this
+menu the top number the silver
+represents has a metal costs to build
+that and the bottom number is how much
+uh electricity now thing to note you can
+build any building at any point but that
+doesn't mean you've got the inner the
+resources in the bank to actually
+complete that building and it might take
+a really really long time so as we get
+more advanced buildings in here don't
+just slap down a nuclear missile silo if
+you don't have the resources for it
+otherwise you're going to just be like
+have zero resources and nothing going to
+get spilled because if you run out of
+energy then suddenly your vehicles can't
+produce you can't build that metal
+tractor you're trying to build Etc so be
+wary of how those resources build it's
+kind of different from something like
+age vampires okay I've got my bot lab
+and what you can actually do with your
+commander is or any build unit is you
+can help assist the building so I'm
+going to right click on that and I'm
+going to train up two construction Bots
+every game I make three metal extractors
+two solars and then I make two
+construction Bots and then I usually
+queue up like 10 Pawns
+okay now you can see I can actually
+speed it up by assisting but I'm going
+to run out of energy you can see that
+actually right now I ran out of power so
+see how the timer is like freaking out
+doesn't know how long that's going to
+take well we need to improve our uh
+Power situation so what I'm going to do
+is by by one by stopping by focusing on
+that I'm spending less energy so it can
+just build but I'm going to just slap
+down some solars now I'm going to show
+you a really cool hotkey you could just
+click these one at a time right yeah you
+can know how to do that or maybe you
+already knew from from rts's you can
+hold shift and you could drag a whole
+line of solars or maybe you want to make
+a grid of them if you hold alt and shift
+watch this
+look at that and he'll walk around and
+he'll build those I like to use my
+commander and just cue up a bunch of
+solars right away
+um now if there's zero win maybe don't
+do that but generally it's just going to
+be helpful they're cheap it's it's nice
+energy but no that's going to fluctuate
+if the winds only drops down so be aware
+Okay so we've got my two Bots we've got
+some uh
+so pawns being trained I'm going to send
+one construction bot and I'm going to go
+out and start getting some energy or
+some metal extractors that's going to
+give me more metal income it's going to
+be great for teching up now once you get
+Advanced spots later you actually
+improve these to Advanced Metal
+extractors or they call them mechs in
+the game a lot of time metal extractors
+uh but the way I like to queue it up is
+using this cool area mix things okay so
+you see this area mix so if instead of
+right clicking you know each of these
+individually I can click this and then
+if I left click and drag look at that
+everything within that Circle will get
+queued up and it will build them pretty
+neat so that's a nice feature to get
+used to in this game so you can area
+build your uh your metal extractors you
+can do the same thing with if you want
+to repair uh you know a bunch of units
+whatever there's a lot of like click and
+drag features here in this menu so play
+around with that
+um now there are also resource on the
+map by the way that you can actually
+reclaim so I can actually bring this
+construction bot go over here this rock
+has 26 metal in it so if I want a quick
+boost I can use that you can see sucked
+it right up you can also reclaim your
+own buildings your even your own units
+so there's a lot of like balancing of
+your economy by uh you know maybe you've
+built this bot lab and now I've decided
+okay now I'm definitely not ready for
+the stage but I'm going to build it
+anyways just because I'm crazy I'm like
+okay I want to uh go to the next uh Tech
+so maybe I need more energy so I'm going
+to reclaim that metal so I told him to
+reclaim that you'll see my metal will
+start going up pretty nicely and then
+maybe then I can afford to build my next
+tier building and and drop down my
+Advanced bot lab now let me show you
+like this is something I definitely
+can't afford right now watch when I
+start queuing this thing up
+they'll start trying to build it
+and you start trying to build it but I
+will run out of resources or it will
+just take a very long time to build
+in this case I guess I'm not really
+training anything else so I I kind of
+have the bank to do it but this is going
+to take a long time to build you see
+okay I ran out of resources and that
+timer is just now like
+it's getting really stuck there okay so
+you can't tick up too quickly now that
+is actually how that's like you're aging
+up Mage vampires you get your tier 2
+Advanced bot lab then you can make a
+tier two construction bot and then that
+unlocks uh anti-nukes nuke stronger
+units different buildings different
+turrets you can build all kinds of fun
+with that we're not going to go into
+that right now because this is just
+getting started but basically from what
+we've done so far the three metal
+extractors only two solars start
+spamming out some wind made some Bots
+for protecting my front line there and a
+cool feature here is you can turn that
+I'm gonna stop building that because we
+can't afford that you can turn the
+repeat on so you can queue up a uh a
+mace maybe or let's do ponds and you can
+hit repeat and it will just keep
+building those pawns which is very nice
+now you saw when I actually move these
+units if you right click and drag
+you can draw a whole line of them which
+is very cool you can make formations
+very easily it could be super fun uh to
+do all kinds of crazy stuff you could of
+course like you know Patrol in a circle
+here whatever it might be right there's
+all kinds of different things I didn't
+get that wrong but there's all kinds of
+fun stuff you can do with the formation
+so that's uh super fun but anyways I
+think we've covered enough of the basic
+basics of the game I don't want to make
+this too long but basically you want to
+get your metal you'll want to get your
+energy you'll want to get either a bot
+or a a vehicle lab and start getting
+some tier one builders start getting
+some Mech start getting some resources
+and the last thing I'll leave you with
+you can build uh energy converter So
+eventually you'll like have all the
+mechs taken and you can turn your extra
+energy into metal so you can build these
+energy converters later you can build
+tier two energy converters and that will
+actually convert every uh some of your
+energy into Metals that's basically
+where you build your Eco later on is you
+build like a generator get a bunch of
+energy makes converters build another
+generator get more energy you get it
+right it's it kind of builds like that
+but that should get you start in this
+game a bit on the lookout for some of my
+more advanced guides where I'll be going
+through you know all the advanced
+features of the van spot lab perhaps
+maybe the vehicles the units all kinds
+of things I just don't want to overwhelm
+you for right now but with that I hope
+you enjoyed getting started with Beyond
+a reason let me know down in the
+comments if this helped you out and
+perhaps what type of videos you're
+looking for until next time thanks for
+watching and I'll see you in the next
+video
