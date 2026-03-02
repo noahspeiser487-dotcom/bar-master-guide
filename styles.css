@@ -127,6 +127,40 @@ ul, ol { margin-top: 8px; }
 
 .sources li { margin-bottom: 6px; }
 
+.search {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: rgba(255,255,255,.05);
+  color: var(--text);
+  margin-bottom: 12px;
+}
+
+.glossary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.glossary article {
+  background: rgba(255,255,255,.04);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
+.glossary article h4 {
+  margin: 0 0 4px;
+  font-size: .98rem;
+}
+
+.glossary article p {
+  margin: 0;
+  color: var(--muted);
+  font-size: .93rem;
+}
+
 @media (max-width: 980px) {
   .layout { grid-template-columns: 1fr; }
   .sidebar { position: static; }
@@ -137,4 +171,5 @@ ul, ol { margin-top: 8px; }
   .topbar nav { display: none; }
   .panel { padding: 16px; }
   .grid3 { grid-template-columns: 1fr; }
+  .glossary { grid-template-columns: 1fr; }
 }

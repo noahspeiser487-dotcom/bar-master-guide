@@ -14,3 +14,15 @@ const onScroll = () => {
 
 window.addEventListener('scroll', onScroll, { passive: true });
 onScroll();
+
+const glossarySearch = document.getElementById('glossarySearch');
+if (glossarySearch) {
+  const cards = [...document.querySelectorAll('.glossary article')];
+  glossarySearch.addEventListener('input', (e) => {
+    const q = String(e.target.value || '').toLowerCase().trim();
+    cards.forEach((card) => {
+      const hay = `${card.dataset.term || ''} ${card.innerText}`.toLowerCase();
+      card.style.display = hay.includes(q) ? '' : 'none';
+    });
+  });
+}
